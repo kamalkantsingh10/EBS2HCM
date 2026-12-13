@@ -5,3 +5,7 @@
 
 # Parked public sources: kept locally, not committed, not built
 knowledge/public/parked/
+
+# Build temp files (AD-2: renamed into place only after checks pass)
+knowledge/public/index/*.tmp
+__pycache__/
