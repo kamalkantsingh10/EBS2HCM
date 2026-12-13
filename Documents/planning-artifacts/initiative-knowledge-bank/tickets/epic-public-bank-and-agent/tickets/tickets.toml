@@ -39,6 +39,7 @@ after = [1]
 hitl = false
 risk = "medium"
 refine = false
+notes = ["From 1.2: sections_fts columns are fts_title, fts_heading_path, fts_text (content view sections_fts_content); join sections_fts.rowid = sections.section_no. Guide sections live in pub_guides; every section has area."]
 
 [[entry]]
 id = 4
@@ -53,7 +54,7 @@ after = [2]
 hitl = false
 risk = "high"
 refine = false
-notes = ["High risk: Kamal spot-checks 20 ai-parsed rows against the PDF pages."]
+notes = ["High risk: Kamal spot-checks 20 ai-parsed rows against the PDF pages.", "From 1.2: the guides build writes knowledge/public/work/ai-queue.jsonl (source, doc_id, file, page, kind, section_id, why; sorted). Kinds so far: section-split (all 264 pages of p5-e59061, split by window heading) and section-start (9 headings not found on their page). Add the 1.4 kinds (P3 attribute tables, P6 mapping tables, glossary, TABLE.COLUMN) to this queue."]
 
 [[entry]]
 id = 5
