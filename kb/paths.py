@@ -13,6 +13,10 @@ PUBLIC_EXTRACTED = REPO / "knowledge" / "public" / "extracted"  # frozen AI rows
 MODELS = REPO / "kb" / "config" / "models.toml"
 EXTRACTION_PROMPTS = REPO / "kb" / "config" / "extraction"
 INTERNAL_INDEX = REPO / "knowledge" / "internal" / "index"
+GUIDE = REPO / "knowledge" / "guide"  # AGENT.md, sources/, recipes/ (AD-13)
+OUR_IMPLEMENTATION = GUIDE / "our-implementation.toml"  # INV-7a
+SOURCES_MD = (REPO / "Documents" / "planning-artifacts" / "initiative-knowledge-bank"
+              / "prd-knowledge-bank" / "sources.md")  # the PRD's source list
 
 # Zone databases as attached by `kb sql` (AD-7): alias -> (path, zone).
 DATABASES = {

@@ -5,6 +5,11 @@ called by any command), and the read-only query side: search, show, sql, path,
 cite-check. Every query command opens the databases through kb.query.sql.connect() (read-only),
 has a fixed output limit and names the zone of every result (AD-7).
 
+guide is not a query command: it writes knowledge/guide/ (AGENT.md and one source card per
+public source, from sources.md, our-implementation.toml and database counts; AD-13). It reads
+the databases read-only and exits 2, writing nothing, when an input is missing or a file is too
+large.
+
 Exit codes of the query commands: 0 ok, 1 not found or a failed check, 2 refused or invalid.
 """
 
@@ -182,6 +187,22 @@ def _cmd_cite_check(args) -> int:
     return 0 if ok else 1
 
 
+def _cmd_guide(args) -> int:
+    from pathlib import Path
+
+    from kb.guide import GUIDE, SOURCES_MD, GuideError, generate
+
+    try:
+        written = generate(guide_dir=Path(args.guide_dir) if args.guide_dir else GUIDE,
+                           sources_md=Path(args.sources_md) if args.sources_md else SOURCES_MD)
+    except GuideError as exc:
+        print(f"kb guide: {exc}", file=sys.stderr)
+        return 2
+    for path, n in written:
+        print(f"wrote {path} ({n:,} characters)")
+    return 0
+
+
 def _cmd_ai_queue(args) -> int:
     from kb.build.ai_cli import AiError, ai_queue
 
@@ -306,6 +327,18 @@ def build_parser() -> argparse.ArgumentParser:
     c.add_argument("quote", nargs="?", default=None)
     c.add_argument("--file", default=None, help="citations, one 'section_id<TAB>quote' per line")
     c.set_defaults(func=_cmd_cite_check)
+
+    g = sub.add_parser(
+        "guide", help="write knowledge/guide/AGENT.md and one source card per public source",
+        description="Generates knowledge/guide/AGENT.md (the 'Our implementation' block from "
+                    "our-implementation.toml first, then each public source's release, the "
+                    "commands and limits, a schema cheat-sheet and the answer format) and "
+                    "knowledge/guide/sources/<id>.md from sources.md plus database counts "
+                    "(AD-13). Byte-identical on rerun. Checks sizes (AGENT.md 24,000, cards "
+                    "6,000, recipes 8,000 characters); on any error writes nothing, exit 2.")
+    g.add_argument("--guide-dir", default=None, help=argparse.SUPPRESS)   # tests: scratch output
+    g.add_argument("--sources-md", default=None, help=argparse.SUPPRESS)  # tests: fixture list
+    g.set_defaults(func=_cmd_guide)
     return p
 
 

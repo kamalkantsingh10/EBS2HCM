@@ -1,0 +1,31 @@
+# "Our implementation" (PRD INV-7a, AD-13): the versions and settings of the organisation's own
+# system. `kb guide` prints this block first in knowledge/guide/AGENT.md.
+#
+# Every key below is required; each holds `value` (text) and `confirmed` (true | false).
+# Defaults set by Kamal on 2026-12-13, all unconfirmed: an agent that uses an unconfirmed value
+# says it is unconfirmed. Set `confirmed = true` once the value is checked on the real system.
+
+[fusion_release]
+label = "Fusion release"
+value = "26D"
+confirmed = false
+
+[ebs_version]
+label = "EBS version"
+value = "12.2"
+confirmed = false
+
+[applications]
+label = "Licensed EBS applications"
+value = "PER PAY BEN OTA IRC SSP"
+confirmed = false
+
+[legislations]
+label = "Legislations"
+value = "unknown"
+confirmed = false
+
+[hdl_source_system_owner]
+label = "HDL SourceSystemOwner"
+value = "unknown"
+confirmed = false
