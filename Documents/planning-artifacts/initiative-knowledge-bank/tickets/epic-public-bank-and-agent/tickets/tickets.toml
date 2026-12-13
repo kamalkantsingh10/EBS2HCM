@@ -68,3 +68,4 @@ after = [2, 3]
 hitl = true
 risk = "medium"
 refine = false
+notes = ["From 1.1: to fit 45 MB, sections, nodes, edges and fusion_columns are views over stored section_rows, node_rows, edge_rows, fusion_column_rows (see 1.1 plan, Plan Change Log). Source cards and AGENT.md must point agents at the views only, never the *_rows tables, and give example queries per table."]
