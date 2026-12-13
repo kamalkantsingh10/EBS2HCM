@@ -1,0 +1,552 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="payprocesshistoryvl-8519.html" title="Previous" type="text/html"><link rel="next" href="payprocesstasksv-5033.html" title="Next" type="text/html"><meta name="description" content><meta property="og:description" content><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 02:53:17 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>PAY_PROCESS_MESSAGES_VL</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PAY_PROCESS_MESSAGES_VL","description":"","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="payprocesshistoryvl-8519.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="payprocesstasksv-5033.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">PAY_PROCESS_MESSAGES_VL<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="payprocessmessagesvl-4564"></span><span id="OEDMHpayprocessmessagesvl-4564" data-help-type="cloud-saas-docid"></span><span id="PAY_PROCESS_MESSAGES_VL" data-help-type="cloud-saas"></span><span class="chapterstart" id="payprocessmessagesvl-4564">PAY_PROCESS_MESSAGES_VL</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p"></p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: PAY</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: VIEW</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"></section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="payprocessmessagesvl-4564__entry__1">Name</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="payprocessmessagesvl-4564__entry__1">
+                        <p class="p">MSG_SOURCE_ID</p>
+                        <p class="p">MESSAGE_LEVEL</p>
+                        <p class="p">MESSAGE_LEVEL_MEANING</p>
+                        <p class="p">MSG_SOURCE</p>
+                        <p class="p">LINE_SEQUENCE</p>
+                        <p class="p">OBJECT_ID</p>
+                        <p class="p">OBJECT_TYPE</p>
+                        <p class="p">PAYROLL_RELATIONSHIP_ID</p>
+                        <p class="p">PERSON_ID</p>
+                        <p class="p">OBJECT_NAME</p>
+                        <p class="p">OBJECT_NUMBER</p>
+                        <p class="p">PAYROLL_NAME</p>
+                        <p class="p">LEGISLATIVE_DATA_GROUP_ID</p>
+                        <p class="p">LEGISLATIVE_DATA_GROUP_NAME</p>
+                        <p class="p">FLOW_TASK_NAME</p>
+                        <p class="p">FLOW_INSTANCE_ID</p>
+                        <p class="p">TASK_INSTANCE_ID</p>
+                        <p class="p">MESSAGE</p>
+                        <p class="p">MESSAGE_TEXT</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Query</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Query"><colgroup><col style="width:100%"></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry colsep-0 rowsep-0" id="payprocessmessagesvl-4564__entry__3">SQL_Statement</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row rowsep-0">
+                     <td class="entry colsep-0 rowsep-0" headers="payprocessmessagesvl-4564__entry__3">
+                        <p class="p">SELECT Msg_Source_Id,</p>
+                        <p class="p">MESSAGE_LEVEL ,</p>
+                        <p class="p">SOURCE_TYPE message_level_meaning,</p>
+                        <p class="p">Msg_Source,</p>
+                        <p class="p">line_sequence,</p>
+                        <p class="p">object_id,</p>
+                        <p class="p">OBJECT_TYPE,</p>
+                        <p class="p">payroll_relationship_id,</p>
+                        <p class="p">person_id,</p>
+                        <p class="p">decode(OBJECT_TYPE,'PERSON_ID',(SELECT PNAME.LIST_NAME LIST_NAME</p>
+                        <p class="p">FROM PER_PERSON_NAMES_F PNAME</p>
+                        <p class="p">WHERE PNAME.PERSON_ID = OBJECT_ID</p>
+                        <p class="p">AND PNAME.NAME_TYPE= 'GLOBAL'</p>
+                        <p class="p">AND PNAME.EFFECTIVE_START_DATE = (SELECT MAX(PPNF.EFFECTIVE_START_DATE) FROM PER_PERSON_NAMES_F PPNF WHERE PPNF.PERSON_ID = OBJECT_ID</p>
+                        <p class="p">AND PPNF.NAME_TYPE= 'GLOBAL')),</p>
+                        <p class="p">'mycsp_mt_id',(SELECT PNAME.LIST_NAME LIST_NAME</p>
+                        <p class="p">FROM PER_PERSON_NAMES_F PNAME</p>
+                        <p class="p">WHERE PNAME.PERSON_ID = OBJECT_ID</p>
+                        <p class="p">AND PNAME.NAME_TYPE= 'GLOBAL'</p>
+                        <p class="p">AND PNAME.EFFECTIVE_START_DATE = (SELECT MAX(PPNF.EFFECTIVE_START_DATE) FROM PER_PERSON_NAMES_F PPNF WHERE PPNF.PERSON_ID = OBJECT_ID</p>
+                        <p class="p">AND PPNF.NAME_TYPE= 'GLOBAL')),</p>
+                        <p class="p">'PAYROLL_RELATIONSHIP_ID',(SELECT PNAME.LIST_NAME LIST_NAME</p>
+                        <p class="p">FROM PER_PERSON_NAMES_F PNAME, PAY_PAY_RELATIONSHIPS_DN REL</p>
+                        <p class="p">WHERE REL.PAYROLL_RELATIONSHIP_ID = OBJECT_ID</p>
+                        <p class="p">AND PNAME.PERSON_ID = REL.PERSON_ID</p>
+                        <p class="p">AND PNAME.NAME_TYPE= 'GLOBAL'</p>
+                        <p class="p">AND PNAME.EFFECTIVE_START_DATE = (SELECT MAX(PPNF.EFFECTIVE_START_DATE) FROM PER_PERSON_NAMES_F PPNF, PAY_PAY_RELATIONSHIPS_DN RELL WHERE RELL.PAYROLL_RELATIONSHIP_ID = OBJECT_ID</p>
+                        <p class="p">AND PPNF.PERSON_ID = RELL.PERSON_ID</p>
+                        <p class="p">AND PPNF.NAME_TYPE= 'GLOBAL')),</p>
+                        <p class="p">'HR_ASSIGNMENT_ID',(SELECT PNAME.LIST_NAME LIST_NAME</p>
+                        <p class="p">FROM PER_PERSON_NAMES_F PNAME, PER_ALL_ASSIGNMENTS_F ASG</p>
+                        <p class="p">WHERE ASG.ASSIGNMENT_ID = OBJECT_ID</p>
+                        <p class="p">AND ASG.PERSON_ID=PNAME.PERSON_ID</p>
+                        <p class="p">AND PNAME.NAME_TYPE= 'GLOBAL'</p>
+                        <p class="p">AND PNAME.EFFECTIVE_START_DATE = (SELECT MAX(PPNF.EFFECTIVE_START_DATE) FROM PER_PERSON_NAMES_F PPNF, PER_ALL_ASSIGNMENTS_F ASGG</p>
+                        <p class="p">WHERE ASGG.ASSIGNMENT_ID = OBJECT_ID</p>
+                        <p class="p">AND ASGG.PERSON_ID=PPNF.PERSON_ID</p>
+                        <p class="p">AND PPNF.NAME_TYPE= 'GLOBAL')),</p>
+                        <p class="p">'PAY_ASSIGNMENT_ID',(SELECT PNAME.LIST_NAME LIST_NAME</p>
+                        <p class="p">FROM PER_PERSON_NAMES_F PNAME, PAY_PAY_RELATIONSHIPS_DN REL,PAY_REL_GROUPS_DN RG</p>
+                        <p class="p">WHERE RG.RELATIONSHIP_GROUP_ID = OBJECT_ID</p>
+                        <p class="p">AND REL.PAYROLL_RELATIONSHIP_ID=RG.PAYROLL_RELATIONSHIP_ID</p>
+                        <p class="p">AND RG.GROUP_TYPE='A'</p>
+                        <p class="p">AND PNAME.PERSON_ID = REL.PERSON_ID</p>
+                        <p class="p">AND PNAME.NAME_TYPE= 'GLOBAL'</p>
+                        <p class="p">AND PNAME.EFFECTIVE_START_DATE = (SELECT MAX(PPNF.EFFECTIVE_START_DATE) FROM PER_PERSON_NAMES_F PPNF, PAY_PAY_RELATIONSHIPS_DN RELL,PAY_REL_GROUPS_DN RGG</p>
+                        <p class="p">WHERE RGG.RELATIONSHIP_GROUP_ID = OBJECT_ID</p>
+                        <p class="p">AND RELL.PAYROLL_RELATIONSHIP_ID=RGG.PAYROLL_RELATIONSHIP_ID</p>
+                        <p class="p">AND RGG.GROUP_TYPE='A'</p>
+                        <p class="p">AND PPNF.PERSON_ID = RELL.PERSON_ID</p>
+                        <p class="p">AND PPNF.NAME_TYPE= 'GLOBAL')),object_id ) OBJECT_NAME,</p>
+                        <p class="p">decode(OBJECT_TYPE,'PERSON_ID',(SELECT peo.person_number PERSON_NUMBER</p>
+                        <p class="p">FROM per_all_people_f peo</p>
+                        <p class="p">WHERE peo.PERSON_ID = OBJECT_ID</p>
+                        <p class="p">AND peo.EFFECTIVE_START_DATE = (SELECT MAX(papf.EFFECTIVE_START_DATE) FROM per_all_people_f papf WHERE papf.PERSON_ID = OBJECT_ID)),</p>
+                        <p class="p">'mycsp_mt_id',(SELECT peo.person_number PERSON_NUMBER</p>
+                        <p class="p">FROM per_all_people_f peo</p>
+                        <p class="p">WHERE peo.PERSON_ID = OBJECT_ID</p>
+                        <p class="p">AND peo.EFFECTIVE_START_DATE = (SELECT MAX(papf.EFFECTIVE_START_DATE) FROM per_all_people_f papf WHERE papf.PERSON_ID = OBJECT_ID)),</p>
+                        <p class="p">'PAYROLL_RELATIONSHIP_ID',(SELECT peo.person_number PERSON_NUMBER</p>
+                        <p class="p">FROM per_all_people_f peo, PAY_PAY_RELATIONSHIPS_DN REL</p>
+                        <p class="p">WHERE REL.PAYROLL_RELATIONSHIP_ID = OBJECT_ID</p>
+                        <p class="p">AND peo.PERSON_ID = REL.PERSON_ID</p>
+                        <p class="p">AND peo.EFFECTIVE_START_DATE = (SELECT MAX(papf.EFFECTIVE_START_DATE) FROM per_all_people_f papf , PAY_PAY_RELATIONSHIPS_DN RELL</p>
+                        <p class="p">WHERE RELL.PAYROLL_RELATIONSHIP_ID = OBJECT_ID</p>
+                        <p class="p">AND papf.PERSON_ID = RELL.PERSON_ID)),</p>
+                        <p class="p">'HR_ASSIGNMENT_ID',(SELECT peo.person_number PERSON_NUMBER</p>
+                        <p class="p">FROM per_all_people_f peo, PER_ALL_ASSIGNMENTS_F ASG</p>
+                        <p class="p">WHERE ASG.ASSIGNMENT_ID = OBJECT_ID</p>
+                        <p class="p">AND ASG.PERSON_ID=peo.PERSON_ID</p>
+                        <p class="p">AND peo.EFFECTIVE_START_DATE = (SELECT MAX(papf.EFFECTIVE_START_DATE) FROM per_all_people_f papf, PER_ALL_ASSIGNMENTS_F ASGG</p>
+                        <p class="p">WHERE ASGG.ASSIGNMENT_ID = OBJECT_ID</p>
+                        <p class="p">AND ASGG.PERSON_ID=papf.PERSON_ID)),</p>
+                        <p class="p">'PAY_ASSIGNMENT_ID',(SELECT peo.person_number PERSON_NUMBER</p>
+                        <p class="p">FROM per_all_people_f peo, PAY_PAY_RELATIONSHIPS_DN REL,PAY_REL_GROUPS_DN RG</p>
+                        <p class="p">WHERE RG.RELATIONSHIP_GROUP_ID = OBJECT_ID</p>
+                        <p class="p">AND REL.PAYROLL_RELATIONSHIP_ID=RG.PAYROLL_RELATIONSHIP_ID</p>
+                        <p class="p">AND RG.GROUP_TYPE='A'</p>
+                        <p class="p">AND peo.PERSON_ID = REL.PERSON_ID</p>
+                        <p class="p">AND peo.EFFECTIVE_START_DATE = (SELECT MAX(papf.EFFECTIVE_START_DATE) FROM per_all_people_f papf, PAY_PAY_RELATIONSHIPS_DN RELL,PAY_REL_GROUPS_DN RGG</p>
+                        <p class="p">WHERE RGG.RELATIONSHIP_GROUP_ID = OBJECT_ID</p>
+                        <p class="p">AND RELL.PAYROLL_RELATIONSHIP_ID=RGG.PAYROLL_RELATIONSHIP_ID</p>
+                        <p class="p">AND RGG.GROUP_TYPE='A'</p>
+                        <p class="p">AND papf.PERSON_ID = RELL.PERSON_ID)), NULL) AS OBJECT_NUMBER ,</p>
+                        <p class="p">(select max(payroll_name) from</p>
+                        <p class="p">PAY_ASSIGNED_PAYROLLS_DN ap,</p>
+                        <p class="p">pay_rel_groups_dn pt,</p>
+                        <p class="p">pay_all_payrolls_f ppp</p>
+                        <p class="p">where ap.PAYROLL_TERM_ID=pt.relationship_group_id</p>
+                        <p class="p">and pt.group_type='T'</p>
+                        <p class="p">and pt.PAYROLL_RELATIONSHIP_ID=PAYROLL_RELATIONSHIP_ID</p>
+                        <p class="p">and ppp.payroll_id=ap.payroll_id) payroll_name,</p>
+                        <p class="p">legislative_data_group_id,</p>
+                        <p class="p">(select name from</p>
+                        <p class="p">per_legislative_data_groups_vl ldg</p>
+                        <p class="p">where ldg.legislative_data_group_id= pay_process_messages.legislative_data_group_id) legislative_data_group_name,</p>
+                        <p class="p">PROCESS FLOW_TASK_NAME,</p>
+                        <p class="p">FLOW_INSTANCE_ID,</p>
+                        <p class="p">task_instance_id ,</p>
+                        <p class="p">MESSAGE,</p>
+                        <p class="p">MESSAGE_TEXT</p>
+                        <p class="p">FROM</p>
+                        <p class="p">(</p>
+                        <p class="p">SELECT HcmLookupPEO1.meaning AS SOURCE_TYPE,</p>
+                        <p class="p">ft.flow_task_name AS PROCESS,</p>
+                        <p class="p">NVL((SELECT MESSAGE_TEXT FROM FND_MESSAGES_VL FM WHERE FM.MESSAGE_NAME(+) =MessageLinePEO.Message_name),MessageLinePEO.Line_text)</p>
+                        <p class="p">||' '||MessageLinePEO.TOKEN1||' '||MessageLinePEO.TOKEN2||' '||MessageLinePEO.TOKEN3 AS MESSAGE,</p>
+                        <p class="p">MessageLinePEO.MESSAGE_LEVEL AS MESSAGE_LEVEL,</p>
+                        <p class="p">pft.flow_instance_id AS FLOW_INSTANCE_ID,</p>
+                        <p class="p">ft.category_type AS CATEGORY_TYPE,</p>
+                        <p class="p">MessageLinePEO.SOURCE_TYPE AS Msg_Source,</p>
+                        <p class="p">rel.payroll_relationship_id object_id,</p>
+                        <p class="p">'PAYROLL_RELATIONSHIP_ID' OBJECT_TYPE,</p>
+                        <p class="p">rel.person_id,</p>
+                        <p class="p">rel.payroll_relationship_id,</p>
+                        <p class="p">rel.legislative_data_group_id,</p>
+                        <p class="p">MessageLinePEO.SOURCE_ID AS Msg_Source_Id,</p>
+                        <p class="p">prq.flow_task_instance_id task_instance_id,</p>
+                        <p class="p">MessageLinePEO.line_sequence ,</p>
+                        <p class="p">MessageLinePEO.LINE_TEXT AS MESSAGE_TEXT</p>
+                        <p class="p">FROM PAY_PAYROLL_REL_ACTIONS PayrollRelationshipActionPEO,</p>
+                        <p class="p">PAY_PAY_RELATIONSHIPS_DN rel,</p>
+                        <p class="p">FUSION.PAY_PAYROLL_ACTIONS PayrollActionPEO,</p>
+                        <p class="p">HCM_LOOKUPS HcmLookupPEO1,</p>
+                        <p class="p">PAY_MESSAGE_LINES MessageLinePEO,</p>
+                        <p class="p">PAY_requests prq,</p>
+                        <p class="p">pay_flow_task_instances pft,</p>
+                        <p class="p">pay_flow_tasks_vl ft</p>
+                        <p class="p">WHERE rel.payroll_relationship_id= PayrollRelationshipActionPEO.payroll_relationship_id</p>
+                        <p class="p">And pft.flow_task_instance_id = prq.flow_task_instance_id</p>
+                        <p class="p">AND ft.flow_task_id = pft.BASE_FLOW_TASK_ID</p>
+                        <p class="p">AND prq.pay_request_id = payrollactionpeo.pay_request_id</p>
+                        <p class="p">AND PayrollRelationshipActionPEO.PAYROLL_REL_ACTION_ID = MessageLinePEO.SOURCE_ID</p>
+                        <p class="p">AND PayrollRelationshipActionPEO.PAYROLL_ACTION_ID = PayrollActionPEO.PAYROLL_ACTION_ID</p>
+                        <p class="p">AND MessageLinePEO.SOURCE_TYPE = 'A'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_TYPE = 'PAY_MESSAGE_LEVEL'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_CODE = MessageLinePEO.MESSAGE_LEVEL</p>
+                        <p class="p">UNION</p>
+                        <p class="p">SELECT HcmLookupPEO1.meaning AS SOURCE_TYPE,</p>
+                        <p class="p">ft.flow_task_name AS PROCESS,</p>
+                        <p class="p">NVL((SELECT MESSAGE_TEXT FROM FND_MESSAGES_VL FM WHERE FM.MESSAGE_NAME(+) =MessageLinePEO.Message_name),MessageLinePEO.Line_text)</p>
+                        <p class="p">||' '||MessageLinePEO.TOKEN1||' '||MessageLinePEO.TOKEN2||' '||MessageLinePEO.TOKEN3 AS MESSAGE,</p>
+                        <p class="p">MessageLinePEO.MESSAGE_LEVEL AS MESSAGE_LEVEL,</p>
+                        <p class="p">pft.flow_instance_id AS FLOW_INSTANCE_ID,</p>
+                        <p class="p">ft.category_type AS CATEGORY_TYPE,</p>
+                        <p class="p">MessageLinePEO.SOURCE_TYPE AS Msg_Source,</p>
+                        <p class="p">PayrollActionPEO.payroll_action_id object_id,</p>
+                        <p class="p">'PAYROLL_ACTION_ID' OBJECT_TYPE,</p>
+                        <p class="p">null person_id,</p>
+                        <p class="p">null payroll_relationship_id,</p>
+                        <p class="p">null legislative_data_group_id,</p>
+                        <p class="p">MessageLinePEO.SOURCE_ID AS Msg_Source_Id,</p>
+                        <p class="p">prq.flow_task_instance_id task_instance_id,</p>
+                        <p class="p">MessageLinePEO.line_sequence ,</p>
+                        <p class="p">MessageLinePEO.LINE_TEXT AS MESSAGE_TEXT</p>
+                        <p class="p">FROM FUSION.PAY_PAYROLL_ACTIONS PayrollActionPEO,</p>
+                        <p class="p">HCM_LOOKUPS HcmLookupPEO1,</p>
+                        <p class="p">PAY_MESSAGE_LINES MessageLinePEO,</p>
+                        <p class="p">PAY_requests prq,</p>
+                        <p class="p">pay_flow_task_instances pft,</p>
+                        <p class="p">pay_flow_tasks_vl ft</p>
+                        <p class="p">WHERE pft.flow_task_instance_id = prq.flow_task_instance_id</p>
+                        <p class="p">AND ft.flow_task_id = pft.BASE_FLOW_TASK_ID</p>
+                        <p class="p">AND prq.pay_request_id = payrollactionpeo.pay_request_id</p>
+                        <p class="p">AND PayrollActionPEO.PAYROLL_ACTION_ID = MessageLinePEO.SOURCE_ID</p>
+                        <p class="p">AND MessageLinePEO.SOURCE_TYPE = 'P'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_TYPE = 'PAY_MESSAGE_LEVEL'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_CODE = MessageLinePEO.MESSAGE_LEVEL</p>
+                        <p class="p">UNION</p>
+                        <p class="p">SELECT HcmLookupPEO1.meaning AS SOURCE_TYPE,</p>
+                        <p class="p">ft.flow_task_name AS PROCESS,</p>
+                        <p class="p">NVL((SELECT MESSAGE_TEXT FROM FND_MESSAGES_VL FM WHERE FM.MESSAGE_NAME(+) =MessageLinePEO.Message_name),MessageLinePEO.Line_text)</p>
+                        <p class="p">||' '||MessageLinePEO.TOKEN1||' '||MessageLinePEO.TOKEN2||' '||MessageLinePEO.TOKEN3 AS MESSAGE,</p>
+                        <p class="p">MessageLinePEO.MESSAGE_LEVEL AS MESSAGE_LEVEL,</p>
+                        <p class="p">pft.flow_instance_id AS FLOW_INSTANCE_ID,</p>
+                        <p class="p">ft.category_type AS CATEGORY_TYPE,</p>
+                        <p class="p">MessageLinePEO.SOURCE_TYPE AS Msg_Source,</p>
+                        <p class="p">ObjectAction.object_id,</p>
+                        <p class="p">ObjectAction.OBJECT_TYPE,</p>
+                        <p class="p">rel.person_id,</p>
+                        <p class="p">rel.payroll_relationship_id,</p>
+                        <p class="p">rel.legislative_data_group_id,</p>
+                        <p class="p">MessageLinePEO.SOURCE_ID AS Msg_Source_Id,</p>
+                        <p class="p">prq.flow_task_instance_id task_instance_id,</p>
+                        <p class="p">MessageLinePEO.line_sequence ,</p>
+                        <p class="p">MessageLinePEO.LINE_TEXT AS MESSAGE_TEXT</p>
+                        <p class="p">FROM FUSION.PAY_PAYROLL_ACTIONS PayrollActionPEO,</p>
+                        <p class="p">pay_object_actions ObjectAction,</p>
+                        <p class="p">PAY_PAY_RELATIONSHIPS_DN rel,</p>
+                        <p class="p">HCM_LOOKUPS HcmLookupPEO1,</p>
+                        <p class="p">PAY_MESSAGE_LINES MessageLinePEO,</p>
+                        <p class="p">PAY_requests prq,</p>
+                        <p class="p">pay_flow_task_instances pft,</p>
+                        <p class="p">pay_flow_tasks_vl ft</p>
+                        <p class="p">WHERE rel.payroll_relationship_id= ObjectAction.object_id(+)</p>
+                        <p class="p">And pft.flow_task_instance_id = prq.flow_task_instance_id</p>
+                        <p class="p">AND ft.flow_task_id = pft.BASE_FLOW_TASK_ID</p>
+                        <p class="p">AND ObjectAction.payroll_action_id=PayrollActionPEO.payroll_action_id</p>
+                        <p class="p">AND prq.pay_request_id = payrollactionpeo.pay_request_id</p>
+                        <p class="p">AND ObjectAction.object_action_id =MessageLinePEO.SOURCE_ID</p>
+                        <p class="p">AND MessageLinePEO.SOURCE_TYPE = 'A'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_TYPE = 'PAY_MESSAGE_LEVEL'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_CODE = MessageLinePEO.MESSAGE_LEVEL</p>
+                        <p class="p">union</p>
+                        <p class="p">SELECT HcmLookupPEO1.meaning AS SOURCE_TYPE,</p>
+                        <p class="p">ft.flow_task_name AS PROCESS,</p>
+                        <p class="p">NVL((SELECT MESSAGE_TEXT FROM FND_MESSAGES_VL FM WHERE FM.MESSAGE_NAME(+) =MessageLinePEO.Message_name),MessageLinePEO.Line_text)</p>
+                        <p class="p">||' '||MessageLinePEO.TOKEN1||' '||MessageLinePEO.TOKEN2||' '||MessageLinePEO.TOKEN3 AS MESSAGE,</p>
+                        <p class="p">MessageLinePEO.MESSAGE_LEVEL AS MESSAGE_LEVEL,</p>
+                        <p class="p">pft.flow_instance_id AS FLOW_INSTANCE_ID,</p>
+                        <p class="p">ft.category_type AS CATEGORY_TYPE,</p>
+                        <p class="p">MessageLinePEO.SOURCE_TYPE AS Msg_Source,</p>
+                        <p class="p">ObjectAction.object_id,</p>
+                        <p class="p">ObjectAction.OBJECT_TYPE,</p>
+                        <p class="p">rel.person_id,</p>
+                        <p class="p">rel.payroll_relationship_id,</p>
+                        <p class="p">rel.legislative_data_group_id,</p>
+                        <p class="p">MessageLinePEO.SOURCE_ID AS Msg_Source_Id,</p>
+                        <p class="p">prq.flow_task_instance_id task_instance_id,</p>
+                        <p class="p">MessageLinePEO.line_sequence,</p>
+                        <p class="p">MessageLinePEO.LINE_TEXT AS MESSAGE_TEXT</p>
+                        <p class="p">FROM FUSION.PAY_PAYROLL_ACTIONS PayrollActionPEO,</p>
+                        <p class="p">pay_temp_object_actions ObjectAction,</p>
+                        <p class="p">PAY_PAY_RELATIONSHIPS_DN rel,</p>
+                        <p class="p">HCM_LOOKUPS HcmLookupPEO1,</p>
+                        <p class="p">HCM_LOOKUPS HcmLookupPEO2,</p>
+                        <p class="p">PAY_MESSAGE_LINES MessageLinePEO,</p>
+                        <p class="p">PAY_requests prq,</p>
+                        <p class="p">pay_flow_task_instances pft,</p>
+                        <p class="p">pay_flow_tasks_vl ft</p>
+                        <p class="p">WHERE rel.payroll_relationship_id= ObjectAction.object_id(+)</p>
+                        <p class="p">And pft.flow_task_instance_id = prq.flow_task_instance_id</p>
+                        <p class="p">AND ft.flow_task_id = pft.BASE_FLOW_TASK_ID</p>
+                        <p class="p">AND ObjectAction.payroll_action_id=PayrollActionPEO.payroll_action_id</p>
+                        <p class="p">AND prq.pay_request_id = payrollactionpeo.pay_request_id</p>
+                        <p class="p">AND ObjectAction.temp_object_action_id =MessageLinePEO.SOURCE_ID</p>
+                        <p class="p">AND MessageLinePEO.SOURCE_TYPE = 'A'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_TYPE = 'PAY_MESSAGE_LEVEL'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_CODE = MessageLinePEO.MESSAGE_LEVEL</p>
+                        <p class="p">AND HcmLookupPEO2.LOOKUP_TYPE = 'ACTION_TYPE'</p>
+                        <p class="p">AND HcmLookupPEO2.LOOKUP_CODE = PayrollActionPEO.ACTION_TYPE</p>
+                        <p class="p">union</p>
+                        <p class="p">SELECT HcmLookupPEO1.meaning AS SOURCE_TYPE,</p>
+                        <p class="p">ft.flow_task_name AS PROCESS,</p>
+                        <p class="p">NVL((SELECT MESSAGE_TEXT FROM FND_MESSAGES_VL FM WHERE FM.MESSAGE_NAME(+) =MessageLinePEO.Message_name),MessageLinePEO.Line_text)</p>
+                        <p class="p">||' '||MessageLinePEO.TOKEN1||' '||MessageLinePEO.TOKEN2||' '||MessageLinePEO.TOKEN3 AS MESSAGE,</p>
+                        <p class="p">MessageLinePEO.MESSAGE_LEVEL AS MESSAGE_LEVEL,</p>
+                        <p class="p">pft.flow_instance_id AS FLOW_INSTANCE_ID,</p>
+                        <p class="p">ft.category_type AS CATEGORY_TYPE,</p>
+                        <p class="p">MessageLinePEO.SOURCE_TYPE AS Msg_Source,</p>
+                        <p class="p">pbh.batch_id object_id,</p>
+                        <p class="p">'BATCH' OBJECT_TYPE,</p>
+                        <p class="p">null person_id,</p>
+                        <p class="p">null payroll_relationship_id,</p>
+                        <p class="p">null legislative_data_group_id,</p>
+                        <p class="p">MessageLinePEO.SOURCE_ID AS Msg_Source_Id,</p>
+                        <p class="p">pft.flow_task_instance_id task_instance_id,</p>
+                        <p class="p">MessageLinePEO.line_sequence ,</p>
+                        <p class="p">MessageLinePEO.LINE_TEXT AS MESSAGE_TEXT</p>
+                        <p class="p">FROM pay_batch_headers pbh,</p>
+                        <p class="p">HCM_LOOKUPS HcmLookupPEO1,</p>
+                        <p class="p">PAY_MESSAGE_LINES MessageLinePEO,</p>
+                        <p class="p">pay_flow_task_instances pft,</p>
+                        <p class="p">pay_flow_tasks_vl ft,</p>
+                        <p class="p">PAY_FLOW_TASK_PARAM_VALS ppp,</p>
+                        <p class="p">pay_flow_task_parameters pftp,</p>
+                        <p class="p">pay_task_parameters ptp</p>
+                        <p class="p">WHERE ppp.flow_task_instance_id = pft.flow_task_instance_id</p>
+                        <p class="p">and pftp.base_flow_task_param_id=ppp.base_flow_task_param_id</p>
+                        <p class="p">and pftp.base_task_parameter_id = ptp.base_task_parameter_id</p>
+                        <p class="p">and ptp.BASE_TASK_PARAMETER_NAME like '%BATCH%'</p>
+                        <p class="p">and ppp.flow_task_param_value = to_char(pbh.batch_id)</p>
+                        <p class="p">AND ft.flow_task_id = pft.BASE_FLOW_TASK_ID</p>
+                        <p class="p">AND pbh.batch_id =MessageLinePEO.SOURCE_ID</p>
+                        <p class="p">AND MessageLinePEO.SOURCE_TYPE in ('G','H')</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_TYPE = 'PAY_MESSAGE_LEVEL'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_CODE = MessageLinePEO.MESSAGE_LEVEL</p>
+                        <p class="p">union</p>
+                        <p class="p">SELECT HcmLookupPEO1.meaning AS SOURCE_TYPE,</p>
+                        <p class="p">ft.flow_task_name AS PROCESS,</p>
+                        <p class="p">NVL((SELECT MESSAGE_TEXT FROM FND_MESSAGES_VL FM WHERE FM.MESSAGE_NAME(+) =MessageLinePEO.Message_name),MessageLinePEO.Line_text)</p>
+                        <p class="p">||' '||MessageLinePEO.TOKEN1||' '||MessageLinePEO.TOKEN2||' '||MessageLinePEO.TOKEN3 AS MESSAGE,</p>
+                        <p class="p">MessageLinePEO.MESSAGE_LEVEL AS MESSAGE_LEVEL,</p>
+                        <p class="p">pft.flow_instance_id AS FLOW_INSTANCE_ID,</p>
+                        <p class="p">ft.category_type AS CATEGORY_TYPE,</p>
+                        <p class="p">MessageLinePEO.SOURCE_TYPE AS Msg_Source,</p>
+                        <p class="p">pbh.batch_id object_id,</p>
+                        <p class="p">'BATCH' OBJECT_TYPE,</p>
+                        <p class="p">null person_id,</p>
+                        <p class="p">null payroll_relationship_id,</p>
+                        <p class="p">null legislative_data_group_id,</p>
+                        <p class="p">MessageLinePEO.SOURCE_ID AS Msg_Source_Id,</p>
+                        <p class="p">pft.flow_task_instance_id task_instance_id,</p>
+                        <p class="p">MessageLinePEO.line_sequence,</p>
+                        <p class="p">MessageLinePEO.LINE_TEXT AS MESSAGE_TEXT</p>
+                        <p class="p">FROM pay_batch_headers pbh,</p>
+                        <p class="p">pay_batch_lines pbl,</p>
+                        <p class="p">HCM_LOOKUPS HcmLookupPEO1,</p>
+                        <p class="p">PAY_MESSAGE_LINES MessageLinePEO,</p>
+                        <p class="p">pay_flow_task_instances pft,</p>
+                        <p class="p">pay_flow_tasks_vl ft,</p>
+                        <p class="p">PAY_FLOW_TASK_PARAM_VALS ppp,</p>
+                        <p class="p">pay_flow_task_parameters pftp,</p>
+                        <p class="p">pay_task_parameters ptp,</p>
+                        <p class="p">pay_tasks_vl pt</p>
+                        <p class="p">WHERE ppp.flow_task_instance_id = pft.flow_task_instance_id</p>
+                        <p class="p">and pt.base_task_id = ft.base_task_id</p>
+                        <p class="p">and pftp.base_flow_task_param_id=ppp.base_flow_task_param_id</p>
+                        <p class="p">and pftp.base_task_parameter_id = ptp.base_task_parameter_id</p>
+                        <p class="p">and ptp.BASE_TASK_PARAMETER_NAME like '%BATCH%'</p>
+                        <p class="p">and ppp.flow_task_param_value = to_char(pbh.batch_id)</p>
+                        <p class="p">AND ft.flow_task_id = pft.BASE_FLOW_TASK_ID</p>
+                        <p class="p">AND pbl.batch_line_id =MessageLinePEO.SOURCE_ID</p>
+                        <p class="p">AND MessageLinePEO.SOURCE_TYPE in ('G','L')</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_TYPE = 'PAY_MESSAGE_LEVEL'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_CODE = MessageLinePEO.MESSAGE_LEVEL</p>
+                        <p class="p">and pbl.batch_id=pbh.batch_id</p>
+                        <p class="p">/* Bal Init*/</p>
+                        <p class="p">union</p>
+                        <p class="p">SELECT HcmLookupPEO1.meaning AS SOURCE_TYPE,</p>
+                        <p class="p">ft.flow_task_name AS PROCESS,</p>
+                        <p class="p">NVL((SELECT MESSAGE_TEXT FROM FND_MESSAGES_VL FM WHERE FM.MESSAGE_NAME(+) =MessageLinePEO.Message_name),MessageLinePEO.Line_text)</p>
+                        <p class="p">||' '||MessageLinePEO.TOKEN1||' '||MessageLinePEO.TOKEN2||' '||MessageLinePEO.TOKEN3 AS MESSAGE,</p>
+                        <p class="p">MessageLinePEO.MESSAGE_LEVEL AS MESSAGE_LEVEL,</p>
+                        <p class="p">pft.flow_instance_id AS FLOW_INSTANCE_ID,</p>
+                        <p class="p">ft.category_type AS CATEGORY_TYPE,</p>
+                        <p class="p">MessageLinePEO.SOURCE_TYPE AS Msg_Source,</p>
+                        <p class="p">pbh.batch_id object_id,</p>
+                        <p class="p">'BATCH' OBJECT_TYPE,</p>
+                        <p class="p">null person_id,</p>
+                        <p class="p">null payroll_relationship_id,</p>
+                        <p class="p">null legislative_data_group_id,</p>
+                        <p class="p">MessageLinePEO.SOURCE_ID AS Msg_Source_Id,</p>
+                        <p class="p">pft.flow_task_instance_id task_instance_id,</p>
+                        <p class="p">MessageLinePEO.line_sequence ,</p>
+                        <p class="p">MessageLinePEO.LINE_TEXT AS MESSAGE_TEXT</p>
+                        <p class="p">FROM PAY_BAL_BATCH_HEADERS pbh,</p>
+                        <p class="p">HCM_LOOKUPS HcmLookupPEO1,</p>
+                        <p class="p">PAY_MESSAGE_LINES MessageLinePEO,</p>
+                        <p class="p">pay_flow_task_instances pft,</p>
+                        <p class="p">pay_flow_tasks_vl ft,</p>
+                        <p class="p">PAY_FLOW_TASK_PARAM_VALS ppp,</p>
+                        <p class="p">pay_flow_task_parameters pftp,</p>
+                        <p class="p">pay_task_parameters ptp</p>
+                        <p class="p">WHERE ppp.flow_task_instance_id = pft.flow_task_instance_id</p>
+                        <p class="p">and pftp.base_flow_task_param_id=ppp.base_flow_task_param_id</p>
+                        <p class="p">and pftp.base_task_parameter_id = ptp.base_task_parameter_id</p>
+                        <p class="p">and ptp.BASE_TASK_PARAMETER_NAME like '%BATCH%'</p>
+                        <p class="p">and ppp.flow_task_param_value = to_char(pbh.batch_id)</p>
+                        <p class="p">AND ft.flow_task_id = pft.BASE_FLOW_TASK_ID</p>
+                        <p class="p">AND pbh.batch_id =MessageLinePEO.SOURCE_ID</p>
+                        <p class="p">AND MessageLinePEO.SOURCE_TYPE in ('G','H')</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_TYPE = 'PAY_MESSAGE_LEVEL'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_CODE = MessageLinePEO.MESSAGE_LEVEL</p>
+                        <p class="p">union</p>
+                        <p class="p">SELECT HcmLookupPEO1.meaning AS SOURCE_TYPE,</p>
+                        <p class="p">pt.task_name AS PROCESS,</p>
+                        <p class="p">NVL((SELECT MESSAGE_TEXT FROM FND_MESSAGES_VL FM WHERE FM.MESSAGE_NAME(+) =MessageLinePEO.Message_name),MessageLinePEO.Line_text)</p>
+                        <p class="p">||' '||MessageLinePEO.TOKEN1||' '||MessageLinePEO.TOKEN2||' '||MessageLinePEO.TOKEN3 AS MESSAGE,</p>
+                        <p class="p">MessageLinePEO.MESSAGE_LEVEL AS MESSAGE_LEVEL,</p>
+                        <p class="p">pft.flow_instance_id AS FLOW_INSTANCE_ID,</p>
+                        <p class="p">ft.category_type AS CATEGORY_TYPE,</p>
+                        <p class="p">MessageLinePEO.SOURCE_TYPE AS Msg_Source,</p>
+                        <p class="p">pbh.batch_id object_id,</p>
+                        <p class="p">'BATCH' OBJECT_TYPE,</p>
+                        <p class="p">null person_id,</p>
+                        <p class="p">null payroll_relationship_id,</p>
+                        <p class="p">null legislative_data_group_id,</p>
+                        <p class="p">MessageLinePEO.SOURCE_ID AS Msg_Source_Id,</p>
+                        <p class="p">pft.flow_task_instance_id task_instance_id,</p>
+                        <p class="p">MessageLinePEO.line_sequence,</p>
+                        <p class="p">MessageLinePEO.LINE_TEXT AS MESSAGE_TEXT</p>
+                        <p class="p">FROM PAY_BAL_BATCH_HEADERS pbh,</p>
+                        <p class="p">PAY_BAL_BATCH_LINES pbl,</p>
+                        <p class="p">HCM_LOOKUPS HcmLookupPEO1,</p>
+                        <p class="p">PAY_MESSAGE_LINES MessageLinePEO,</p>
+                        <p class="p">pay_flow_task_instances pft,</p>
+                        <p class="p">pay_flow_tasks_vl ft,</p>
+                        <p class="p">PAY_FLOW_TASK_PARAM_VALS ppp,</p>
+                        <p class="p">pay_flow_task_parameters pftp,</p>
+                        <p class="p">pay_task_parameters ptp,</p>
+                        <p class="p">pay_tasks_vl pt</p>
+                        <p class="p">WHERE ppp.flow_task_instance_id = pft.flow_task_instance_id</p>
+                        <p class="p">and pt.base_task_id = ft.base_task_id</p>
+                        <p class="p">and pftp.base_flow_task_param_id=ppp.base_flow_task_param_id</p>
+                        <p class="p">and pftp.base_task_parameter_id = ptp.base_task_parameter_id</p>
+                        <p class="p">and ptp.BASE_TASK_PARAMETER_NAME like '%BATCH%'</p>
+                        <p class="p">and pt.base_task_name='BALANCE_INITIALIZATION'</p>
+                        <p class="p">and ppp.flow_task_param_value = to_char(pbh.batch_id)</p>
+                        <p class="p">AND ft.flow_task_id = pft.BASE_FLOW_TASK_ID</p>
+                        <p class="p">AND pbl.batch_line_id =MessageLinePEO.SOURCE_ID</p>
+                        <p class="p">AND MessageLinePEO.SOURCE_TYPE in ('G','L')</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_TYPE = 'PAY_MESSAGE_LEVEL'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_CODE = MessageLinePEO.MESSAGE_LEVEL</p>
+                        <p class="p">and pbl.batch_id=pbh.batch_id</p>
+                        <p class="p">union</p>
+                        <p class="p">SELECT HcmLookupPEO1.meaning AS SOURCE_TYPE,</p>
+                        <p class="p">ft.flow_task_name AS PROCESS,</p>
+                        <p class="p">NVL(MessageLinePEO.msg_text,MessageLinePEO.stack_trace) AS MESSAGE,</p>
+                        <p class="p">decode(MessageLinePEO.MESSAGE_TYPE,'ERROR','F','WARNING','F','I') AS MESSAGE_LEVEL,</p>
+                        <p class="p">aaa.flow_instance_id AS FLOW_INSTANCE_ID,</p>
+                        <p class="p">null AS CATEGORY_TYPE,</p>
+                        <p class="p">'H' AS Msg_Source,</p>
+                        <p class="p">pbh.data_set_id object_id,</p>
+                        <p class="p">'BATCH' OBJECT_TYPE,</p>
+                        <p class="p">null person_id,</p>
+                        <p class="p">null payroll_relationship_id,</p>
+                        <p class="p">null legislative_data_group_id,</p>
+                        <p class="p">pbh.data_set_id AS Msg_Source_Id,</p>
+                        <p class="p">aaa.FLOW_TASK_INSTANCE_ID,</p>
+                        <p class="p">MessageLinePEO.message_line_id line_sequence,</p>
+                        <p class="p">MessageLinePEO.msg_text AS MESSAGE_TEXT</p>
+                        <p class="p">FROM HRC_DL_DATA_SETS pbh,</p>
+                        <p class="p">HCM_LOOKUPS HcmLookupPEO1,</p>
+                        <p class="p">HRC_DL_MESSAGE_LINES MessageLinePEO,</p>
+                        <p class="p">PAY_STATS_FLOW_ACTIONS aaa,</p>
+                        <p class="p">pay_flow_tasks_vl ft</p>
+                        <p class="p">WHERE aaa.DATA_SET_ID = pbh.data_set_id</p>
+                        <p class="p">and aaa.FLOW_TASK_ID = ft.base_flow_task_id</p>
+                        <p class="p">and pbh.data_set_id = MessageLinePEO.MESSAGE_SOURCE_LINE_ID</p>
+                        <p class="p">and MessageLinePEO.MESSAGE_SOURCE_TABLE_NAME = 'HRC_DL_DATA_SETS'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_TYPE = 'PAY_MESSAGE_LEVEL'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_CODE = decode(MessageLinePEO.MESSAGE_TYPE,'ERROR','F','WARNING','F','I')</p>
+                        <p class="p">union</p>
+                        <p class="p">SELECT HcmLookupPEO1.meaning AS SOURCE_TYPE,</p>
+                        <p class="p">ft.flow_task_name AS PROCESS,</p>
+                        <p class="p">NVL(MessageLinePEO.msg_text,MessageLinePEO.stack_trace) AS MESSAGE,</p>
+                        <p class="p">decode(MessageLinePEO.MESSAGE_TYPE,'ERROR','F','WARNING','F','I') AS MESSAGE_LEVEL,</p>
+                        <p class="p">aaa.flow_instance_id AS FLOW_ID,</p>
+                        <p class="p">null AS CATEGORY_TYPE,</p>
+                        <p class="p">'H' AS Msg_Source,</p>
+                        <p class="p">pbh.data_set_id object_id,</p>
+                        <p class="p">'BATCH' OBJECT_TYPE,</p>
+                        <p class="p">null person_id,</p>
+                        <p class="p">null payroll_relationship_id,</p>
+                        <p class="p">null legislative_data_group_id,</p>
+                        <p class="p">pbh.data_set_id AS Msg_Source_Id,</p>
+                        <p class="p">aaa.FLOW_TASK_INSTANCE_ID,</p>
+                        <p class="p">MessageLinePEO.message_line_id line_sequence,</p>
+                        <p class="p">MessageLinePEO.msg_text AS MESSAGE_TEXT</p>
+                        <p class="p">FROM HRC_DL_DATA_SETS pbh,</p>
+                        <p class="p">HRC_DL_DATA_SET_BUS_OBJS pbl,</p>
+                        <p class="p">HCM_LOOKUPS HcmLookupPEO1,</p>
+                        <p class="p">HRC_DL_MESSAGE_LINES MessageLinePEO,</p>
+                        <p class="p">PAY_STATS_FLOW_ACTIONS aaa,</p>
+                        <p class="p">pay_flow_tasks_vl ft</p>
+                        <p class="p">WHERE aaa.DATA_SET_ID = pbh.data_set_id</p>
+                        <p class="p">and aaa.FLOW_TASK_ID = ft.base_flow_task_id</p>
+                        <p class="p">and pbl.data_set_id = pbh.data_set_id</p>
+                        <p class="p">and MessageLinePEO.DATA_SET_BUS_OBJ_ID = pbl.DATA_SET_BUS_OBJ_ID</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_TYPE = 'PAY_MESSAGE_LEVEL'</p>
+                        <p class="p">AND HcmLookupPEO1.LOOKUP_CODE = decode(MessageLinePEO.MESSAGE_TYPE,'ERROR','F','WARNING','F','I')</p>
+                        <p class="p">) pay_process_messages</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

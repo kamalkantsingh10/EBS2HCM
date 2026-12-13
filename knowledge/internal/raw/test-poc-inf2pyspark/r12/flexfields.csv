@@ -1,0 +1,3 @@
+"table","column","flexfield","context","segment","segment_name","enabled"
+"PER_JOBS","ATTRIBUTE1","PER_JOBS","Global Data Elements","JOB_FAMILY","Job Family","Y"
+"PER_JOBS","ATTRIBUTE2","PER_JOBS","Global Data Elements","OLD_CODE","Old Job Code","N"

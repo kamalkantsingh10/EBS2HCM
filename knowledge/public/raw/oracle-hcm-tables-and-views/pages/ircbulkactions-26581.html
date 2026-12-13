@@ -1,0 +1,406 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="ircbotsettingvalues-30970.html" title="Previous" type="text/html"><link rel="next" href="ircbulkactionitems-3806.html" title="Next" type="text/html"><meta name="description" content="Stores Bulk action data for processing."><meta property="og:description" content="Stores Bulk action data for processing."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:03:49 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>IRC_BULK_ACTIONS</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"IRC_BULK_ACTIONS","description":"Stores Bulk action data for processing.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="ircbotsettingvalues-30970.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="ircbulkactionitems-3806.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">IRC_BULK_ACTIONS<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="ircbulkactions-26581"></span><span id="OEDMHircbulkactions-26581" data-help-type="cloud-saas-docid"></span><span id="IRC_BULK_ACTIONS" data-help-type="cloud-saas"></span><span class="chapterstart" id="ircbulkactions-26581">IRC_BULK_ACTIONS</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Stores Bulk action data for processing.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: IRC</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: Default</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircbulkactions-26581__entry__1">Name </th>
+                     <th class="entry" id="ircbulkactions-26581__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__1">
+                        <p class="p">IRC_BULK_ACTIONS_PK</p>
+                     </td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__2">
+                        <p class="p">BULK_ACTION_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircbulkactions-26581__entry__5">Name</th>
+                     <th class="entry" id="ircbulkactions-26581__entry__6">Datatype</th>
+                     <th class="entry" id="ircbulkactions-26581__entry__7">Length</th>
+                     <th class="entry" id="ircbulkactions-26581__entry__8">Precision</th>
+                     <th class="entry" id="ircbulkactions-26581__entry__9">Not-null</th>
+                     <th class="entry" id="ircbulkactions-26581__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">BULK_ACTION_ID</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8">18</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9">Yes</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Primary key for this table. System generated.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">CONTEXT_TYPE</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7">64</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Business Object Type - It can be SUBMISSION_LIST or PROSPECT_LIST or POOL_MEMBER_LIST or CANDIDATE_SEARCH_LIST or RECOMMENDATION_LIST</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">CONTEXT_ID</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8">18</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores the Id releated to the Context Type Ex: REQUISITION_ID , POOL_ID etc</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">ACTION_CODE</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7">64</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores what type of action need to be performed for Bulk actions like MOVE_CANDIDATE or SEND_EMAIL or DELETE_SUBMISSION</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">STATUS_CODE</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7">64</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores the status of the Bulk Action. Lookup type - ORA_IRC_BULK_ACTION_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">SUBMITTED_BY_USER</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7">64</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">stores the username who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">SUBMITTED_DATE</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">stores the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">QUERY</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">CLOB</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores the query</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">QUERY_PARAMS</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">BLOB</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores query params list in hash map</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">SELECTED_FILTERS</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">CLOB</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores filtered label and values for display purpose (notification email and on action page)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">QUERY_SOURCE</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7">64</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores what type of Query it need to be like FILTER_BASED (or) MANUAL_SELECTION</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">UNSELECTED_IDS</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">CLOB</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores Comma separated unselected Object Ids list</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">ESS_JOB_ID</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8">18</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Store ESS Job Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">ACTION_DATA</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">BLOB</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores HashMap object which contains action data like new phase/state, email template etc..</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">CONSUMER_IMPL_CLASS</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7">240</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores Implementation class patch which need to be executed
+
+Ex: "oracle.apps.hcm.recruiting.thirdParty.backgroundCheck.publicModelService.bulkActions.SubmissionBulkAction"</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">CONSUMER_AM_DEF</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7">240</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores Consumer Application Module Definition in which action need to be performed
+
+Ex: "oracle.apps.hcm.recruiting.hiring.submissions.core.protectedModel.applicationModule.SubmissionAM"</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">CONSUMER_AM_CONFIG_DEF</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7">64</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores Consumer Application Module Configuration Definition in which action need to be performed
+
+Ex: "SubmissionAMLocal"</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">NOTIFICATION_TOKENS</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">CLOB</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores notification tokens for which bulk action is processed</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">TOTAL_COUNT</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8">18</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores total number of rows for which bulk action is processed</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">FAILED_COUNT</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8">18</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores failed rows count for which bulk action is processed</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">SKIPPED_COUNT</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8">18</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores skipped rows count for which bulk action is processed</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">CANCELLED_COUNT</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8">18</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores cancelled rows count for which bulk action is processed</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">FAILED_IDS</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">CLOB</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores Comma separated failed row Ids</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">SKIPPED_IDS</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">CLOB</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores Comma separated skipped row Ids</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">CANCELLED_IDS</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">CLOB</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Comma separated cancelled row Ids</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">DEBUG_QUERY_PARAMS</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">CLOB</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores query params in CLOB format. This is used for debugging purpose</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">DEBUG_ACTION_DATA</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">CLOB</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Stores action data in CLOB format. This is used for debugging purpose</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7">64</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9">Yes</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9">Yes</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7">64</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9">Yes</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9">Yes</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__7">32</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__8"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__9"></td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircbulkactions-26581__entry__203">Table</th>
+                     <th class="entry" id="ircbulkactions-26581__entry__204">Foreign Table</th>
+                     <th class="entry" id="ircbulkactions-26581__entry__205">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__203">irc_bulk_action_items</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__204">irc_bulk_actions</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__205">BULK_ACTION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__203">irc_create_cand_bulk_trk</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__204">irc_bulk_actions</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__205">BULK_ACTION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__203">irc_batch_offers</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__204">irc_bulk_actions</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__205">BULK_ACTION_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircbulkactions-26581__entry__215">Index</th>
+                     <th class="entry" id="ircbulkactions-26581__entry__216">Uniqueness</th>
+                     <th class="entry" id="ircbulkactions-26581__entry__217">Tablespace</th>
+                     <th class="entry" id="ircbulkactions-26581__entry__218">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__215">IRC_BULK_ACTIONS_N1</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__216">Non Unique</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__217">Default</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__218">CONTEXT_TYPE, CONTEXT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__215">IRC_BULK_ACTIONS_N2</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__216">Non Unique</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__217">Default</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__218">STATUS_CODE, ACTION_CODE, LAST_UPDATE_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircbulkactions-26581__entry__215">IRC_BULK_ACTIONS_PK</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__216">Unique</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__217">Default</td>
+                     <td class="entry" headers="ircbulkactions-26581__entry__218">BULK_ACTION_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

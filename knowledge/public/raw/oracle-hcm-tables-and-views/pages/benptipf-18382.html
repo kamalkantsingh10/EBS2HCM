@@ -1,0 +1,728 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="benptipdpntcvgctfnf-20232.html" title="Previous" type="text/html"><link rel="next" href="benptnllerforper-18663.html" title="Next" type="text/html"><meta name="description" content="BEN_PTIP_F identifies processing requirements for a plan type that is supported within a program. For example, the ABC Corporation Flexible Benefits Program is composed of Medical, Dental, Vision, Employee Group Term Life Insurance, Health Care Flexible Spending Account, and Dependent Care Flexible Spending Account types of plans."><meta property="og:description" content="BEN_PTIP_F identifies processing requirements for a plan type that is supported within a program. For example, the ABC Corporation Flexible Benefits Program is composed of Medical, Dental, Vision, Employee Group Term Life Insurance, Health Care Flexible Spending Account, and Dependent Care Flexible Spending Account types of plans."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:43:12 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>BEN_PTIP_F</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"BEN_PTIP_F","description":"BEN_PTIP_F identifies processing requirements for a plan type that is supported within a program. For example, the ABC Corporation Flexible Benefits Program is composed of Medical, Dental, Vision, Employee Group Term Life Insurance, Health Care Flexible Spending Account, and Dependent Care Flexible Spending Account types of plans.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="benptipdpntcvgctfnf-20232.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="benptnllerforper-18663.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">BEN_PTIP_F<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="benptipf-18382"></span><span id="OEDMHbenptipf-18382" data-help-type="cloud-saas-docid"></span><span id="BEN_PTIP_F" data-help-type="cloud-saas"></span><span class="chapterstart" id="benptipf-18382">BEN_PTIP_F</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">BEN_PTIP_F  identifies processing requirements for a plan type that is supported within a program.  For example, the ABC Corporation Flexible Benefits Program is composed of Medical, Dental, Vision, Employee Group Term Life Insurance, Health Care Flexible Spending Account, and Dependent Care Flexible Spending Account types of plans.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: BEN</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: TRANSACTION_TABLES</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="benptipf-18382__entry__1">Name </th>
+                     <th class="entry" id="benptipf-18382__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__1">
+                        <p class="p">BEN_PTIP_F_PK</p>
+                     </td>
+                     <td class="entry" headers="benptipf-18382__entry__2">
+                        <p class="p">PTIP_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="benptipf-18382__entry__5">Name</th>
+                     <th class="entry" id="benptipf-18382__entry__6">Datatype</th>
+                     <th class="entry" id="benptipf-18382__entry__7">Length</th>
+                     <th class="entry" id="benptipf-18382__entry__8">Precision</th>
+                     <th class="entry" id="benptipf-18382__entry__9">Not-null</th>
+                     <th class="entry" id="benptipf-18382__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">PTIP_ID</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">System generated primary key column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">EFFECTIVE_START_DATE</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">DATE</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Date Effective Entity: indicates the date at the beginning of the date range within which the row is effective.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">EFFECTIVE_END_DATE</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">DATE</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Date Effective Entity: indicates the date at the end of the date range within which the row is effective.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">COORD_CVG_FOR_ALL_PLS_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Coordinate coverage for all plans Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">DPNT_CVG_NO_CTFN_RQD_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Dependent coverage requires no certification Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">DPNT_CVG_STRT_DT_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Dependent coverage start date code.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">DPNT_CVG_STRT_DT_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">DPNT_CVG_END_DT_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Dependent coverage end date code.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">DPNT_CVG_END_DT_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">POSTELCN_EDIT_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">CRS_THIS_PL_TYP_ONLY_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Credits this plan type only Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">PTIP_STAT_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Plan type in program status.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">MX_CVG_ALWD_AMT</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Maximum coverage allowed amount.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">MX_ENRD_ALWD_OVRID_NUM</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Maximum enrollment allowed to override the value defined for the plan type.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">MN_ENRD_RQD_OVRID_NUM</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Minimum required enrollment to override the value defined for the plan type.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">NO_MX_PL_TYP_OVRID_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">No Maximum Plan Type Override Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">ORDR_NUM</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Order number.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">PRVDS_CR_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Provides Credit Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">RQD_PERD_ENRT_NENRT_VAL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">15</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Required period of enrollment value.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">RQD_PERD_ENRT_NENRT_TM_UOM</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Required period of enrollment unit of measure.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">WVBL_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Waivable Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">DRVD_FCTR_DPNT_CVG_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Derived factor for dependent coverage Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">NO_MN_PL_TYP_OVERID_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">No Minimum Plan Type Override Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">SBJ_TO_SPS_LF_INS_MX_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Subject To Spouse Life Insurance Maximum Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">SBJ_TO_DPNT_LF_INS_MX_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Subject To Dependent Life Insurance Maximum Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">USE_TO_SUM_EE_LF_INS_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Use To Sum Employee Life Insurance Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">IVR_IDENT</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">90</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Interactive Voice Response identifier.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">RQD_ENRT_PERD_TCO_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Required enrollment period total compensation object code.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">RQD_PERD_ENRT_NENRT_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">PGM_ID</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to BEN_PGM_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">PL_TYP_ID</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to BEN_PL_TYP_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">CMBN_PTIP_ID</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to BEN_CMBN_PTIP_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">CMBN_PTIP_OPT_ID</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to BEN_CMBN_PTIP_OPT_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign Key to HR_ORGANIZATION_UNITS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">64</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">32</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">64</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">9</td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">ENRT_CVG_STRT_DT_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Enrollment coverage start date code.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">ENRT_CVG_STRT_DT_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">ENRT_CVG_END_DT_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Enrollment coverage end date code.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">ENRT_CVG_END_DT_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">RT_STRT_DT_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Rate start date code.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">RT_STRT_DT_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">RT_END_DT_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Rate end date code.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">RT_END_DT_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">URL_REF_NAME</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">240</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">URL reference name.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">ACRS_PTIP_CVG_ID</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign Key to BEN_ACRS_PTIP_CVG_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">AUTO_ENRT_MTHD_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">ENRT_MTHD_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Enrollment method</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">ENRT_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Enrollment code.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">ENRT_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">DFLT_ENRT_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Default enrollment code.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">DFLT_ENRT_DET_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">DRVBL_FCTR_APLS_RTS_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Derivable factors apply to rates Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">DRVBL_FCTR_PRTN_ELIG_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Derivable factors for participation eligibility Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">ELIG_APLS_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Eligibility applies Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">PRTN_ELIG_OVRID_ALWD_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Participation Eligible Override Allowed Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">TRK_INELIG_PER_FLAG</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9">Yes</td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Track Ineligible Person Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">VRFY_FMLY_MMBR_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Verify family member code</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">VRFY_FMLY_MMBR_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8">18</td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">PER_CVRD_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Person covered code.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">SHORT_CODE</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Short Code</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">SHORT_NAME</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">short Name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">LEGISLATION_CODE</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Foreign key to FND_TERRITORIES.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">LEGISLATION_SUBGROUP</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">Further identifies the legislation of startup data.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">DFLT_TO_ASN_PNDG_CTFN_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">DFLT_TO_ASN_PNDG_CTFN_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">DFLT_TO_ASN_PNDG_CTFN_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">DFLT_TO_ASN_PNDG_CTFN_RL</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">UNSSPND_ENRT_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">UNSSPND_ENRT_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">UNSSPND_ENRT_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">UNSSPND_ENRT_RL</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">UNSSPND_RT_CD</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="benptipf-18382__entry__7">30</td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">UNSSPND_RT_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__5">UNSSPND_RT_RL</td>
+                     <td class="entry" headers="benptipf-18382__entry__6">NUMBER</td>
+                     <td class="entry" headers="benptipf-18382__entry__7"></td>
+                     <td class="entry" headers="benptipf-18382__entry__8"></td>
+                     <td class="entry" headers="benptipf-18382__entry__9"></td>
+                     <td class="entry" headers="benptipf-18382__entry__10">UNSSPND_RT_RL</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="benptipf-18382__entry__455">Index</th>
+                     <th class="entry" id="benptipf-18382__entry__456">Uniqueness</th>
+                     <th class="entry" id="benptipf-18382__entry__457">Tablespace</th>
+                     <th class="entry" id="benptipf-18382__entry__458">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__455">BEN_PTIP_F_N1</td>
+                     <td class="entry" headers="benptipf-18382__entry__456">Non Unique</td>
+                     <td class="entry" headers="benptipf-18382__entry__457">Default</td>
+                     <td class="entry" headers="benptipf-18382__entry__458">PL_TYP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__455">BEN_PTIP_F_N2</td>
+                     <td class="entry" headers="benptipf-18382__entry__456">Non Unique</td>
+                     <td class="entry" headers="benptipf-18382__entry__457">Default</td>
+                     <td class="entry" headers="benptipf-18382__entry__458">PGM_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__455">BEN_PTIP_F_N3</td>
+                     <td class="entry" headers="benptipf-18382__entry__456">Non Unique</td>
+                     <td class="entry" headers="benptipf-18382__entry__457">Default</td>
+                     <td class="entry" headers="benptipf-18382__entry__458">CMBN_PTIP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__455">BEN_PTIP_F_N4</td>
+                     <td class="entry" headers="benptipf-18382__entry__456">Non Unique</td>
+                     <td class="entry" headers="benptipf-18382__entry__457">Default</td>
+                     <td class="entry" headers="benptipf-18382__entry__458">CMBN_PTIP_OPT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__455">BEN_PTIP_F_N5</td>
+                     <td class="entry" headers="benptipf-18382__entry__456">Non Unique</td>
+                     <td class="entry" headers="benptipf-18382__entry__457">Default</td>
+                     <td class="entry" headers="benptipf-18382__entry__458">ACRS_PTIP_CVG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="benptipf-18382__entry__455">BEN_PTIP_F_PK</td>
+                     <td class="entry" headers="benptipf-18382__entry__456">Unique</td>
+                     <td class="entry" headers="benptipf-18382__entry__457">Default</td>
+                     <td class="entry" headers="benptipf-18382__entry__458">PTIP_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

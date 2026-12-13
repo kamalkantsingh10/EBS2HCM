@@ -1,0 +1,440 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="hrcalertrecipients-22724.html" title="Previous" type="text/html"><link rel="next" href="hrcalertrunchunks-27909.html" title="Next" type="text/html"><meta name="description" content="Contains alert run data with totals no of success, error and warning counts."><meta property="og:description" content="Contains alert run data with totals no of success, error and warning counts."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:07:39 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>HRC_ALERT_RUNS</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"HRC_ALERT_RUNS","description":"Contains alert run data with totals no of success, error and warning counts.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="hrcalertrecipients-22724.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="hrcalertrunchunks-27909.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">HRC_ALERT_RUNS<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="hrcalertruns-6324"></span><span id="OEDMHhrcalertruns-6324" data-help-type="cloud-saas-docid"></span><span id="HRC_ALERT_RUNS" data-help-type="cloud-saas"></span><span class="chapterstart" id="hrcalertruns-6324">HRC_ALERT_RUNS</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Contains alert run data with totals no of success, error and warning counts.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: HRC</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: TRANSACTION_TABLES</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcalertruns-6324__entry__1">Name </th>
+                     <th class="entry" id="hrcalertruns-6324__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__1">
+                        <p class="p">HRC_ALERT_RUNS_PK</p>
+                     </td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__2">
+                        <p class="p">RUN_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcalertruns-6324__entry__5">Name</th>
+                     <th class="entry" id="hrcalertruns-6324__entry__6">Datatype</th>
+                     <th class="entry" id="hrcalertruns-6324__entry__7">Length</th>
+                     <th class="entry" id="hrcalertruns-6324__entry__8">Precision</th>
+                     <th class="entry" id="hrcalertruns-6324__entry__9">Not-null</th>
+                     <th class="entry" id="hrcalertruns-6324__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">RUN_ID</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">18</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9">Yes</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">System generated primary key column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">PARENT_RUN_ID</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">18</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Run Identifier of Parent. Foreign Key to HRC_ALERTS_RUNS.RUN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">ALERT_ID</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">18</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9">Yes</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Alert Identifier. Foreign Key to HRC_ALERTS_B.ALERT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">RUN_START</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9">Yes</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Specifies the start of the run activity.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">RUN_END</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Specifies the end of the run activity.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">REQUEST_ID</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">18</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Enterprise Service Scheduler: indicates the request ID of the job that created or last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">STATUS</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7">30</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9">Yes</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Determines the status of the activity run. Valid values are defined in lookup of HRC_ALERT_RUN_STATUS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">USER_IDENTIFIER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7">2000</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">User Identifier.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">RUN_PHASE</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7">30</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Run Phase of child job</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">PARAMETERS</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">CLOB</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Contains parameters values for the run.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">RUN_OPTIONS</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">CLOB</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Contains config run option values for the run.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">LOG</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">CLOB</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Contains a log for the activity run.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">TOTAL_ALERT_INSTANCES</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">12</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">The total number of Alert Instances raised</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">TOTAL_MESSAGES</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">12</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">The total number of messages created for the run. TOTAL_SUCCESS_MESSAGES + TOTAL_WARNING_MESSAGES + TOTAL_ERROR_MESSAGES</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">TOTAL_WARNINGS</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">18</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Total number of warnings.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">TOTAL_ERRORS</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">12</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">The total number or errors for the run.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">TOTAL_KEEPS</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">18</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Total number of keeps.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">TOTAL_SUCCESS_MESSAGES</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">12</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Total number of successful messages.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">TOTAL_WARNING_MESSAGES</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">12</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Total number of warning messages.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">TOTAL_ERROR_MESSAGES</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">12</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Total number of error messages</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">TOTAL_KEEP_MESSAGES</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">12</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Total number of keep messages.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">TOTAL_SUCCESS_RECIPIENTS</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">12</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Total number of successful recipients.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">TOTAL_ERROR_RECIPIENTS</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">12</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Total number of recipients in error for an error message</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">TOTAL_WARNING_RECIPIENTS</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">12</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Total number of warning recipients.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">TOTAL_KEEP_RECIPIENTS</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">12</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Total number of keep recipients.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">RUN_GROUP_NAME</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7">80</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Phase1 Run Group Identifier.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">RUN_CANCEL_FLAG</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7">80</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Identifier used to detect cancelation of a run.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">RUN_INT_VALUE1</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7">80</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Used to store Internal Value for a run.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">RUN_INT_VALUE2</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7">80</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Used to store Internal Value for a run.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">RUN_INT_VALUE3</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7">80</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Used to store Internal Value for a run.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">RUN_INT_VALUE4</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7">80</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Used to store Internal Value for a run.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">RETRY_COUNT</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">18</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Number of Retries.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7">64</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9">Yes</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9">Yes</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7">64</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9">Yes</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9">Yes</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7">32</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__7"></td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__8">9</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__9">Yes</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcalertruns-6324__entry__239">Index</th>
+                     <th class="entry" id="hrcalertruns-6324__entry__240">Uniqueness</th>
+                     <th class="entry" id="hrcalertruns-6324__entry__241">Tablespace</th>
+                     <th class="entry" id="hrcalertruns-6324__entry__242">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__239">HRC_ALERT_RUNS_N1</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__240">Non Unique</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__241">Default</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__242">ALERT_ID, RUN_START, STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__239">HRC_ALERT_RUNS_N2</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__240">Non Unique</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__241">Default</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__242">REQUEST_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__239">HRC_ALERT_RUNS_N3</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__240">Non Unique</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__241">Default</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__242">USER_IDENTIFIER</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__239">HRC_ALERT_RUNS_N4</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__240">Non Unique</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__241">Default</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__242">STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__239">HRC_ALERT_RUNS_N5</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__240">Non Unique</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__241">Default</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__242">PARENT_RUN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcalertruns-6324__entry__239">HRC_ALERT_RUNS_PK</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__240">Unique</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__241">Default</td>
+                     <td class="entry" headers="hrcalertruns-6324__entry__242">RUN_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

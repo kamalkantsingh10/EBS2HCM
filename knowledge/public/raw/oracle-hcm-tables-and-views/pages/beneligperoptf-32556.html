@@ -1,0 +1,1326 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="beneligperf-14542.html" title="Previous" type="text/html"><link rel="next" href="beneligpertypprte-12358.html" title="Next" type="text/html"><meta name="description" content="BEN_ELIG_PER_OPT_F captures information about persons found eligible, and in some cases ineligible, for an option in a plan. BEN_ELIG_PER_OPT_F is only used for instances of BEN_ELIG_PER_F where the other key is plan, and only for plans that have options."><meta property="og:description" content="BEN_ELIG_PER_OPT_F captures information about persons found eligible, and in some cases ineligible, for an option in a plan. BEN_ELIG_PER_OPT_F is only used for instances of BEN_ELIG_PER_F where the other key is plan, and only for plans that have options."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:52:13 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>BEN_ELIG_PER_OPT_F</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"BEN_ELIG_PER_OPT_F","description":"BEN_ELIG_PER_OPT_F captures information about persons found eligible, and in some cases ineligible, for an option in a plan. BEN_ELIG_PER_OPT_F is only used for instances of BEN_ELIG_PER_F where the other key is plan, and only for plans that have options.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="beneligperf-14542.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="beneligpertypprte-12358.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">BEN_ELIG_PER_OPT_F<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="beneligperoptf-32556"></span><span id="OEDMHbeneligperoptf-32556" data-help-type="cloud-saas-docid"></span><span id="BEN_ELIG_PER_OPT_F" data-help-type="cloud-saas"></span><span class="chapterstart" id="beneligperoptf-32556">BEN_ELIG_PER_OPT_F</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">BEN_ELIG_PER_OPT_F captures information about persons found eligible, and in some cases ineligible, for an option in a plan.  BEN_ELIG_PER_OPT_F is only used for instances of BEN_ELIG_PER_F where the other key is plan, and only for plans that have options.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: BEN</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: APPS_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="beneligperoptf-32556__entry__1">Name </th>
+                     <th class="entry" id="beneligperoptf-32556__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__1">
+                        <p class="p">BEN_ELIG_PER_OPT_F_PK</p>
+                     </td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__2">
+                        <p class="p">ELIG_PER_OPT_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="beneligperoptf-32556__entry__5">Name</th>
+                     <th class="entry" id="beneligperoptf-32556__entry__6">Datatype</th>
+                     <th class="entry" id="beneligperoptf-32556__entry__7">Length</th>
+                     <th class="entry" id="beneligperoptf-32556__entry__8">Precision</th>
+                     <th class="entry" id="beneligperoptf-32556__entry__9">Not-null</th>
+                     <th class="entry" id="beneligperoptf-32556__entry__10">Comments</th>
+                     <th class="entry" id="beneligperoptf-32556__entry__11">Flexfield-mapping</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">ELIG_PER_OPT_ID</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8">18</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">System generated primary key column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">ELIG_PER_ID</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8">18</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Foreign key to BEN_ELIG_PER_F.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EFFECTIVE_START_DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Date Effective Entity: indicates the date at the beginning of the date range within which the row is effective.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EFFECTIVE_END_DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Date Effective Entity: indicates the date at the end of the date range within which the row is effective.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">PRTN_OVRIDN_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Participation Overriden Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">PRTN_OVRIDN_THRU_DT</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Participation overriden through date.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">NO_MX_PRTN_OVRID_THRU_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">No Maximum Participation Override Through Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">ELIG_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Eligible Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">PRTN_STRT_DT</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Participation start date.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">PRTN_END_DT</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Participation end date.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">PRTN_OVRIDN_RSN_CD</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Participation override reason.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">PCT_FL_TM_VAL</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8">15</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Eligible percent full time value.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">OPT_ID</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8">18</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Foreign Key to BEN_OPT_F.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8">18</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Foreign Key to HR_ORGANIZATION_UNITS</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield structure defining column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE1</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE3</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE4</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE5</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE6</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE7</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE8</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE9</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE10</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE11</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE12</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE13</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE14</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE15</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE16</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE17</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE18</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE19</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE20</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE21</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE22</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE23</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE24</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE25</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE26</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE27</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE28</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE29</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">150</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER6</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER7</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER8</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER9</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER10</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER11</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER12</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER13</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER14</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER15</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER16</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER17</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER18</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER19</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_NUMBER20</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE1</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE3</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE4</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE5</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE6</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE7</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE8</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE9</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE10</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE11</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE12</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE13</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE14</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">EPO_ATTRIBUTE_DATE15</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11">Eligible Option Attributes (BEN_ELIG_PER_OPT_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">64</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Who column: indicates the user who last updated the row.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">32</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">64</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Who column: indicates the user who created the row.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">REQUEST_ID</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8">18</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Enterprise Service Scheduler: indicates the request ID of the job that created or last updated the row.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">JOB_DEFINITION_NAME</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">100</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Enterprise Service Scheduler: indicates the name of the job that created or last updated the row.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">JOB_DEFINITION_PACKAGE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">900</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Enterprise Service Scheduler: indicates the package name of the job that created or last updated the row.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">PROGRAM_APP_NAME</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Populated with fnd_global_prog.app_name</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">PROGRAM_NAME</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Populated with fnd_global_conc.program_name</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">PROGRAM_UPDATE_DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Concurrent Program who column - date when a program last updated this row).</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8">9</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">AGE_UOM</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Eligible age unit of measure.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">AGE_VAL</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Eligible age value.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">CMBN_AGE_N_LOS_VAL</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Eligible combined age and length of service value.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">COMP_REF_AMT</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Eligible compensation reference amount.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">COMP_REF_UOM</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Eligible compensation reference unit of measure.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">FRZ_AGE_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Freeze Age Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">FRZ_CMP_LVL_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Freeze Compensation Level Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">FRZ_COMB_AGE_AND_LOS_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Freeze Combination Age And Length of Service Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">FRZ_HRS_WKD_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Freeze Hours Worked Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">FRZ_LOS_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Freeze Length of Service Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">FRZ_PCT_FL_TM_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Freeze Percent Full Time Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">HRS_WKD_BNDRY_PERD_CD</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Eligible hours worked boundary period.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">HRS_WKD_VAL</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Eligible hours worked.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">LOS_UOM</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Eligible length of service unit of measure.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">LOS_VAL</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Eligible length of service value.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_COMP_REF_AMT</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Rate compensation reference amount.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_CMBN_AGE_N_LOS_VAL</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Rate combination age and length of service value.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_COMP_REF_UOM</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Rate compensation reference unit of measure.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_AGE_VAL</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Rate age value.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_LOS_VAL</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Rate length of service value.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_HRS_WKD_VAL</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Rate hours worked value.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_HRS_WKD_BNDRY_PERD_CD</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Rate hours worked boundary period.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_AGE_UOM</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Rate age unit of measure.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_LOS_UOM</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Rate length of service unit of measure.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_PCT_FL_TM_VAL</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Rate percent full time value.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_FRZ_LOS_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Rate Freeze Length of Service Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_FRZ_AGE_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Rate Freeze Age Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_FRZ_CMP_LVL_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Rate Freeze Compensation Level Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_FRZ_PCT_FL_TM_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Rate Freeze Percent Full Time Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_FRZ_HRS_WKD_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Rate Freeze Hours Worked Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">RT_FRZ_COMB_AGE_AND_LOS_FLAG</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9">Yes</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Rate Freeze Combination Age And Length of Service Y or N.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">OVRID_SVC_DT</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Override service date.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">INELG_RSN_CD</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Ineligible reason.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">ONCE_R_CNTUG_CD</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">30</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Once or continuing.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">WAIT_PERD_CMPLTN_DT</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7">240</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">Obsoleted due to wrong data type. Use WAIT_PERD_CMPLTN_DT.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">PER_IN_LER_ID</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8">18</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Foreign Key to BEN_PER_IN_LER.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">OIPL_ORDR_NUM</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8">18</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Option in plan order number.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">WAIT_PERD_STRT_DT</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Waiting Period Start Date.</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__5">WAIT_PERD_CMPLTN_DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__6">DATE</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__7"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__8"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__9"></td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__10">This column holds Waiting Period Completion Date</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__11"></td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="beneligperoptf-32556__entry__929">Table</th>
+                     <th class="entry" id="beneligperoptf-32556__entry__930">Foreign Table</th>
+                     <th class="entry" id="beneligperoptf-32556__entry__931">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__929">BEN_ELIG_PER_OPT_F</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__930">ben_per_in_ler</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__931">PER_IN_LER_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="beneligperoptf-32556__entry__935">Index</th>
+                     <th class="entry" id="beneligperoptf-32556__entry__936">Uniqueness</th>
+                     <th class="entry" id="beneligperoptf-32556__entry__937">Tablespace</th>
+                     <th class="entry" id="beneligperoptf-32556__entry__938">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__935">BEN_ELIG_PER_OPT_F_FK3</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__936">Non Unique</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__937">Default</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__938">BUSINESS_GROUP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__935">BEN_ELIG_PER_OPT_F_FK4</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__936">Non Unique</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__937">Default</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__938">PER_IN_LER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__935">BEN_ELIG_PER_OPT_F_N1</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__936">Non Unique</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__937">Default</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__938">OPT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__935">BEN_ELIG_PER_OPT_F_N2</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__936">Non Unique</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__937">Default</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__938">ELIG_PER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligperoptf-32556__entry__935">BEN_ELIG_PER_OPT_F_PK</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__936">Unique</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__937">Default</td>
+                     <td class="entry" headers="beneligperoptf-32556__entry__938">ELIG_PER_OPT_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

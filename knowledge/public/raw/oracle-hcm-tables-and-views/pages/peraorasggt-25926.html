@@ -1,0 +1,271 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="peraorasgdn-8846.html" title="Previous" type="text/html"><link rel="next" href="peraorautoprovisiongt-9114.html" title="Next" type="text/html"><meta name="description" content="This global temporary table holds the details of assignment details for a thread and this will be used to calculate assignment representatives ."><meta property="og:description" content="This global temporary table holds the details of assignment details for a thread and this will be used to calculate assignment representatives ."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:35:51 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>PER_AOR_ASG_GT</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PER_AOR_ASG_GT","description":"This global temporary table holds the details of assignment details for a thread and this will be used to calculate assignment representatives .","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="peraorasgdn-8846.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="peraorautoprovisiongt-9114.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">PER_AOR_ASG_GT<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="peraorasggt-25926"></span><span id="OEDMHperaorasggt-25926" data-help-type="cloud-saas-docid"></span><span id="PER_AOR_ASG_GT" data-help-type="cloud-saas"></span><span class="chapterstart" id="peraorasggt-25926">PER_AOR_ASG_GT</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">This global temporary table holds the details of assignment details for a thread and this will be used to calculate assignment representatives .</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: PER</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: Default</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"></section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="peraorasggt-25926__entry__1">Name</th>
+                     <th class="entry" id="peraorasggt-25926__entry__2">Datatype</th>
+                     <th class="entry" id="peraorasggt-25926__entry__3">Length</th>
+                     <th class="entry" id="peraorasggt-25926__entry__4">Precision</th>
+                     <th class="entry" id="peraorasggt-25926__entry__5">Not-null</th>
+                     <th class="entry" id="peraorasggt-25926__entry__6">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">ASSIGNMENT_ID</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">NUMBER</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4">18</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5">Yes</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">This is a system generated primary key. Surrogate key.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">EFFECTIVE_START_DATE</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">DATE</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5">Yes</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Date Effective Entity: indicates the date at the beginning of the date range within which the row is effective.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">EFFECTIVE_END_DATE</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">DATE</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5">Yes</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Date Effective Entity: indicates the date at the end of the date range within which the row is effective.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">NUMBER</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4">18</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5">Yes</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Identifier of Enterprise, used for multi-tenancy partitioning. Foreign key to HR_ORGANIZATION_UNITS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">PERSON_ID</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">NUMBER</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4">18</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5">Yes</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Identifies person holding an assignment or a set of Employment/Placement Terms. Foreign key to PER_PERSONS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">ASSIGNMENT_TYPE</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">VARCHAR2</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3">30</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5">Yes</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Identifies the type of record: either assignment (employee, CWK, applicant, non-workers) or a set of Terms.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">ORGANIZATION_ID</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">NUMBER</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4">18</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Department Identifier, it is optional.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">JOB_ID</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">NUMBER</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4">18</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Foreign key to PER_JOBS_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">LOCATION_ID</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">NUMBER</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4">18</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Foreign key to HR_LOCATIONS_ALL_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">POSITION_ID</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">NUMBER</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4">18</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Foreign key to PER_ALL_POSITIONS_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">GRADE_ID</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">NUMBER</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4">18</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Foreign key to PER_GRADES_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">BARGAINING_UNIT_CODE</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">VARCHAR2</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3">30</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Bargaining unit code.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">EMPLOYMENT_CATEGORY</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">VARCHAR2</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3">30</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">User defined category. For example Full-Time Permanent or Part-Time Permanent. Lookup Type = ?EMP_CAT?.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">NUMBER</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4">9</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5">Yes</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">CREATED_BY</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">VARCHAR2</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3">64</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5">Yes</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">CREATION_DATE</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">TIMESTAMP</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5">Yes</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">TIMESTAMP</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5">Yes</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">VARCHAR2</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3">32</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">VARCHAR2</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3">64</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5">Yes</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">ASSIGNMENT_STATUS_TYPE</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">VARCHAR2</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3">30</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5">Yes</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Denormalized status of the assignment. This is derived using the Assignment Status Type ID.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">EFFECTIVE_SEQUENCE</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">NUMBER</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4">4</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5">Yes</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Date Effective Entity: indicates the order of different changes made during a day. The lowest value represents the earliest change in the day.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">LEGAL_ENTITY_ID</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">NUMBER</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4">18</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Represents Legal Entity. Might be null for Applicants.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">LEGISLATION_CODE</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">VARCHAR2</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3">150</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Legislation code derived from the Legal Entity. Might be null for Applicants.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">BUSINESS_UNIT_ID</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">NUMBER</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4">18</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Determinant for ?Set Enabled? tables and those using BU as a partitioning key.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraorasggt-25926__entry__1">EFFECTIVE_LATEST_CHANGE</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__2">VARCHAR2</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__3">30</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__4"></td>
+                     <td class="entry" headers="peraorasggt-25926__entry__5">Yes</td>
+                     <td class="entry" headers="peraorasggt-25926__entry__6">Date Effective Entity: 'Y' indicates that this row represents the latest change in the day.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

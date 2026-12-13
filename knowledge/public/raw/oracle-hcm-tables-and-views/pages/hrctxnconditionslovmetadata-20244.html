@@ -1,0 +1,459 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="hrctxnconditionscontext-22647.html" title="Previous" type="text/html"><link rel="next" href="hrctxnconditionslovusage-16831.html" title="Next" type="text/html"><meta name="description" content="HRC_TXN_CONDITIONS_LOVMETADATA contains all required information to generate a SQL query from a particular View Object, with a provision for applying View Criterias and Bind variables to it. This generated query drives the LOV that is displayed in the Condition Builder component. The product teams would provide the View Object name from where we can extract the query. Further they can provide View Criterias and Bind variable details to be applied on the View Object before the query is generated. Finally they provide names of two columns of the View Object's query that are displayed in the UI's LOV field. Please refer to individual columns for more informaiton."><meta property="og:description" content="HRC_TXN_CONDITIONS_LOVMETADATA contains all required information to generate a SQL query from a particular View Object, with a provision for applying View Criterias and Bind variables to it. This generated query drives the LOV that is displayed in the Condition Builder component. The product teams would provide the View Object name from where we can extract the query. Further they can provide View Criterias and Bind variable details to be applied on the View Object before the query is generated. Finally they provide names of two columns of the View Object's query that are displayed in the UI's LOV field. Please refer to individual columns for more informaiton."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 04:05:18 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>HRC_TXN_CONDITIONS_LOVMETADATA</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"HRC_TXN_CONDITIONS_LOVMETADATA","description":"HRC_TXN_CONDITIONS_LOVMETADATA contains all required information to generate a SQL query from a particular View Object, with a provision for applying View Criterias and Bind variables to it. This generated query drives the LOV that is displayed in the Condition Builder component. The product teams would provide the View Object name from where we can extract the query. Further they can provide View Criterias and Bind variable details to be applied on the View Object before the query is generated. Finally they provide names of two columns of the View Object's query that are displayed in the UI's LOV field. Please refer to individual columns for more informaiton.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="hrctxnconditionscontext-22647.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="hrctxnconditionslovusage-16831.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">HRC_TXN_CONDITIONS_LOVMETADATA<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="hrctxnconditionslovmetadata-20244"></span><span id="OEDMHhrctxnconditionslovmetadata-20244" data-help-type="cloud-saas-docid"></span><span id="HRC_TXN_CONDITIONS_LOVMETADATA" data-help-type="cloud-saas"></span><span class="chapterstart" id="hrctxnconditionslovmetadata-20244">HRC_TXN_CONDITIONS_LOVMETADATA</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">HRC_TXN_CONDITIONS_LOVMETADATA contains all required information to generate a SQL query from a particular View Object, with a provision for applying View Criterias and Bind variables to it. This generated query drives the LOV that is displayed in the Condition Builder component. The product teams would provide the View Object name from where we can extract the query. Further they can provide View Criterias and Bind variable details to be applied on the View Object before the query is generated. Finally they provide names of two columns of the View Object's query that are displayed in the UI's LOV field. Please refer to individual columns for more informaiton.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: HRC</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: REFERENCE</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__1">Name </th>
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__1">
+                        <p class="p">HRC_TXN_CON_LOVMET_PK</p>
+                     </td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__2">
+                        <p class="p">LOV_METADATA_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__5">Name</th>
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__6">Datatype</th>
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__7">Length</th>
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__8">Precision</th>
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__9">Not-null</th>
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">LOV_METADATA_ID</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8">18</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9">Yes</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Primary Key and unique identifier required by Seed data framework.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">SOURCE_VIEW_OBJECT_NAME</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">300</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9">Yes</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the fully qualified package path name of the View Object which is the source of the LOV query. This View Object is loaded and query form it is extracted to present the LOV in the Condition Builder UI.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">LOV_CODE</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">30</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9">Yes</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This is the column name that is extracted from the VO query and is displayed in the UI. This column would act as a primary identifier to assist the user in uniquely identifying an item in the LOV. So it is adviced to the product teams to enter a cloumn name which has Unique property set.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">LOV_MEANING</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">30</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9">Yes</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This is the column name that is extracted from the VO query and is displayed in the UI along with the LOV_CODE column. When user selects a particular item in the UI, the value from this column would go into the condition expression. So when you refer the metadata from this table to a CONDITION_OPERAND column in the HRC_TXN_CONDITIONS_LOVUSAGE table it implies that value from this column would go into the expression whose other operand is CONDITION_OPERAND.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_CRITERIA_NAME_1</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Name of the view criteria that has to be applied to the view object identified by SOURCE_VIEW_OBJECT_NAME before extracting the LOV query from it. By default the different view criterias are joined by AND. Product teams have a provision of entering up to five view  criterias. If there is a requirement for more, it is adviced to create new view criterias to club some of the available view criterias.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_CRITERIA_NAME_2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Name of the view criteria that has to be applied to the view object identified by SOURCE_VIEW_OBJECT_NAME before extracting the LOV query from it.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_CRITERIA_NAME_3</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Name of the view criteria that has to be applied to the view object identified by SOURCE_VIEW_OBJECT_NAME before extracting the LOV query from it.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_CRITERIA_NAME_4</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Name of the view criteria that has to be applied to the view object identified by SOURCE_VIEW_OBJECT_NAME before extracting the LOV query from it.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_CRITERIA_NAME_5</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Name of the view criteria that has to be applied to the view object identified by SOURCE_VIEW_OBJECT_NAME before extracting the LOV query from it.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_NAME_1</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the name of the bind variable that would be present in the View Object's extracted query. So if the query contains any bind variables, the details of the variable name and value are to be populated in the VIEW_OBJECT_BIND_VAR_NAME_X and VIEW_OBJECT_BIND_VAR_VAL_X columns respectively. There is a provision to enter up to 10 such pairs. As the LOV query generation is purely based on design time attributes from the metadata table the query for a particular metadata cannot be modified dynamically at runtime. So we expect a corresponding static value in the BIND_VAR_VAL_X columns. In future this can be enhanced to have a dynamic value.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_VAL_1</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">160</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the value  of the bind variable that would be present in the View Object's extracted query. So if the query contains any bind variables, the details of the variable name and value are to be populated in the VIEW_OBJECT_BIND_VAR_NAME_X and VIEW_OBJECT_BIND_VAR_VAL_X columns respectively. There is a provision to enter up to 10 such pairs. As the LOV query generation is purely based on design time attributes from the metadata table the query for a particular metadata cannot be modified dynamically at runtime. So we expect a corresponding static value in the BIND_VAR_VAL_X columns. In future this can be enhanced to have a dynamic value.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_NAME_2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the name of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_VAL_2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">160</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the value  of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_NAME_3</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the name of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_VAL_3</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">160</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the value  of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_NAME_4</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the name of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_VAL_4</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">160</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the value  of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_NAME_5</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the name of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_VAL_5</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">160</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the value  of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_NAME_6</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the name of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_VAL_6</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">160</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the value  of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_NAME_7</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the name of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_VAL_7</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">160</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the value  of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_NAME_8</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the name of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_VAL_8</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">160</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the value  of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_NAME_9</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the name of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_VAL_9</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">160</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the value  of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_NAME_0</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">100</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the name of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">VIEW_OBJECT_BIND_VAR_VAL_0</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">160</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">This column contains the value  of the bind variable that would be present in the View Object's extracted query.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">ENTERPRISE_ID</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8">18</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9">Yes</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Identify the ENTERPRISE  to which the composite belongs.Foreign key to PER_ENTERPRISES.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">MODULE_ID</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">32</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Seed Data Framework: indicates the module that owns the row. A module is an entry in Application Taxonomy such as a Logical Business Area. When the MODULE_ID column exists and the owner of the row is not specified, then the Seed Data Framework will not extract the row as seed data.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">64</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9">Yes</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9">Yes</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">64</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9">Yes</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9">Yes</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">32</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">SGUID</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">32</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">The seed global unique identifier. Oracle internal use only.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">SEED_DATA_SOURCE</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">512</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Source of seed data record. A value of 'BULK_SEED_DATA_SCRIPT' indicates that record was bulk loaded. Otherwise, specifies the name of the seed data file.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">ORA_SEED_SET1</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">1</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9">Yes</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Oracle internal use only. Indicates the edition-based redefinition (EBR) context of the row for SET1. Context values are Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__5">ORA_SEED_SET2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__7">1</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__8"></td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__9">Yes</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__10">Oracle internal use only. Indicates the edition-based redefinition (EBR) context of the row for SET2. Context values are Y or N.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__251">Table</th>
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__252">Foreign Table</th>
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__253">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__251">HRC_TXN_CONDITIONS_LOVMETADATA</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__252">fnd_appl_taxonomy</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__253">MODULE_ID, ENTERPRISE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__251">hrc_txn_conditions_lovusage</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__252">hrc_txn_conditions_lovmetadata</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__253">LOV_METADATA_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__260">Index</th>
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__261">Uniqueness</th>
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__262">Tablespace</th>
+                     <th class="entry" id="hrctxnconditionslovmetadata-20244__entry__263">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__260">HRC_TXN_CONDITIONS_LOVMET_N20</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__261">Non Unique</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__262">Default</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__263">SGUID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__260">HRC_TXN_CON_LOVMETADATA_PK</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__261">Unique</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__262">Default</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__263">LOV_METADATA_ID, ORA_SEED_SET1</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__260">HRC_TXN_CON_LOVMETADATA_PK1</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__261">Unique</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__262">Default</td>
+                     <td class="entry" headers="hrctxnconditionslovmetadata-20244__entry__263">LOV_METADATA_ID, ORA_SEED_SET2</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

@@ -1,0 +1,9 @@
+TEST DOCUMENT, hand-written by the build for Story 4.7. Not Oracle content.
+
+Notes on jobs in the test fixture
+
+Section 2. Employee rights
+The R12 job flag EMP_RIGHTS_FLAG is held in Fusion in the column EMPLOYEE_RIGHTS_FLAG of PER_JOBS_F.
+
+Section 3. Grades
+A grade's order is not kept in Fusion.

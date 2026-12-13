@@ -1,0 +1,564 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="cmptcsstmtvl-3641.html" title="Previous" type="text/html"><link rel="next" href="cmptcsstockhistoryvl-8009.html" title="Next" type="text/html"><meta name="description" content><meta property="og:description" content><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 04:13:08 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>CMP_TCS_STOCK_HISTORY_V</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"CMP_TCS_STOCK_HISTORY_V","description":"","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="cmptcsstmtvl-3641.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="cmptcsstockhistoryvl-8009.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">CMP_TCS_STOCK_HISTORY_V<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="cmptcsstockhistoryv-3658"></span><span id="OEDMHcmptcsstockhistoryv-3658" data-help-type="cloud-saas-docid"></span><span id="CMP_TCS_STOCK_HISTORY_V" data-help-type="cloud-saas"></span><span class="chapterstart" id="cmptcsstockhistoryv-3658">CMP_TCS_STOCK_HISTORY_V</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p"></p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: CMP</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: VIEW</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"></section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmptcsstockhistoryv-3658__entry__1">Name</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistoryv-3658__entry__1">
+                        <p class="p">STOCK_HISTORY_ID</p>
+                        <p class="p">STMT_PAGE_DEF_ID</p>
+                        <p class="p">PERD_RUN_ID</p>
+                        <p class="p">CAT_ID</p>
+                        <p class="p">GRANT_DATE_SEQ</p>
+                        <p class="p">GRANT_DATE_LABEL</p>
+                        <p class="p">GRANT_DATE_AVAIL_DSP</p>
+                        <p class="p">GRANT_DATE_DSPLAY</p>
+                        <p class="p">STOCK_SYMBOL_SEQ</p>
+                        <p class="p">STOCK_SYMBOL_LABEL</p>
+                        <p class="p">STOCK_SYMBOL_AVAIL_DSP</p>
+                        <p class="p">STOCK_SYMBOL_DSPLAY</p>
+                        <p class="p">GRANT_NUMBER_SEQ</p>
+                        <p class="p">GRANT_NUMBER_LABEL</p>
+                        <p class="p">GRANT_NUMBER_AVAIL_DSP</p>
+                        <p class="p">GRANT_NUMBER_DSPLAY</p>
+                        <p class="p">GRANT_NAME_SEQ</p>
+                        <p class="p">GRANT_NAME_LABEL</p>
+                        <p class="p">GRANT_NAME_AVAIL_DSP</p>
+                        <p class="p">GRANT_NAME_DSPLAY</p>
+                        <p class="p">GRANT_TYPE_SEQ</p>
+                        <p class="p">GRANT_TYPE_LABEL</p>
+                        <p class="p">GRANT_TYPE_AVAIL_DSP</p>
+                        <p class="p">GRANT_TYPE_DSPLAY</p>
+                        <p class="p">TOTAL_SHRS_SEQ</p>
+                        <p class="p">TOTAL_SHRS_LABEL</p>
+                        <p class="p">TOTAL_SHRS_AVAIL_DSP</p>
+                        <p class="p">TOTAL_SHRS_DSPLAY</p>
+                        <p class="p">TOTAL_SHRS_IN_CHART1_FLAG</p>
+                        <p class="p">TOTAL_SHRS_IN_CHART2_FLAG</p>
+                        <p class="p">SHRS_GRANTED_SEQ</p>
+                        <p class="p">SHRS_GRANTED_LABEL</p>
+                        <p class="p">SHRS_GRANTED_AVAIL_DSP</p>
+                        <p class="p">SHRS_GRANTED_DSPLAY</p>
+                        <p class="p">SHRS_GRNTD_IN_CHART1_FLAG</p>
+                        <p class="p">SHRS_GRNTD_IN_CHART2_FLAG</p>
+                        <p class="p">XRCISE_PRICE_SEQ</p>
+                        <p class="p">XRCISE_PRICE_LABEL</p>
+                        <p class="p">XRCISE_PRICE_AVAIL_DSP</p>
+                        <p class="p">XRCISE_PRICE_DSPLAY</p>
+                        <p class="p">GRANT_PRICE_SEQ</p>
+                        <p class="p">GRANT_PRICE_LABEL</p>
+                        <p class="p">GRANT_PRICE_AVAIL_DSP</p>
+                        <p class="p">GRANT_PRICE_DSPLAY</p>
+                        <p class="p">GRANT_VALUE_SEQ</p>
+                        <p class="p">GRANT_VALUE_LABEL</p>
+                        <p class="p">GRANT_VALUE_AVAIL_DSP</p>
+                        <p class="p">GRANT_VALUE_DSPLAY</p>
+                        <p class="p">CANCELLED_SHRS_SEQ</p>
+                        <p class="p">CANCELLED_SHRS_LABEL</p>
+                        <p class="p">CANCELLED_SHRS_AVAIL_DSP</p>
+                        <p class="p">CANCELLED_SHRS_DSPLAY</p>
+                        <p class="p">REASON_CODE_SEQ</p>
+                        <p class="p">REASON_CODE_LABEL</p>
+                        <p class="p">REASON_CODE_AVAIL_DSP</p>
+                        <p class="p">REASON_CODE_DSPLAY</p>
+                        <p class="p">CLASS_TYPE_SEQ</p>
+                        <p class="p">CLASS_TYPE_LABEL</p>
+                        <p class="p">CLASS_TYPE_AVAIL_DSP</p>
+                        <p class="p">CLASS_TYPE_DSPLAY</p>
+                        <p class="p">MISC_SEQ</p>
+                        <p class="p">MISC_LABEL</p>
+                        <p class="p">MISC_AVAIL_DSP</p>
+                        <p class="p">MISC_DSPLAY</p>
+                        <p class="p">EST_VALUE_SEQ</p>
+                        <p class="p">EST_VALUE_LABEL</p>
+                        <p class="p">EST_VALUE_AVAIL_DSP</p>
+                        <p class="p">EST_VALUE_DSPLAY</p>
+                        <p class="p">EST_MKT_VAL_SEQ</p>
+                        <p class="p">EST_MKT_VAL_LABEL</p>
+                        <p class="p">EST_MKT_VAL_AVAIL_DSP</p>
+                        <p class="p">EST_MKT_VAL_DSPLAY</p>
+                        <p class="p">VST_SHRS_SEQ</p>
+                        <p class="p">VST_SHRS_LABEL</p>
+                        <p class="p">VST_SHRS_AVAIL_DSP</p>
+                        <p class="p">VST_SHRS_DSPLAY</p>
+                        <p class="p">VST_SHRS_IN_CHART1_FLAG</p>
+                        <p class="p">VST_SHRS_IN_CHART2_FLAG</p>
+                        <p class="p">VST_EX_SEQ</p>
+                        <p class="p">VST_EX_LABEL</p>
+                        <p class="p">VST_EX_AVAIL_DSP</p>
+                        <p class="p">VST_EX_DSPLAY</p>
+                        <p class="p">VST_EX_IN_CHART1_FLAG</p>
+                        <p class="p">VST_EX_IN_CHART2_FLAG</p>
+                        <p class="p">VST_UNEX_SEQ</p>
+                        <p class="p">VST_UNEX_LABEL</p>
+                        <p class="p">VST_UNEX_AVAIL_DSP</p>
+                        <p class="p">VST_UNEX_DSPLAY</p>
+                        <p class="p">VST_UNEX_IN_CHART1_FLAG</p>
+                        <p class="p">VST_UNEX_IN_CHART2_FLAG</p>
+                        <p class="p">VST_EST_VAL_SEQ</p>
+                        <p class="p">VST_EST_VAL_LABEL</p>
+                        <p class="p">VST_EST_VAL_AVAIL_DSP</p>
+                        <p class="p">VST_EST_VAL_DSPLAY</p>
+                        <p class="p">VST_EST_MKT_VAL_SEQ</p>
+                        <p class="p">VST_EST_MKT_VAL_LABEL</p>
+                        <p class="p">VST_EST_MKT_VAL_AVAIL_DSP</p>
+                        <p class="p">VST_EST_MKT_VAL_DSP</p>
+                        <p class="p">VST_EST_UNEX_VAL_SEQ</p>
+                        <p class="p">VST_EST_UNEX_VAL_LABEL</p>
+                        <p class="p">VST_EST_UNEX_VAL_AVAIL_DSP</p>
+                        <p class="p">VST_EST_UNEX_VAL_DSP</p>
+                        <p class="p">VST_EST_UNEX_MKT_VAL_SEQ</p>
+                        <p class="p">VST_EST_UNEX_MKT_VAL_LABEL</p>
+                        <p class="p">VST_EST_UNEX_MKT_VAL_AVAIL_DSP</p>
+                        <p class="p">VST_EST_UNEX_MKT_VAL_DSP</p>
+                        <p class="p">UNVST_SHRS_SEQ</p>
+                        <p class="p">UNVST_SHRS_LABEL</p>
+                        <p class="p">UNVST_SHRS_AVAIL_DSP</p>
+                        <p class="p">UNVST_SHRS_DSPLAY</p>
+                        <p class="p">UNVST_SHRS_IN_CHART1_FLAG</p>
+                        <p class="p">UNVST_SHRS_IN_CHART2_FLAG</p>
+                        <p class="p">UNVST_EST_VAL_SEQ</p>
+                        <p class="p">UNVST_EST_VAL_LABEL</p>
+                        <p class="p">UNVST_EST_VAL_AVAIL_DSP</p>
+                        <p class="p">UNVST_EST_VAL_DSPLAY</p>
+                        <p class="p">UNVST_EST_MKT_VAL_SEQ</p>
+                        <p class="p">UNVST_EST_MKT_VAL_LABEL</p>
+                        <p class="p">UNVST_EST_MKT_VAL_AVAIL_DSP</p>
+                        <p class="p">UNVST_EST_MKT_VAL_DSP</p>
+                        <p class="p">EXPIRE_DATE_SEQ</p>
+                        <p class="p">EXPIRE_DATE_LABEL</p>
+                        <p class="p">EXPIRE_DATE_AVAIL_DSP</p>
+                        <p class="p">EXPIRE_DATE_DSPLAY</p>
+                        <p class="p">EST_VALUE_IN_CHART1_FLAG</p>
+                        <p class="p">EST_VALUE_IN_CHART2_FLAG</p>
+                        <p class="p">EST_MKT_VAL_IN_CHART1_FLAG</p>
+                        <p class="p">EST_MKT_VAL_IN_CHART2_FLAG</p>
+                        <p class="p">VST_EST_VAL_IN_CHART1_FLAG</p>
+                        <p class="p">VST_EST_VAL_IN_CHART2_FLAG</p>
+                        <p class="p">VST_EST_MKT_VAL_N_CHART1_FLAG</p>
+                        <p class="p">VST_EST_MKT_VAL_N_CHART2_FLAG</p>
+                        <p class="p">VST_EST_UNEX_VAL_N_CHART1_FLAG</p>
+                        <p class="p">VST_EST_UNEX_VAL_N_CHART2_FLAG</p>
+                        <p class="p">VST_EST_UNX_MKT_VAL_N_CHT1_FLG</p>
+                        <p class="p">VST_EST_UNX_MKT_VAL_N_CHT2_FLG</p>
+                        <p class="p">UNVST_EST_VAL_IN_CHART1_FLAG</p>
+                        <p class="p">UNVST_EST_VAL_IN_CHART2_FLAG</p>
+                        <p class="p">UNVST_EST_MKT_VAL_IN_CHT1_FLAG</p>
+                        <p class="p">UNVST_EST_MKT_VAL_IN_CHT2_FLAG</p>
+                        <p class="p">CREATED_BY</p>
+                        <p class="p">CREATION_DATE</p>
+                        <p class="p">LAST_UPDATED_BY</p>
+                        <p class="p">LAST_UPDATE_DATE</p>
+                        <p class="p">LAST_UPDATE_LOGIN</p>
+                        <p class="p">LANGUAGE</p>
+                        <p class="p">BUSINESS_GROUP_ID</p>
+                        <p class="p">VEST_DATE_LABEL</p>
+                        <p class="p">EXERCISE_DATE_LABEL</p>
+                        <p class="p">CANCEL_DATE_LABEL</p>
+                        <p class="p">MISC1_LABEL</p>
+                        <p class="p">MISC2_LABEL</p>
+                        <p class="p">MISC3_LABEL</p>
+                        <p class="p">MISC4_LABEL</p>
+                        <p class="p">MISC5_LABEL</p>
+                        <p class="p">MISC_NUM1_LABEL</p>
+                        <p class="p">MISC_NUM2_LABEL</p>
+                        <p class="p">MISC_NUM3_LABEL</p>
+                        <p class="p">MISC_NUM4_LABEL</p>
+                        <p class="p">MISC_NUM5_LABEL</p>
+                        <p class="p">VEST_DATE_SEQ</p>
+                        <p class="p">VEST_DATE_AVAIL_DSP</p>
+                        <p class="p">VEST_DATE_DSPLAY</p>
+                        <p class="p">EXERCISE_DATE_SEQ</p>
+                        <p class="p">EXERCISE_DATE_AVAIL_DSP</p>
+                        <p class="p">EXERCISE_DATE_DSPLAY</p>
+                        <p class="p">CANCEL_DATE_SEQ</p>
+                        <p class="p">CANCEL_DATE_AVAIL_DSP</p>
+                        <p class="p">CANCEL_DATE_DSPLAY</p>
+                        <p class="p">MISC1_SEQ</p>
+                        <p class="p">MISC1_AVAIL_DSP</p>
+                        <p class="p">MISC1_DSPLAY</p>
+                        <p class="p">MISC2_SEQ</p>
+                        <p class="p">MISC2_AVAIL_DSP</p>
+                        <p class="p">MISC2_DSPLAY</p>
+                        <p class="p">MISC3_SEQ</p>
+                        <p class="p">MISC3_AVAIL_DSP</p>
+                        <p class="p">MISC3_DSPLAY</p>
+                        <p class="p">MISC4_SEQ</p>
+                        <p class="p">MISC4_AVAIL_DSP</p>
+                        <p class="p">MISC4_DSPLAY</p>
+                        <p class="p">MISC5_SEQ</p>
+                        <p class="p">MISC5_AVAIL_DSP</p>
+                        <p class="p">MISC5_DSPLAY</p>
+                        <p class="p">MISC_NUM1_SEQ</p>
+                        <p class="p">MISC_NUM1_AVAIL_DSP</p>
+                        <p class="p">MISC_NUM1_DSPLAY</p>
+                        <p class="p">MISC_NUM2_SEQ</p>
+                        <p class="p">MISC_NUM2_AVAIL_DSP</p>
+                        <p class="p">MISC_NUM2_DSPLAY</p>
+                        <p class="p">MISC_NUM3_SEQ</p>
+                        <p class="p">MISC_NUM3_AVAIL_DSP</p>
+                        <p class="p">MISC_NUM3_DSPLAY</p>
+                        <p class="p">MISC_NUM4_SEQ</p>
+                        <p class="p">MISC_NUM4_AVAIL_DSP</p>
+                        <p class="p">MISC_NUM4_DSPLAY</p>
+                        <p class="p">MISC_NUM5_SEQ</p>
+                        <p class="p">MISC_NUM5_AVAIL_DSP</p>
+                        <p class="p">MISC_NUM5_DSPLAY</p>
+                        <p class="p">GRANT_DATE_DSPLAY_IN_PDF</p>
+                        <p class="p">STOCK_SYMBOL_DSPLAY_IN_PDF</p>
+                        <p class="p">GRANT_NUMBER_DSPLAY_IN_PDF</p>
+                        <p class="p">GRANT_NAME_DSPLAY_IN_PDF</p>
+                        <p class="p">GRANT_TYPE_DSPLAY_IN_PDF</p>
+                        <p class="p">TOTAL_SHRS_DSPLAY_IN_PDF</p>
+                        <p class="p">SHRS_GRANTED_DSPLAY_IN_PDF</p>
+                        <p class="p">XRCISE_PRICE_DSPLAY_IN_PDF</p>
+                        <p class="p">GRANT_PRICE_DSPLAY_IN_PDF</p>
+                        <p class="p">GRANT_VALUE_DSPLAY_IN_PDF</p>
+                        <p class="p">CANCELLED_SHRS_DSPLAY_IN_PDF</p>
+                        <p class="p">CANCEL_DATE_DSPLAY_IN_PDF</p>
+                        <p class="p">REASON_CODE_DSPLAY_IN_PDF</p>
+                        <p class="p">CLASS_TYPE_DSPLAY_IN_PDF</p>
+                        <p class="p">MISC_DSPLAY_IN_PDF</p>
+                        <p class="p">EST_VALUE_DSPLAY_IN_PDF</p>
+                        <p class="p">EST_MKT_VAL_DSPLAY_IN_PDF</p>
+                        <p class="p">MISC1_DSPLAY_IN_PDF</p>
+                        <p class="p">MISC2_DSPLAY_IN_PDF</p>
+                        <p class="p">MISC3_DSPLAY_IN_PDF</p>
+                        <p class="p">MISC4_DSPLAY_IN_PDF</p>
+                        <p class="p">MISC5_DSPLAY_IN_PDF</p>
+                        <p class="p">VST_SHRS_DSPLAY_IN_PDF</p>
+                        <p class="p">VEST_DATE_DSPLAY_IN_PDF</p>
+                        <p class="p">VST_EX_DSPLAY_IN_PDF</p>
+                        <p class="p">EXERCISE_DATE_DSPLAY_IN_PDF</p>
+                        <p class="p">VST_UNEX_DSPLAY_IN_PDF</p>
+                        <p class="p">VST_EST_VAL_DSPLAY_IN_PDF</p>
+                        <p class="p">VST_EST_MKT_VAL_DSP_IN_PDF</p>
+                        <p class="p">VST_EST_UNEX_VAL_DSP_IN_PDF</p>
+                        <p class="p">VST_EST_UNEX_MKT_VAL_DSP_PDF</p>
+                        <p class="p">UNVST_SHRS_DSPLAY_IN_PDF</p>
+                        <p class="p">UNVST_EST_VAL_DSPLAY_IN_PDF</p>
+                        <p class="p">UNVST_EST_MKT_VAL_DSP_IN_PDF</p>
+                        <p class="p">EXPIRE_DATE_DSPLAY_IN_PDF</p>
+                        <p class="p">MISC_NUM1_DSPLAY_IN_PDF</p>
+                        <p class="p">MISC_NUM2_DSPLAY_IN_PDF</p>
+                        <p class="p">MISC_NUM3_DSPLAY_IN_PDF</p>
+                        <p class="p">MISC_NUM4_DSPLAY_IN_PDF</p>
+                        <p class="p">MISC_NUM5_DSPLAY_IN_PDF</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Query</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Query"><colgroup><col style="width:100%"></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry colsep-0 rowsep-0" id="cmptcsstockhistoryv-3658__entry__3">SQL_Statement</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row rowsep-0">
+                     <td class="entry colsep-0 rowsep-0" headers="cmptcsstockhistoryv-3658__entry__3">
+                        <p class="p">SELECT</p>
+                        <p class="p">STK.STOCK_HISTORY_ID,</p>
+                        <p class="p">STK.STMT_PAGE_DEF_ID,</p>
+                        <p class="p">STK.PERD_RUN_ID,</p>
+                        <p class="p">STK.CAT_ID,</p>
+                        <p class="p">STK.GRANT_DATE_SEQ,</p>
+                        <p class="p">STK_TL.GRANT_DATE_LABEL,</p>
+                        <p class="p">STK.GRANT_DATE_AVAIL_DSP,</p>
+                        <p class="p">STK.GRANT_DATE_DSPLAY,</p>
+                        <p class="p">STK.STOCK_SYMBOL_SEQ,</p>
+                        <p class="p">STK_TL.STOCK_SYMBOL_LABEL,</p>
+                        <p class="p">STK.STOCK_SYMBOL_AVAIL_DSP,</p>
+                        <p class="p">STK.STOCK_SYMBOL_DSPLAY,</p>
+                        <p class="p">STK.GRANT_NUMBER_SEQ,</p>
+                        <p class="p">STK_TL.GRANT_NUMBER_LABEL,</p>
+                        <p class="p">STK.GRANT_NUMBER_AVAIL_DSP,</p>
+                        <p class="p">STK.GRANT_NUMBER_DSPLAY,</p>
+                        <p class="p">STK.GRANT_NAME_SEQ,</p>
+                        <p class="p">STK_TL.GRANT_NAME_LABEL,</p>
+                        <p class="p">STK.GRANT_NAME_AVAIL_DSP,</p>
+                        <p class="p">STK.GRANT_NAME_DSPLAY,</p>
+                        <p class="p">STK.GRANT_TYPE_SEQ,</p>
+                        <p class="p">STK_TL.GRANT_TYPE_LABEL,</p>
+                        <p class="p">STK.GRANT_TYPE_AVAIL_DSP,</p>
+                        <p class="p">STK.GRANT_TYPE_DSPLAY,</p>
+                        <p class="p">STK.TOTAL_SHRS_SEQ,</p>
+                        <p class="p">STK_TL.TOTAL_SHRS_LABEL,</p>
+                        <p class="p">STK.TOTAL_SHRS_AVAIL_DSP,</p>
+                        <p class="p">STK.TOTAL_SHRS_DSPLAY,</p>
+                        <p class="p">STK.TOTAL_SHRS_IN_CHART1_FLAG,</p>
+                        <p class="p">STK.TOTAL_SHRS_IN_CHART2_FLAG,</p>
+                        <p class="p">STK.SHRS_GRANTED_SEQ,</p>
+                        <p class="p">STK_TL.SHRS_GRANTED_LABEL,</p>
+                        <p class="p">STK.SHRS_GRANTED_AVAIL_DSP,</p>
+                        <p class="p">STK.SHRS_GRANTED_DSPLAY,</p>
+                        <p class="p">STK.SHRS_GRNTD_IN_CHART1_FLAG,</p>
+                        <p class="p">STK.SHRS_GRNTD_IN_CHART2_FLAG,</p>
+                        <p class="p">STK.XRCISE_PRICE_SEQ,</p>
+                        <p class="p">STK_TL.XRCISE_PRICE_LABEL,</p>
+                        <p class="p">STK.XRCISE_PRICE_AVAIL_DSP,</p>
+                        <p class="p">STK.XRCISE_PRICE_DSPLAY,</p>
+                        <p class="p">STK.GRANT_PRICE_SEQ,</p>
+                        <p class="p">STK_TL.GRANT_PRICE_LABEL,</p>
+                        <p class="p">STK.GRANT_PRICE_AVAIL_DSP,</p>
+                        <p class="p">STK.GRANT_PRICE_DSPLAY,</p>
+                        <p class="p">STK.GRANT_VALUE_SEQ,</p>
+                        <p class="p">STK_TL.GRANT_VALUE_LABEL,</p>
+                        <p class="p">STK.GRANT_VALUE_AVAIL_DSP,</p>
+                        <p class="p">STK.GRANT_VALUE_DSPLAY,</p>
+                        <p class="p">STK.CANCELLED_SHRS_SEQ,</p>
+                        <p class="p">STK_TL.CANCELLED_SHRS_LABEL,</p>
+                        <p class="p">STK.CANCELLED_SHRS_AVAIL_DSP,</p>
+                        <p class="p">STK.CANCELLED_SHRS_DSPLAY,</p>
+                        <p class="p">STK.REASON_CODE_SEQ,</p>
+                        <p class="p">STK_TL.REASON_CODE_LABEL,</p>
+                        <p class="p">STK.REASON_CODE_AVAIL_DSP,</p>
+                        <p class="p">STK.REASON_CODE_DSPLAY,</p>
+                        <p class="p">STK.CLASS_TYPE_SEQ,</p>
+                        <p class="p">STK_TL.CLASS_TYPE_LABEL,</p>
+                        <p class="p">STK.CLASS_TYPE_AVAIL_DSP,</p>
+                        <p class="p">STK.CLASS_TYPE_DSPLAY,</p>
+                        <p class="p">STK.MISC_SEQ,</p>
+                        <p class="p">STK_TL.MISC_LABEL,</p>
+                        <p class="p">STK.MISC_AVAIL_DSP,</p>
+                        <p class="p">STK.MISC_DSPLAY,</p>
+                        <p class="p">STK.EST_VALUE_SEQ,</p>
+                        <p class="p">STK_TL.EST_VALUE_LABEL,</p>
+                        <p class="p">STK.EST_VALUE_AVAIL_DSP,</p>
+                        <p class="p">STK.EST_VALUE_DSPLAY,</p>
+                        <p class="p">STK.EST_MKT_VAL_SEQ,</p>
+                        <p class="p">STK_TL.EST_MKT_VAL_LABEL,</p>
+                        <p class="p">STK.EST_MKT_VAL_AVAIL_DSP,</p>
+                        <p class="p">STK.EST_MKT_VAL_DSPLAY,</p>
+                        <p class="p">STK.VST_SHRS_SEQ,</p>
+                        <p class="p">STK_TL.VST_SHRS_LABEL,</p>
+                        <p class="p">STK.VST_SHRS_AVAIL_DSP,</p>
+                        <p class="p">STK.VST_SHRS_DSPLAY,</p>
+                        <p class="p">STK.VST_SHRS_IN_CHART1_FLAG,</p>
+                        <p class="p">STK.VST_SHRS_IN_CHART2_FLAG,</p>
+                        <p class="p">STK.VST_EX_SEQ,</p>
+                        <p class="p">STK_TL.VST_EX_LABEL,</p>
+                        <p class="p">STK.VST_EX_AVAIL_DSP,</p>
+                        <p class="p">STK.VST_EX_DSPLAY,</p>
+                        <p class="p">STK.VST_EX_IN_CHART1_FLAG,</p>
+                        <p class="p">STK.VST_EX_IN_CHART2_FLAG,</p>
+                        <p class="p">STK.VST_UNEX_SEQ,</p>
+                        <p class="p">STK_TL.VST_UNEX_LABEL,</p>
+                        <p class="p">STK.VST_UNEX_AVAIL_DSP,</p>
+                        <p class="p">STK.VST_UNEX_DSPLAY,</p>
+                        <p class="p">STK.VST_UNEX_IN_CHART1_FLAG,</p>
+                        <p class="p">STK.VST_UNEX_IN_CHART2_FLAG,</p>
+                        <p class="p">STK.VST_EST_VAL_SEQ,</p>
+                        <p class="p">STK_TL.VST_EST_VAL_LABEL,</p>
+                        <p class="p">STK.VST_EST_VAL_AVAIL_DSP,</p>
+                        <p class="p">STK.VST_EST_VAL_DSPLAY,</p>
+                        <p class="p">STK.VST_EST_MKT_VAL_SEQ,</p>
+                        <p class="p">STK_TL.VST_EST_MKT_VAL_LABEL,</p>
+                        <p class="p">STK.VST_EST_MKT_VAL_AVAIL_DSP,</p>
+                        <p class="p">STK.VST_EST_MKT_VAL_DSP,</p>
+                        <p class="p">STK.VST_EST_UNEX_VAL_SEQ,</p>
+                        <p class="p">STK_TL.VST_EST_UNEX_VAL_LABEL,</p>
+                        <p class="p">STK.VST_EST_UNEX_VAL_AVAIL_DSP,</p>
+                        <p class="p">STK.VST_EST_UNEX_VAL_DSP,</p>
+                        <p class="p">STK.VST_EST_UNEX_MKT_VAL_SEQ,</p>
+                        <p class="p">STK_TL.VST_EST_UNEX_MKT_VAL_LABEL,</p>
+                        <p class="p">STK.VST_EST_UNEX_MKT_VAL_AVAIL_DSP,</p>
+                        <p class="p">STK.VST_EST_UNEX_MKT_VAL_DSP,</p>
+                        <p class="p">STK.UNVST_SHRS_SEQ,</p>
+                        <p class="p">STK_TL.UNVST_SHRS_LABEL,</p>
+                        <p class="p">STK.UNVST_SHRS_AVAIL_DSP,</p>
+                        <p class="p">STK.UNVST_SHRS_DSPLAY,</p>
+                        <p class="p">STK.UNVST_SHRS_IN_CHART1_FLAG,</p>
+                        <p class="p">STK.UNVST_SHRS_IN_CHART2_FLAG,</p>
+                        <p class="p">STK.UNVST_EST_VAL_SEQ,</p>
+                        <p class="p">STK_TL.UNVST_EST_VAL_LABEL,</p>
+                        <p class="p">STK.UNVST_EST_VAL_AVAIL_DSP,</p>
+                        <p class="p">STK.UNVST_EST_VAL_DSPLAY,</p>
+                        <p class="p">STK.UNVST_EST_MKT_VAL_SEQ,</p>
+                        <p class="p">STK_TL.UNVST_EST_MKT_VAL_LABEL,</p>
+                        <p class="p">STK.UNVST_EST_MKT_VAL_AVAIL_DSP,</p>
+                        <p class="p">STK.UNVST_EST_MKT_VAL_DSP,</p>
+                        <p class="p">STK.EXPIRE_DATE_SEQ,</p>
+                        <p class="p">STK_TL.EXPIRE_DATE_LABEL,</p>
+                        <p class="p">STK.EXPIRE_DATE_AVAIL_DSP,</p>
+                        <p class="p">STK.EXPIRE_DATE_DSPLAY,</p>
+                        <p class="p">STK.EST_VALUE_IN_CHART1_FLAG,</p>
+                        <p class="p">STK.EST_VALUE_IN_CHART2_FLAG,</p>
+                        <p class="p">STK.EST_MKT_VAL_IN_CHART1_FLAG,</p>
+                        <p class="p">STK.EST_MKT_VAL_IN_CHART2_FLAG,</p>
+                        <p class="p">STK.VST_EST_VAL_IN_CHART1_FLAG,</p>
+                        <p class="p">STK.VST_EST_VAL_IN_CHART2_FLAG,</p>
+                        <p class="p">STK.VST_EST_MKT_VAL_N_CHART1_FLAG,</p>
+                        <p class="p">STK.VST_EST_MKT_VAL_N_CHART2_FLAG,</p>
+                        <p class="p">STK.VST_EST_UNEX_VAL_N_CHART1_FLAG,</p>
+                        <p class="p">STK.VST_EST_UNEX_VAL_N_CHART2_FLAG,</p>
+                        <p class="p">STK.VST_EST_UNX_MKT_VAL_N_CHT1_FLG,</p>
+                        <p class="p">STK.VST_EST_UNX_MKT_VAL_N_CHT2_FLG,</p>
+                        <p class="p">STK.UNVST_EST_VAL_IN_CHART1_FLAG,</p>
+                        <p class="p">STK.UNVST_EST_VAL_IN_CHART2_FLAG,</p>
+                        <p class="p">STK.UNVST_EST_MKT_VAL_IN_CHT1_FLAG,</p>
+                        <p class="p">STK.UNVST_EST_MKT_VAL_IN_CHT2_FLAG,</p>
+                        <p class="p">STK.CREATED_BY,</p>
+                        <p class="p">STK.CREATION_DATE,</p>
+                        <p class="p">STK.LAST_UPDATED_BY,</p>
+                        <p class="p">STK.LAST_UPDATE_DATE,</p>
+                        <p class="p">STK.LAST_UPDATE_LOGIN,</p>
+                        <p class="p">STK_TL.LANGUAGE,</p>
+                        <p class="p">STK.BUSINESS_GROUP_ID,</p>
+                        <p class="p">STK_TL.VEST_DATE_LABEL ,</p>
+                        <p class="p">STK_TL.EXERCISE_DATE_LABEL ,</p>
+                        <p class="p">STK_TL.CANCEL_DATE_LABEL ,</p>
+                        <p class="p">STK_TL.MISC1_LABEL ,</p>
+                        <p class="p">STK_TL.MISC2_LABEL ,</p>
+                        <p class="p">STK_TL.MISC3_LABEL ,</p>
+                        <p class="p">STK_TL.MISC4_LABEL ,</p>
+                        <p class="p">STK_TL.MISC5_LABEL,</p>
+                        <p class="p">STK_TL.MISC_NUM1_LABEL ,</p>
+                        <p class="p">STK_TL.MISC_NUM2_LABEL ,</p>
+                        <p class="p">STK_TL.MISC_NUM3_LABEL ,</p>
+                        <p class="p">STK_TL.MISC_NUM4_LABEL ,</p>
+                        <p class="p">STK_TL.MISC_NUM5_LABEL ,</p>
+                        <p class="p">STK.VEST_DATE_SEQ,</p>
+                        <p class="p">STK.VEST_DATE_AVAIL_DSP ,</p>
+                        <p class="p">STK.VEST_DATE_DSPLAY ,</p>
+                        <p class="p">STK.EXERCISE_DATE_SEQ ,</p>
+                        <p class="p">STK.EXERCISE_DATE_AVAIL_DSP ,</p>
+                        <p class="p">STK.EXERCISE_DATE_DSPLAY ,</p>
+                        <p class="p">STK.CANCEL_DATE_SEQ ,</p>
+                        <p class="p">STK.CANCEL_DATE_AVAIL_DSP ,</p>
+                        <p class="p">STK.CANCEL_DATE_DSPLAY ,</p>
+                        <p class="p">STK.MISC1_SEQ ,</p>
+                        <p class="p">STK.MISC1_AVAIL_DSP ,</p>
+                        <p class="p">STK.MISC1_DSPLAY ,</p>
+                        <p class="p">STK.MISC2_SEQ ,</p>
+                        <p class="p">STK.MISC2_AVAIL_DSP ,</p>
+                        <p class="p">STK.MISC2_DSPLAY ,</p>
+                        <p class="p">STK.MISC3_SEQ ,</p>
+                        <p class="p">STK.MISC3_AVAIL_DSP,</p>
+                        <p class="p">STK.MISC3_DSPLAY ,</p>
+                        <p class="p">STK.MISC4_SEQ ,</p>
+                        <p class="p">STK.MISC4_AVAIL_DSP ,</p>
+                        <p class="p">STK.MISC4_DSPLAY ,</p>
+                        <p class="p">STK.MISC5_SEQ ,</p>
+                        <p class="p">STK.MISC5_AVAIL_DSP ,</p>
+                        <p class="p">STK.MISC5_DSPLAY ,</p>
+                        <p class="p">STK.MISC_NUM1_SEQ ,</p>
+                        <p class="p">STK.MISC_NUM1_AVAIL_DSP ,</p>
+                        <p class="p">STK.MISC_NUM1_DSPLAY ,</p>
+                        <p class="p">STK.MISC_NUM2_SEQ ,</p>
+                        <p class="p">STK.MISC_NUM2_AVAIL_DSP ,</p>
+                        <p class="p">STK.MISC_NUM2_DSPLAY ,</p>
+                        <p class="p">STK.MISC_NUM3_SEQ ,</p>
+                        <p class="p">STK.MISC_NUM3_AVAIL_DSP ,</p>
+                        <p class="p">STK.MISC_NUM3_DSPLAY ,</p>
+                        <p class="p">STK.MISC_NUM4_SEQ ,</p>
+                        <p class="p">STK.MISC_NUM4_AVAIL_DSP ,</p>
+                        <p class="p">STK.MISC_NUM4_DSPLAY ,</p>
+                        <p class="p">STK.MISC_NUM5_SEQ ,</p>
+                        <p class="p">STK.MISC_NUM5_AVAIL_DSP ,</p>
+                        <p class="p">STK.MISC_NUM5_DSPLAY,</p>
+                        <p class="p">STK.GRANT_DATE_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.STOCK_SYMBOL_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.GRANT_NUMBER_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.GRANT_NAME_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.GRANT_TYPE_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.TOTAL_SHRS_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.SHRS_GRANTED_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.XRCISE_PRICE_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.GRANT_PRICE_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.GRANT_VALUE_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.CANCELLED_SHRS_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.CANCEL_DATE_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.REASON_CODE_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.CLASS_TYPE_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.MISC_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.EST_VALUE_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.EST_MKT_VAL_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.MISC1_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.MISC2_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.MISC3_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.MISC4_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.MISC5_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.VST_SHRS_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.VEST_DATE_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.VST_EX_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.EXERCISE_DATE_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.VST_UNEX_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.VST_EST_VAL_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.VST_EST_MKT_VAL_DSP_IN_PDF,</p>
+                        <p class="p">STK.VST_EST_UNEX_VAL_DSP_IN_PDF,</p>
+                        <p class="p">STK.VST_EST_UNEX_MKT_VAL_DSP_PDF,</p>
+                        <p class="p">STK.UNVST_SHRS_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.UNVST_EST_VAL_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.UNVST_EST_MKT_VAL_DSP_IN_PDF,</p>
+                        <p class="p">STK.EXPIRE_DATE_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.MISC_NUM1_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.MISC_NUM2_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.MISC_NUM3_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.MISC_NUM4_DSPLAY_IN_PDF,</p>
+                        <p class="p">STK.MISC_NUM5_DSPLAY_IN_PDF</p>
+                        <p class="p">FROM</p>
+                        <p class="p">CMP_TCS_STOCK_HISTORY STK,</p>
+                        <p class="p">CMP_TCS_STOCK_HISTORY_TL STK_TL</p>
+                        <p class="p">WHERE</p>
+                        <p class="p">STK.STOCK_HISTORY_ID = STK_TL.STOCK_HISTORY_ID AND STK_TL.BUSINESS_GROUP_ID = STK.BUSINESS_GROUP_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

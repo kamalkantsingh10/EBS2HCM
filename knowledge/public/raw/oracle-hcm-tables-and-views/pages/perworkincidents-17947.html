@@ -1,0 +1,1106 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="perworkinghourpatternsf-27607.html" title="Previous" type="text/html"><link rel="next" href="eeccontesttemplatehdrvl-8331.html" title="Next" type="text/html"><meta name="description" content="This table stores details of incidents at work, dates, place, types"><meta property="og:description" content="This table stores details of incidents at work, dates, place, types"><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:57:17 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>PER_WORK_INCIDENTS</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PER_WORK_INCIDENTS","description":"This table stores details of incidents at work, dates, place, types","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="perworkinghourpatternsf-27607.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="eeccontesttemplatehdrvl-8331.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">PER_WORK_INCIDENTS<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="perworkincidents-17947"></span><span id="OEDMHperworkincidents-17947" data-help-type="cloud-saas-docid"></span><span id="PER_WORK_INCIDENTS" data-help-type="cloud-saas"></span><span class="chapterstart" id="perworkincidents-17947">PER_WORK_INCIDENTS</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">This table stores details of incidents at work, dates, place, types</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: PER</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: APPS_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perworkincidents-17947__entry__1">Name </th>
+                     <th class="entry" id="perworkincidents-17947__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__1">
+                        <p class="p">PER_WORK_INCIDENTS_PK</p>
+                     </td>
+                     <td class="entry" headers="perworkincidents-17947__entry__2">
+                        <p class="p">INCIDENT_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perworkincidents-17947__entry__5">Name</th>
+                     <th class="entry" id="perworkincidents-17947__entry__6">Datatype</th>
+                     <th class="entry" id="perworkincidents-17947__entry__7">Length</th>
+                     <th class="entry" id="perworkincidents-17947__entry__8">Precision</th>
+                     <th class="entry" id="perworkincidents-17947__entry__9">Not-null</th>
+                     <th class="entry" id="perworkincidents-17947__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INCIDENT_ID</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">18</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9">Yes</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">System generated part of primary key. Surrogate key.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">PERSON_ID</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">18</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9">Yes</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Person for whom the row is recorded</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INCIDENT_REFERENCE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9">Yes</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Unique reference code for the work incident</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INCIDENT_TYPE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9">Yes</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Type of incident.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INCIDENT_DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9">Yes</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Date of incident.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INCIDENT_TIME</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">5</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Time of incident.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ASSIGNMENT_ID</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">18</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Assignment under which incident happened, foreign key to PER_ALL_ASSIGNMENTS_M</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">LOCATION</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Location of the incident (not related to HR locations)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">AT_WORK_FLAG</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9">Yes</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Indicates whether incident occurred at work or en route to work.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">LAST_WORK_DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Obsolete. Not Used anymore.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">LAST_WORK_TIME</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Obsolete. Not Used anymore.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">REPORT_DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Date incident was reported.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">REPORT_TIME</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">5</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Time incident was reported.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">REPORT_METHOD</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Method by which the incident was reported.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">PERSON_REPORTED_BY</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">10</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Person who reported the incident. Foreign key to PER_PEOPLE_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">PERSON_REPORTED_TO</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">2000</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Details of person or authority that the incident was reported to.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">WITNESS_DETAILS</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">2000</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Name and contact information of witness(es) to the incident.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">DESCRIPTION</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">2000</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Long text description of the incident</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INJURY_TYPE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">The category of injury that was incurred.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">DISEASE_TYPE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">The category of disease diagnosed</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">HAZARD_TYPE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">The category of hazard (object or substance) involved</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">BODY_PART</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">2000</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Description of body part involved and how affected.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">TREATMENT_RECEIVED_FLAG</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">1</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Indicates whether medical treatment administered.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">HOSPITAL_DETAILS</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">2000</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Details of hospitalisation.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">DOCTOR_ID</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">18</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Id of doctor treating the injury or disease</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">NEXT_OF_KIN_ID</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">18</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Obsolete. Not Used anymore.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ABSENCE_ID</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">18</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Identifies the absence that was recorded, foreign key to PER_ABSENCE_ATTENDANCES</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">COMPENSATION_DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Date of compensation award.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">COMPENSATION_CURRENCY</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Currency in which compensation was awarded.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">COMPENSATION_AMOUNT</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Amount of compensation.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">REMEDIAL_HS_ACTION</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">2000</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Details of health and safely action required following the incident.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">NOTIFIED_HSREP_ID</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">18</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Health and Safety representative notified of incident. Foreign key to PER_ALL_PEOPLE_F</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">NOTIFIED_HSREP_DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Date Health and Safety representative was notified.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">NOTIFIED_UREP_ID</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">18</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Person belonging to representative body notified of incident.  Foreign Key to PER_ALL_PEOPLE_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">NOTIFIED_UREP_DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Date representative body was notified of incident.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">PREVIOUS_INCIDENT_ID</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">18</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Obsolete. Not Used anymore.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: structure definition of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE1</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE3</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE4</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE5</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE6</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE7</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE8</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE9</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE10</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE11</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE12</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE13</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE14</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE15</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE16</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE17</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE18</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE19</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE20</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE21</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE22</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE23</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE24</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE25</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE26</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE27</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE28</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE29</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ATTRIBUTE30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION_CATEGORY</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield structure defining column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION1</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION3</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION4</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION5</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION6</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION7</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION8</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION9</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION10</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION11</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION12</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION13</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION14</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION15</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION16</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION17</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION18</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION19</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION20</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION21</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION22</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION23</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION24</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION25</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION26</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION27</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION28</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION29</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">INC_INFORMATION30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">150</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Oracle-reserved descriptive flexfield column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9">Yes</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">64</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9">Yes</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">32</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">64</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9">Yes</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9">Yes</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">9</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9">Yes</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ORG_NOTIFIED_DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Date the organization was notified of the work incident.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">DOCTOR_NAME</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">60</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Name of doctor treating the injury or disease</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">NOTIFIED_REP_ID</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">18</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Person belonging to representative body notified of incident.  Foreign Key to PER_ALL_PEOPLE_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">NOTIFIED_REP_DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Date representative body was notified of incident.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">NOTIFIED_REP_ORG_ID</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">18</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Representative Body that has been notified. Foreign key to HR_ALL_ORGANIZATION_UNITS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">RELATED_INCIDENT_ID</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">18</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Work incident to which this record relates. Foreign key to PER_WORK_INCIDENTS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">OVER_TIME_FLAG</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">1</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Indicates whether disease or condition occurred gradually</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ABSENCE_EXISTS_FLAG</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">1</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9">Yes</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Indicates if an absence was recorded for the work incident</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">EMERGENCY_CODE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Indicates if the case was an emergency</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">PRIVACY_ISSUE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9">Yes</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Whether this incident is a privacy matter</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">OBJECTS_INVOLVED</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">240</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Objects or substances involved</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">ACTIVITY_AT_TIME_OF_WORK</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">240</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Activity at time of work</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">HOSPITAL_ADDRESS</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">240</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Address of the Hospital</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">DAYS_RESTRICTED_WORK</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">10</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Number of days where work was restricted</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">HOSPITALIZED_FLAG</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9">Yes</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Indicates if the person was hospitalized</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">DATE_OF_DEATH</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">DATE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Denotes the date of death.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">DAYS_AWAY_FROM_WORK</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">NUMBER</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8">10</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Number of days away from work</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">WORK_START_TIME</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">5</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Time employee began work</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">REPORTING_PERSON_PHONE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Phone number of reporting person</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">REPORTING_PERSON_TITLE</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">30</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Job title of person reporting the incident</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__5">REPORT_COMPLETED_BY</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__7">60</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__8"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__9"></td>
+                     <td class="entry" headers="perworkincidents-17947__entry__10">Name of the person reporting</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perworkincidents-17947__entry__761">Index</th>
+                     <th class="entry" id="perworkincidents-17947__entry__762">Uniqueness</th>
+                     <th class="entry" id="perworkincidents-17947__entry__763">Tablespace</th>
+                     <th class="entry" id="perworkincidents-17947__entry__764">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perworkincidents-17947__entry__761">PER_WORK_INCIDENTS_PK</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__762">Unique</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__763">Default</td>
+                     <td class="entry" headers="perworkincidents-17947__entry__764">INCIDENT_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

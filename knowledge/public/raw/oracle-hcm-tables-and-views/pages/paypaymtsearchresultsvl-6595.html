@@ -1,0 +1,693 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="paypaymenttypesvl-3396.html" title="Previous" type="text/html"><link rel="next" href="paypayrollactionlocksv-5236.html" title="Next" type="text/html"><meta name="description" content><meta property="og:description" content><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:52:14 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>PAY_PAYMT_SEARCH_RESULTS_VL</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PAY_PAYMT_SEARCH_RESULTS_VL","description":"","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="paypaymenttypesvl-3396.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="paypayrollactionlocksv-5236.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">PAY_PAYMT_SEARCH_RESULTS_VL<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="paypaymtsearchresultsvl-6595"></span><span id="OEDMHpaypaymtsearchresultsvl-6595" data-help-type="cloud-saas-docid"></span><span id="PAY_PAYMT_SEARCH_RESULTS_VL" data-help-type="cloud-saas"></span><span class="chapterstart" id="paypaymtsearchresultsvl-6595">PAY_PAYMT_SEARCH_RESULTS_VL</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p"></p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: PAY</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: VIEW</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"></section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="paypaymtsearchresultsvl-6595__entry__1">Name</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="paypaymtsearchresultsvl-6595__entry__1">
+                        <p class="p">SHOW_VOIDED_PAYMENT</p>
+                        <p class="p">ROLL_UP_PAYMENT_ACTION_ID</p>
+                        <p class="p">EMP_REL_ACTION_ID</p>
+                        <p class="p">CANCEL_REL_ACTION_ID</p>
+                        <p class="p">ORI_PAYMENT_REL_ACTION_ID</p>
+                        <p class="p">PAYMENT_REL_ACTION_ID</p>
+                        <p class="p">PRE_PAYMENT_ID</p>
+                        <p class="p">STATUS</p>
+                        <p class="p">STATUS_CODE</p>
+                        <p class="p">OPM</p>
+                        <p class="p">PAYROLL_ACTION_ID</p>
+                        <p class="p">PAYMENT_PAYROLL_ACTION_ID</p>
+                        <p class="p">PROCESS_DATE</p>
+                        <p class="p">PROCESS_START_DATE</p>
+                        <p class="p">PROCESS_END_DATE</p>
+                        <p class="p">PAYMENT_DATE</p>
+                        <p class="p">PAYROLL_NAME</p>
+                        <p class="p">PAYMENT_REFERENCE</p>
+                        <p class="p">PPM_NAME</p>
+                        <p class="p">BANK_ACCOUNT_NUMBER</p>
+                        <p class="p">BANK_ACCOUNT_TYPE</p>
+                        <p class="p">EXT_BANK_ACCOUNT_ID</p>
+                        <p class="p">IBAN</p>
+                        <p class="p">CHECK_DIGITS</p>
+                        <p class="p">SECONDARY_ACCOUNT_REFERENCE</p>
+                        <p class="p">BRANCH_PARTY_ID</p>
+                        <p class="p">BANK_NAME</p>
+                        <p class="p">BANK_NUMBER</p>
+                        <p class="p">BRANCH_NUMBER</p>
+                        <p class="p">BRANCH_NAME</p>
+                        <p class="p">BIC_CODE</p>
+                        <p class="p">BANK_ACCOUNT_ID</p>
+                        <p class="p">BASE_PAYMENT_TYPE_NAME</p>
+                        <p class="p">PAYROLL_REL_ACTION_ID</p>
+                        <p class="p">RELATIONSHIP_ID</p>
+                        <p class="p">REASON</p>
+                        <p class="p">AMOUNT</p>
+                        <p class="p">FLOW_INSTANCE_NAME</p>
+                        <p class="p">SOURCE</p>
+                        <p class="p">PAYMENT_TYPE_ID</p>
+                        <p class="p">LEGISLATION_CODE</p>
+                        <p class="p">PAYMENT_TYPE_NAME</p>
+                        <p class="p">PROCESS_NAME</p>
+                        <p class="p">PROCESS_NAME_CODE</p>
+                        <p class="p">PREPAY_PROC_SUBMIT_DATE</p>
+                        <p class="p">PAYMENT_PROC_SUBMIT_DATE</p>
+                        <p class="p">PRIORITY</p>
+                        <p class="p">CURRENCY_CODE</p>
+                        <p class="p">PREPAY_REL_ACTION_ID</p>
+                        <p class="p">PREPAY_CUM_REL_ACTION_ID</p>
+                        <p class="p">PAYROLL_ID</p>
+                        <p class="p">CALC_BREAKDOWN_ID</p>
+                        <p class="p">PREPAY_PAYMENT_DATE</p>
+                        <p class="p">PREPAY_PROCESS_DATE</p>
+                        <p class="p">PAYEE_TYPE</p>
+                        <p class="p">PAYEE</p>
+                        <p class="p">PAYEE_ID</p>
+                        <p class="p">PAYROLL_RELATIONSHIP_NUMBER</p>
+                        <p class="p">PERSON_NUMBER</p>
+                        <p class="p">PERSON_ID</p>
+                        <p class="p">LEGISLATIVE_DATA_GROUP_ID</p>
+                        <p class="p">PAY_LOCKING_FLAG</p>
+                        <p class="p">PAY_LOCKING_ACTION</p>
+                        <p class="p">MAKE_EXTERNAL_PAYMENT_FLAG</p>
+                        <p class="p">PREVENT_PAYMENT_FLAG</p>
+                        <p class="p">VOID_PAYMENT_FLAG</p>
+                        <p class="p">ROLLBACK_FLAG</p>
+                        <p class="p">ACCOUNT_NUMBER_VISIBLE_FLAG</p>
+                        <p class="p">REASON_VISIBLE_FLAG</p>
+                        <p class="p">PAYMENT_REF_VISIBLE_FLAG</p>
+                        <p class="p">PPM_NAME_VISIBLE_FLAG</p>
+                        <p class="p">PAYEE_VISIBLE_FLAG</p>
+                        <p class="p">EXP_PMT_DT_VISIBLE_FLAG</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Query</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Query"><colgroup><col style="width:100%"></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry colsep-0 rowsep-0" id="paypaymtsearchresultsvl-6595__entry__3">SQL_Statement</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row rowsep-0">
+                     <td class="entry colsep-0 rowsep-0" headers="paypaymtsearchresultsvl-6595__entry__3">
+                        <p class="p">SELECT SHOW_VOIDED_PAYMENT,</p>
+                        <p class="p">ROLL_UP_PAYMENT_ACTION_ID,</p>
+                        <p class="p">EMP_REL_ACTION_ID,</p>
+                        <p class="p">CANCEL_REL_ACTION_ID,</p>
+                        <p class="p">ORI_PAYMENT_REL_ACTION_ID,</p>
+                        <p class="p">PAYMENT_REL_ACTION_ID,</p>
+                        <p class="p">PRE_PAYMENT_ID,</p>
+                        <p class="p">(SELECT MEANING</p>
+                        <p class="p">FROM HCM_LOOKUPS LK1</p>
+                        <p class="p">WHERE LK1.LOOKUP_TYPE= 'PAY_STATUS'</p>
+                        <p class="p">AND LK1.LOOKUP_CODE =STATUS_CODE</p>
+                        <p class="p">) AS STATUS,</p>
+                        <p class="p">STATUS_CODE,</p>
+                        <p class="p">OPM,</p>
+                        <p class="p">DECODE(STATUS_CODE,'V',</p>
+                        <p class="p">( decode(OBJECT_TYPE,'PRE',</p>
+                        <p class="p">(SELECT pa.payroll_action_id</p>
+                        <p class="p">FROM pay_payroll_actions PA,</p>
+                        <p class="p">pay_payroll_rel_actions pra</p>
+                        <p class="p">WHERE PA.payroll_action_id =PRA.payroll_action_id</p>
+                        <p class="p">AND PRA.PAYROLL_REL_ACTION_ID=PAY_LOCKING_FLAG),</p>
+                        <p class="p">(SELECT pa.payroll_action_id</p>
+                        <p class="p">FROM pay_payroll_actions PA,</p>
+                        <p class="p">pay_object_actions pra</p>
+                        <p class="p">WHERE PA.payroll_action_id =PRA.payroll_action_id</p>
+                        <p class="p">AND PRA.object_action_id=PAY_LOCKING_FLAG)</p>
+                        <p class="p">)),'MR',</p>
+                        <p class="p">(SELECT pa.payroll_action_id</p>
+                        <p class="p">FROM pay_payroll_actions PA,</p>
+                        <p class="p">pay_payroll_rel_actions PRA</p>
+                        <p class="p">WHERE PA.payroll_action_id =PRA.payroll_action_id</p>
+                        <p class="p">AND PRA.PAYROLL_REL_ACTION_ID=nvl(EMP_REL_ACTION_ID,PAYMENT_REL_ACTION_ID)</p>
+                        <p class="p">),'C',</p>
+                        <p class="p">(SELECT pa.payroll_action_id</p>
+                        <p class="p">FROM pay_payroll_actions PA,</p>
+                        <p class="p">pay_payroll_rel_actions PRA</p>
+                        <p class="p">WHERE PA.payroll_action_id =PRA.payroll_action_id</p>
+                        <p class="p">AND PRA.PAYROLL_REL_ACTION_ID=nvl(CANCEL_REL_ACTION_ID,PAYMENT_REL_ACTION_ID)</p>
+                        <p class="p">),payroll_action_id) AS PAYROLL_ACTION_ID,</p>
+                        <p class="p">PAYMENT_PAYROLL_ACTION_ID,</p>
+                        <p class="p">DECODE(STATUS_CODE,'V',</p>
+                        <p class="p">(</p>
+                        <p class="p">decode(OBJECT_TYPE,'PRE',</p>
+                        <p class="p">(SELECT pa.EFFECTIVE_DATE</p>
+                        <p class="p">FROM pay_payroll_actions PA,</p>
+                        <p class="p">pay_payroll_rel_actions pra</p>
+                        <p class="p">WHERE PA.payroll_action_id =PRA.payroll_action_id</p>
+                        <p class="p">AND PRA.PAYROLL_REL_ACTION_ID=PAY_LOCKING_FLAG),</p>
+                        <p class="p">(SELECT pa.EFFECTIVE_DATE</p>
+                        <p class="p">FROM pay_payroll_actions PA,</p>
+                        <p class="p">pay_object_actions pra</p>
+                        <p class="p">WHERE PA.payroll_action_id =PRA.payroll_action_id</p>
+                        <p class="p">AND PRA.object_action_id=PAY_LOCKING_FLAG)</p>
+                        <p class="p">)</p>
+                        <p class="p">),PROCESS_DATE) AS PROCESS_DATE,</p>
+                        <p class="p">process_start_date,process_end_date,</p>
+                        <p class="p">PAYMENT_DATE,</p>
+                        <p class="p">PAYROLL_NAME,</p>
+                        <p class="p">decode(ORI_PAYMENT_REL_ACTION_ID,null,</p>
+                        <p class="p">decode(SHOW_VOIDED_PAYMENT,'Y',</p>
+                        <p class="p">decode(STATUS_CODE,'MR',nvl((select p1.SERIAL_NUMBER from pay_payroll_rel_actions p1</p>
+                        <p class="p">where p1.payroll_rel_action_id=nvl(EMP_REL_ACTION_ID,PAYMENT_REL_ACTION_ID)),nvl(EMP_REL_ACTION_ID,PAYMENT_REL_ACTION_ID)),</p>
+                        <p class="p">'C',(select p1.SERIAL_NUMBER from pay_payroll_rel_actions p1 where p1.payroll_rel_action_id=CANCEL_REL_ACTION_ID)</p>
+                        <p class="p">,nvl(PAYMENT_REFERENCE,PAYMENT_REL_ACTION_ID)),</p>
+                        <p class="p">decode(STATUS_CODE,'MR',nvl((select p1.SERIAL_NUMBER from pay_payroll_rel_actions p1</p>
+                        <p class="p">where p1.payroll_rel_action_id=nvl(EMP_REL_ACTION_ID,PAYMENT_REL_ACTION_ID)),nvl(EMP_REL_ACTION_ID,PAYMENT_REL_ACTION_ID)),</p>
+                        <p class="p">'C',(select p1.SERIAL_NUMBER from pay_payroll_rel_actions p1 where p1.payroll_rel_action_id=PAYMENT_REL_ACTION_ID)</p>
+                        <p class="p">,nvl(PAYMENT_REFERENCE,PAYMENT_REL_ACTION_ID))),</p>
+                        <p class="p">DECODE(STATUS_CODE,'MR',NVL((select p1.SERIAL_NUMBER from pay_payroll_rel_actions p1 where p1.payroll_rel_action_id=PAYMENT_REL_ACTION_ID),PAYMENT_REL_ACTION_ID),</p>
+                        <p class="p">'C',NVL((select p1.SERIAL_NUMBER from pay_payroll_rel_actions p1 where p1.payroll_rel_action_id=ORI_PAYMENT_REL_ACTION_ID),ORI_PAYMENT_REL_ACTION_ID)</p>
+                        <p class="p">,NVL(PAYMENT_REFERENCE,PAYMENT_REL_ACTION_ID))) AS PAYMENT_REFERENCE,</p>
+                        <p class="p">DECODE(PAYEE_TYPE,'ORGANIZATION',PAYEE,PPM_NAME) AS PPM_NAME,</p>
+                        <p class="p">DECODE(STATUS_CODE,'MR',NULL,BANK_ACCOUNT_NUMBER) AS BANK_ACCOUNT_NUMBER,</p>
+                        <p class="p">DECODE(STATUS_CODE,'MR',NULL,BANK_ACCOUNT_TYPE) AS BANK_ACCOUNT_TYPE,</p>
+                        <p class="p">DECODE(STATUS_CODE,'MR',NULL,EXT_BANK_ACCOUNT_ID) EXT_BANK_ACCOUNT_ID,</p>
+                        <p class="p">DECODE(STATUS_CODE,'MR',NULL,IBAN) IBAN,</p>
+                        <p class="p">DECODE(STATUS_CODE,'MR',NULL,CHECK_DIGITS) CHECK_DIGITS,</p>
+                        <p class="p">DECODE(STATUS_CODE,'MR',NULL,SECONDARY_ACCOUNT_REFERENCE) SECONDARY_ACCOUNT_REFERENCE,</p>
+                        <p class="p">DECODE(STATUS_CODE,'MR',NULL,BRANCH_PARTY_ID) BRANCH_PARTY_ID,</p>
+                        <p class="p">DECODE(STATUS_CODE,'MR',NULL,BANK_NAME) BANK_NAME,</p>
+                        <p class="p">DECODE(STATUS_CODE,'MR',NULL,BANK_NUMBER) BANK_NUMBER,</p>
+                        <p class="p">DECODE(STATUS_CODE,'MR',NULL,BRANCH_NUMBER) BRANCH_NUMBER,</p>
+                        <p class="p">DECODE(STATUS_CODE,'MR',NULL,BRANCH_NAME) BRANCH_NAME,</p>
+                        <p class="p">DECODE(STATUS_CODE,'MR',NULL,BIC_CODE) BIC_CODE,</p>
+                        <p class="p">DECODE(STATUS_CODE,'MR',NULL,BANK_ACCOUNT_ID) BANK_ACCOUNT_ID,</p>
+                        <p class="p">BASE_PAYMENT_TYPE_NAME,</p>
+                        <p class="p">PAYROLL_REL_ACTION_ID,</p>
+                        <p class="p">RELATIONSHIP_ID,</p>
+                        <p class="p">decode(status_code,'V',</p>
+                        <p class="p">(SELECT FLOW_PARAM_VALUE</p>
+                        <p class="p">FROM</p>
+                        <p class="p">PAY_FLOW_PARAMETERS_VL FPP,</p>
+                        <p class="p">PAY_FLOW_PARAM_VALUES FPVP</p>
+                        <p class="p">WHERE FPP.BASE_FLOW_PARAMETER_NAME = 'REASON'</p>
+                        <p class="p">AND FPP.BASE_FLOW_PARAMETER_ID = FPVP.BASE_FLOW_PARAMETER_ID</p>
+                        <p class="p">AND FPVP.FLOW_INSTANCE_ID=</p>
+                        <p class="p">(SELECT MAX(FLOW_INSTANCE_ID) FLOW_INSTANCE_ID</p>
+                        <p class="p">FROM PAY_FLOW_PARAM_VALUES FPV ,</p>
+                        <p class="p">PAY_FLOW_PARAMETERS_VL FP, PAY_FLOWS PF</p>
+                        <p class="p">WHERE FP.BASE_FLOW_PARAMETER_NAME = 'PERSON_PROCESS'</p>
+                        <p class="p">AND FP.BASE_FLOW_PARAMETER_ID = FPV.BASE_FLOW_PARAMETER_ID</p>
+                        <p class="p">AND FPV.FLOW_PARAM_VALUE = PAYMENT_REL_ACTION_ID</p>
+                        <p class="p">AND PF.FLOW_ID= FP.BASE_FLOW_ID</p>
+                        <p class="p">AND PF.BASE_FLOW_NAME='ORA_VOID_PAYMENT')),</p>
+                        <p class="p">'C',</p>
+                        <p class="p">(SELECT FLOW_PARAM_VALUE</p>
+                        <p class="p">FROM</p>
+                        <p class="p">PAY_FLOW_PARAMETERS_VL FPP,</p>
+                        <p class="p">PAY_FLOW_PARAM_VALUES FPVP</p>
+                        <p class="p">WHERE FPP.BASE_FLOW_PARAMETER_NAME = 'REASON'</p>
+                        <p class="p">AND FPP.BASE_FLOW_PARAMETER_ID = FPVP.BASE_FLOW_PARAMETER_ID</p>
+                        <p class="p">AND FPVP.FLOW_INSTANCE_ID=</p>
+                        <p class="p">(SELECT MAX(FLOW_INSTANCE_ID) FLOW_INSTANCE_ID</p>
+                        <p class="p">FROM PAY_FLOW_PARAM_VALUES FPV ,</p>
+                        <p class="p">PAY_FLOW_PARAMETERS_VL FP, PAY_FLOWS PF</p>
+                        <p class="p">WHERE FP.BASE_FLOW_PARAMETER_NAME = 'PRE_PAYMENT_ID'</p>
+                        <p class="p">AND FP.BASE_FLOW_PARAMETER_ID = FPV.BASE_FLOW_PARAMETER_ID</p>
+                        <p class="p">AND FPV.FLOW_PARAM_VALUE = PRE_PAYMENT_ID</p>
+                        <p class="p">AND PF.FLOW_ID= FP.BASE_FLOW_ID</p>
+                        <p class="p">AND PF.BASE_FLOW_NAME='ORA_CANCEL_PAYMENT')),</p>
+                        <p class="p">'MR',</p>
+                        <p class="p">(SELECT FLOW_PARAM_VALUE</p>
+                        <p class="p">FROM</p>
+                        <p class="p">PAY_FLOW_PARAMETERS_VL FPP,</p>
+                        <p class="p">PAY_FLOW_PARAM_VALUES FPVP</p>
+                        <p class="p">WHERE FPP.BASE_FLOW_PARAMETER_NAME = 'REASON'</p>
+                        <p class="p">AND FPP.BASE_FLOW_PARAMETER_ID = FPVP.BASE_FLOW_PARAMETER_ID</p>
+                        <p class="p">AND FPVP.FLOW_INSTANCE_ID=</p>
+                        <p class="p">(SELECT MAX(FLOW_INSTANCE_ID) FLOW_INSTANCE_ID</p>
+                        <p class="p">FROM PAY_FLOW_PARAM_VALUES FPV ,</p>
+                        <p class="p">PAY_FLOW_PARAMETERS_VL FP, PAY_FLOWS PF</p>
+                        <p class="p">WHERE FP.BASE_FLOW_PARAMETER_NAME = 'PRE_PAYMENT_ID'</p>
+                        <p class="p">AND FP.BASE_FLOW_PARAMETER_ID = FPV.BASE_FLOW_PARAMETER_ID</p>
+                        <p class="p">AND FPV.FLOW_PARAM_VALUE = PRE_PAYMENT_ID</p>
+                        <p class="p">AND PF.FLOW_ID= FP.BASE_FLOW_ID</p>
+                        <p class="p">AND PF.BASE_FLOW_NAME='ORA_EXTERNAL_MANUAL_PAYMENT')),</p>
+                        <p class="p">NULL) AS REASON,</p>
+                        <p class="p">AMOUNT,</p>
+                        <p class="p">decode(status_code,'V',</p>
+                        <p class="p">(SELECT INSTANCE_NAME</p>
+                        <p class="p">FROM PAY_FLOW_INSTANCES PFIP</p>
+                        <p class="p">WHERE PFIP.FLOW_INSTANCE_ID=</p>
+                        <p class="p">(SELECT MAX(FLOW_INSTANCE_ID) FLOW_INSTANCE_ID</p>
+                        <p class="p">FROM PAY_FLOW_PARAM_VALUES FPV ,</p>
+                        <p class="p">PAY_FLOW_PARAMETERS_VL FP, PAY_FLOWS PF</p>
+                        <p class="p">WHERE FP.BASE_FLOW_PARAMETER_NAME = 'PERSON_PROCESS'</p>
+                        <p class="p">AND FP.BASE_FLOW_PARAMETER_ID = FPV.BASE_FLOW_PARAMETER_ID</p>
+                        <p class="p">AND FPV.FLOW_PARAM_VALUE = PAYMENT_REL_ACTION_ID</p>
+                        <p class="p">AND PF.FLOW_ID= FP.BASE_FLOW_ID</p>
+                        <p class="p">AND PF.BASE_FLOW_NAME='ORA_VOID_PAYMENT')),</p>
+                        <p class="p">'C',</p>
+                        <p class="p">(SELECT INSTANCE_NAME</p>
+                        <p class="p">FROM PAY_FLOW_INSTANCES PFIP</p>
+                        <p class="p">WHERE PFIP.FLOW_INSTANCE_ID=</p>
+                        <p class="p">(SELECT MAX(FLOW_INSTANCE_ID) FLOW_INSTANCE_ID</p>
+                        <p class="p">FROM PAY_FLOW_PARAM_VALUES FPV ,</p>
+                        <p class="p">PAY_FLOW_PARAMETERS_VL FP, PAY_FLOWS PF</p>
+                        <p class="p">WHERE FP.BASE_FLOW_PARAMETER_NAME = 'PRE_PAYMENT_ID'</p>
+                        <p class="p">AND FP.BASE_FLOW_PARAMETER_ID = FPV.BASE_FLOW_PARAMETER_ID</p>
+                        <p class="p">AND FPV.FLOW_PARAM_VALUE = PRE_PAYMENT_ID</p>
+                        <p class="p">AND PF.FLOW_ID= FP.BASE_FLOW_ID</p>
+                        <p class="p">AND PF.BASE_FLOW_NAME='ORA_CANCEL_PAYMENT')),</p>
+                        <p class="p">'MR',</p>
+                        <p class="p">(SELECT INSTANCE_NAME</p>
+                        <p class="p">FROM PAY_FLOW_INSTANCES PFIP</p>
+                        <p class="p">WHERE PFIP.FLOW_INSTANCE_ID=</p>
+                        <p class="p">(SELECT MAX(FLOW_INSTANCE_ID) FLOW_INSTANCE_ID</p>
+                        <p class="p">FROM PAY_FLOW_PARAM_VALUES FPV ,</p>
+                        <p class="p">PAY_FLOW_PARAMETERS_VL FP, PAY_FLOWS PF</p>
+                        <p class="p">WHERE FP.BASE_FLOW_PARAMETER_NAME = 'PRE_PAYMENT_ID'</p>
+                        <p class="p">AND FP.BASE_FLOW_PARAMETER_ID = FPV.BASE_FLOW_PARAMETER_ID</p>
+                        <p class="p">AND FPV.FLOW_PARAM_VALUE = PRE_PAYMENT_ID</p>
+                        <p class="p">AND PF.FLOW_ID= FP.BASE_FLOW_ID</p>
+                        <p class="p">AND PF.BASE_FLOW_NAME='ORA_EXTERNAL_MANUAL_PAYMENT')),</p>
+                        <p class="p">NULL) FLOW_INSTANCE_NAME,</p>
+                        <p class="p">SOURCE,</p>
+                        <p class="p">PAYMENT_TYPE_ID,</p>
+                        <p class="p">LEGISLATION_CODE,</p>
+                        <p class="p">PAYMENT_TYPE_NAME,</p>
+                        <p class="p">PROCESS_NAME,</p>
+                        <p class="p">PROCESS_NAME_CODE,</p>
+                        <p class="p">PREPAY_PROC_SUBMIT_DATE,</p>
+                        <p class="p">PAYMENT_PROC_SUBMIT_DATE,</p>
+                        <p class="p">PRIORITY,</p>
+                        <p class="p">CURRENCY_CODE,</p>
+                        <p class="p">PREPAY_REL_ACTION_ID,</p>
+                        <p class="p">PREPAY_CUM_REL_ACTION_ID,</p>
+                        <p class="p">PAYROLL_ID,</p>
+                        <p class="p">CALC_BREAKDOWN_ID,</p>
+                        <p class="p">PREPAY_PAYMENT_DATE,</p>
+                        <p class="p">PREPAY_PROCESS_DATE,</p>
+                        <p class="p">PAYEE_TYPE,</p>
+                        <p class="p">PAYEE,</p>
+                        <p class="p">PAYEE_ID,</p>
+                        <p class="p">PAYROLL_RELATIONSHIP_NUMBER,</p>
+                        <p class="p">PERSON_NUMBER,</p>
+                        <p class="p">PERSON_ID,</p>
+                        <p class="p">LEGISLATIVE_DATA_GROUP_ID,</p>
+                        <p class="p">PAY_LOCKING_FLAG,</p>
+                        <p class="p">PAY_LOCKING_ACTION,</p>
+                        <p class="p">(Case when ROLL_UP_PAYMENT_ACTION_ID is not null</p>
+                        <p class="p">then 'N'</p>
+                        <p class="p">else</p>
+                        <p class="p">DECODE(PAY_LOCKING_FLAG, -1,(DECODE(STATUS_CODE,'U','Y','V','Y','N')),DECODE(</p>
+                        <p class="p">(SELECT ACTION_TYPE FROM pay_payroll_actions PA,</p>
+                        <p class="p">pay_payroll_rel_actions PRA WHERE</p>
+                        <p class="p">PA.payroll_action_id=PRA.payroll_action_id</p>
+                        <p class="p">AND PRA.PAYROLL_REL_ACTION_ID =PAY_LOCKING_FLAG</p>
+                        <p class="p">) ,'D',decode((select max(1)</p>
+                        <p class="p">from</p>
+                        <p class="p">pay_payroll_rel_actions paac2,</p>
+                        <p class="p">pay_payroll_rel_actions paac,</p>
+                        <p class="p">pay_action_interlocks pai</p>
+                        <p class="p">where pai.locking_action_id =PAY_LOCKING_FLAG</p>
+                        <p class="p">and pai.locked_action_id = paac.payroll_rel_action_id</p>
+                        <p class="p">and paac.pre_payment_id = paac2.pre_payment_id</p>
+                        <p class="p">and paac2.action_sequence &gt;</p>
+                        <p class="p">paac.action_sequence),1,'N','Y'),'N'))</p>
+                        <p class="p">end) AS MAKE_EXTERNAL_PAYMENT_FLAG,</p>
+                        <p class="p">(Case when ROLL_UP_PAYMENT_ACTION_ID is not null</p>
+                        <p class="p">then 'N'</p>
+                        <p class="p">else</p>
+                        <p class="p">DECODE(PAY_LOCKING_FLAG, -1,(DECODE(STATUS_CODE,'U','Y','V','Y','N')),DECODE(</p>
+                        <p class="p">(SELECT ACTION_TYPE FROM pay_payroll_actions PA,</p>
+                        <p class="p">pay_payroll_rel_actions PRA WHERE</p>
+                        <p class="p">PA.payroll_action_id=PRA.payroll_action_id</p>
+                        <p class="p">AND PRA.PAYROLL_REL_ACTION_ID =PAY_LOCKING_FLAG</p>
+                        <p class="p">) ,'D',decode((select max(1)</p>
+                        <p class="p">from</p>
+                        <p class="p">pay_payroll_rel_actions paac2,</p>
+                        <p class="p">pay_payroll_rel_actions paac,</p>
+                        <p class="p">pay_action_interlocks pai</p>
+                        <p class="p">where pai.locking_action_id =PAY_LOCKING_FLAG</p>
+                        <p class="p">and pai.locked_action_id = paac.payroll_rel_action_id</p>
+                        <p class="p">and paac.pre_payment_id = paac2.pre_payment_id</p>
+                        <p class="p">and paac2.action_sequence &gt;</p>
+                        <p class="p">paac.action_sequence),1,'N','Y'),'N'))</p>
+                        <p class="p">end) AS PREVENT_PAYMENT_FLAG,</p>
+                        <p class="p">(Case when ROLL_UP_PAYMENT_ACTION_ID is not null</p>
+                        <p class="p">then 'N'</p>
+                        <p class="p">else</p>
+                        <p class="p">DECODE(STATUS_CODE,'P','Y','T','Y','N')</p>
+                        <p class="p">end) AS VOID_PAYMENT_FLAG,</p>
+                        <p class="p">(Case when ROLL_UP_PAYMENT_ACTION_ID is not null</p>
+                        <p class="p">then 'N'</p>
+                        <p class="p">else</p>
+                        <p class="p">decode(STATUS_CODE,'C','Y',</p>
+                        <p class="p">DECODE(PAY_LOCKING_FLAG,</p>
+                        <p class="p">-1,(DECODE(STATUS_CODE,'U','N','R','N','T','N','Y')), DECODE(</p>
+                        <p class="p">(SELECT ACTION_TYPE FROM pay_payroll_actions PA,</p>
+                        <p class="p">pay_payroll_rel_actions PRA WHERE</p>
+                        <p class="p">PA.payroll_action_id=PRA.payroll_action_id</p>
+                        <p class="p">AND PRA.PAYROLL_REL_ACTION_ID =PAY_LOCKING_FLAG</p>
+                        <p class="p">) ,'D',</p>
+                        <p class="p">decode((select max(1)</p>
+                        <p class="p">from</p>
+                        <p class="p">pay_payroll_rel_actions paac2,</p>
+                        <p class="p">pay_payroll_rel_actions paac,</p>
+                        <p class="p">pay_action_interlocks pai</p>
+                        <p class="p">where pai.locking_action_id =PAY_LOCKING_FLAG</p>
+                        <p class="p">and pai.locked_action_id = paac.payroll_rel_action_id</p>
+                        <p class="p">and paac.pre_payment_id = paac2.pre_payment_id</p>
+                        <p class="p">and paac2.action_sequence &gt;</p>
+                        <p class="p">paac.action_sequence),1,'N','Y')</p>
+                        <p class="p">,'N')))</p>
+                        <p class="p">end) AS ROLLBACK_FLAG,</p>
+                        <p class="p">'Y' AS ACCOUNT_NUMBER_VISIBLE_FLAG,</p>
+                        <p class="p">'Y' AS REASON_VISIBLE_FLAG,</p>
+                        <p class="p">'Y' AS PAYMENT_REF_VISIBLE_FLAG,</p>
+                        <p class="p">DECODE(PAYEE_TYPE,'ORGANIZATION','Y','PERSON',DECODE(STATUS_CODE,'MR','N','Y'),'N')</p>
+                        <p class="p">AS PPM_NAME_VISIBLE_FLAG,</p>
+                        <p class="p">DECODE(PAYEE_TYPE,'ORGANIZATION','Y','N') AS PAYEE_VISIBLE_FLAG, DECODE(STATUS_CODE,'U','Y','N') AS EXP_PMT_DT_VISIBLE_FLAG</p>
+                        <p class="p">FROM(</p>
+                        <p class="p">SELECT decode(EMP_REL_ACTION_ID,null,decode(CANCEL_REL_ACTION_ID,null,'N','Y'),decode(PAY_LOCKING_FLAG,-1,'N','Y')) SHOW_VOIDED_PAYMENT,</p>
+                        <p class="p">HR_PRE_PAY.PAYMENT_STATUS(DECODE(PAYMENT_REL_ACTION_ID,NULL,PRE_PAYMENT_ID,</p>
+                        <p class="p">decode(CANCEL_REL_ACTION_ID,null,PAYMENT_REL_ACTION_ID,CANCEL_REL_ACTION_ID)),</p>
+                        <p class="p">DECODE(PAYMENT_REL_ACTION_ID,NULL,PROCESS_NAME_CODE,</p>
+                        <p class="p">decode(CANCEL_REL_ACTION_ID,null,PAY_PROCESS_NAME_CODE,'E'))) AS STATUS_CODE,</p>
+                        <p class="p">HR_PRE_PAY.GET_PAYMENT_DATE(DECODE(PAYMENT_REL_ACTION_ID,NULL,PRE_PAYMENT_ID,</p>
+                        <p class="p">decode(CANCEL_REL_ACTION_ID,null,PAYMENT_REL_ACTION_ID,CANCEL_REL_ACTION_ID)),</p>
+                        <p class="p">DECODE(PAYMENT_REL_ACTION_ID,NULL,PROCESS_NAME_CODE,</p>
+                        <p class="p">decode(CANCEL_REL_ACTION_ID,null,PAY_PROCESS_NAME_CODE,'E'))) AS PAYMENT_DATE,</p>
+                        <p class="p">OPM,PAYROLL_ACTION_ID,PAYMENT_PAYROLL_ACTION_ID,PROCESS_DATE,process_start_date,process_end_date,PAYROLL_NAME,PAYMENT_REFERENCE,PPM_NAME,BANK_ACCOUNT_NUMBER,</p>
+                        <p class="p">BANK_ACCOUNT_TYPE, EXT_BANK_ACCOUNT_ID, IBAN, CHECK_DIGITS, SECONDARY_ACCOUNT_REFERENCE, BRANCH_PARTY_ID, BANK_NAME,</p>
+                        <p class="p">BANK_NUMBER, BRANCH_NUMBER, BRANCH_NAME, BIC_CODE, BANK_ACCOUNT_ID, BASE_PAYMENT_TYPE_NAME, PAYROLL_REL_ACTION_ID,</p>
+                        <p class="p">RELATIONSHIP_ID, PRE_PAYMENT_ID, AMOUNT, SOURCE, PAYMENT_TYPE_ID, LEGISLATION_CODE, PAYMENT_TYPE_NAME, PROCESS_NAME,</p>
+                        <p class="p">PROCESS_NAME_CODE,PREPAY_PROC_SUBMIT_DATE,</p>
+                        <p class="p">PAYMENT_PROC_SUBMIT_DATE,</p>
+                        <p class="p">PRIORITY, CURRENCY_CODE, PREPAY_REL_ACTION_ID, PREPAY_CUM_REL_ACTION_ID, PAYROLL_ID, CALC_BREAKDOWN_ID, PREPAY_PAYMENT_DATE,</p>
+                        <p class="p">PREPAY_PROCESS_DATE, PAYMENT_REL_ACTION_ID, PAYEE_TYPE, PAYEE, PAYEE_ID , PAYROLL_RELATIONSHIP_NUMBER, PERSON_NUMBER, PERSON_ID,</p>
+                        <p class="p">LEGISLATIVE_DATA_GROUP_ID, EMP_REL_ACTION_ID, CANCEL_REL_ACTION_ID, PAY_LOCKING_FLAG, PAY_LOCKING_ACTION,ORI_PAYMENT_REL_ACTION_ID,</p>
+                        <p class="p">ROLL_UP_PAYMENT_ACTION_ID,OBJECT_TYPE</p>
+                        <p class="p">FROM</p>
+                        <p class="p">( SELECT DISTINCT</p>
+                        <p class="p">OPMTL.ORG_PAYMENT_METHOD_NAME AS OPM,</p>
+                        <p class="p">AAC1.PAYROLL_ACTION_ID,</p>
+                        <p class="p">PAAC1.PAYROLL_ACTION_ID AS PAYMENT_PAYROLL_ACTION_ID,</p>
+                        <p class="p">NVL(PPAC1.EFFECTIVE_DATE,PAC1.EFFECTIVE_DATE) AS PROCESS_DATE,</p>
+                        <p class="p">PPAC1.start_date process_start_date,</p>
+                        <p class="p">PPAC1.end_date process_end_date,</p>
+                        <p class="p">PPAY.PAYROLL_NAME,</p>
+                        <p class="p">PAAC1.SERIAL_NUMBER AS PAYMENT_REFERENCE,</p>
+                        <p class="p">PPM.NAME AS PPM_NAME,</p>
+                        <p class="p">IEBA.MASKED_BANK_ACCOUNT_NUM AS BANK_ACCOUNT_NUMBER,</p>
+                        <p class="p">IEBA.BANK_ACCOUNT_TYPE,</p>
+                        <p class="p">IEBA.EXT_BANK_ACCOUNT_ID,</p>
+                        <p class="p">IEBA.MASKED_IBAN IBAN,</p>
+                        <p class="p">IEBA.CHECK_DIGITS,</p>
+                        <p class="p">IEBA.SECONDARY_ACCOUNT_REFERENCE,</p>
+                        <p class="p">CABB.BRANCH_PARTY_ID,</p>
+                        <p class="p">CABB.BANK_NAME,</p>
+                        <p class="p">CABB.BANK_NUMBER,</p>
+                        <p class="p">CABB.BRANCH_NUMBER,</p>
+                        <p class="p">CABB.BANK_BRANCH_NAME BRANCH_NAME,</p>
+                        <p class="p">CABB.EFT_SWIFT_CODE BIC_CODE,</p>
+                        <p class="p">PPM.BANK_ACCOUNT_ID AS BANK_ACCOUNT_ID,</p>
+                        <p class="p">PPTLEG.BASE_PAYMENT_TYPE_NAME,</p>
+                        <p class="p">PPP.PAYROLL_REL_ACTION_ID,</p>
+                        <p class="p">PPR.PAYROLL_RELATIONSHIP_ID AS RELATIONSHIP_ID,</p>
+                        <p class="p">PPP.PRE_PAYMENT_ID,</p>
+                        <p class="p">PPP.VALUE AMOUNT,</p>
+                        <p class="p">(SELECT ORG_PAYMENT_METHOD_NAME FROM PAY_ORG_PAY_METHODS_VL org</p>
+                        <p class="p">WHERE org.PARENT_ORG_PAY_METHOD_ID=OPM.ORG_PAYMENT_METHOD_ID</p>
+                        <p class="p">AND org.ORG_PAYMENT_METHOD_ID= PPP.PAYER_ORG_PAYMENT_METHOD_ID</p>
+                        <p class="p">AND PAC1.EFFECTIVE_DATE BETWEEN org.effective_start_date AND org.effective_end_date</p>
+                        <p class="p">AND TYPE='PAYER') AS SOURCE,</p>
+                        <p class="p">PPT.PAYMENT_TYPE_ID,</p>
+                        <p class="p">decode(PPTLEG.BASE_PAYMENT_TYPE_NAME,'International Transfer',CABB.BANK_HOME_COUNTRY,PPTLEG.LEGISLATION_CODE) LEGISLATION_CODE,</p>
+                        <p class="p">PPTLEGTL.PAYMENT_TYPE_NAME,</p>
+                        <p class="p">LO2.MEANING AS PROCESS_NAME,</p>
+                        <p class="p">PAC1.ACTION_TYPE AS PROCESS_NAME_CODE,</p>
+                        <p class="p">PPAC1.action_type AS PAY_PROCESS_NAME_CODE,</p>
+                        <p class="p">FTI.CREATION_DATE AS PREPAY_PROC_SUBMIT_DATE,</p>
+                        <p class="p">PFTI.CREATION_DATE AS PAYMENT_PROC_SUBMIT_DATE,</p>
+                        <p class="p">PPM.PRIORITY,</p>
+                        <p class="p">OPM.CURRENCY_CODE,</p>
+                        <p class="p">PPP.PAYROLL_REL_ACTION_ID PREPAY_REL_ACTION_ID,</p>
+                        <p class="p">PPP.PAYROLL_REL_ACTION_ID PREPAY_CUM_REL_ACTION_ID,</p>
+                        <p class="p">PAC1.PAYROLL_ID,</p>
+                        <p class="p">PPP.CALC_BREAKDOWN_ID,</p>
+                        <p class="p">PPP.EFFECTIVE_DATE PREPAY_PAYMENT_DATE,</p>
+                        <p class="p">PAC1.EFFECTIVE_DATE PREPAY_PROCESS_DATE,</p>
+                        <p class="p">PAAC1.PAYROLL_REL_ACTION_ID PAYMENT_REL_ACTION_ID,</p>
+                        <p class="p">DECODE(PPP.THIRD_PARTY_PAYEE_ID,NULL,'PERSON','ORGANIZATION')</p>
+                        <p class="p">PAYEE_TYPE,</p>
+                        <p class="p">DECODE(PPP.THIRD_PARTY_PAYEE_ID,NULL,PEO.FULL_NAME,</p>
+                        <p class="p">(SELECT PARTYEO.PARTY_NAME</p>
+                        <p class="p">FROM HZ_PARTIES PARTYEO,</p>
+                        <p class="p">HZ_PARTY_USG_ASSIGNMENTS PARTYUSAGEASSIGNMENTEO</p>
+                        <p class="p">WHERE PARTYEO.PARTY_ID =</p>
+                        <p class="p">PARTYUSAGEASSIGNMENTEO.PARTY_ID</p>
+                        <p class="p">AND PARTYUSAGEASSIGNMENTEO.PARTY_USAGE_CODE IN</p>
+                        <p class="p">('EXTERNAL_PAYEE','PROFESSIONAL_BODY','PENSION_PROVIDER','PAYMENT_ISSUING_AUTHORITY','DISABILITY_ORGANIZATION','BARGAINING_ASSOCIATION')</p>
+                        <p class="p">AND PPP.THIRD_PARTY_PAYEE_ID =PARTYEO.PARTY_ID</p>
+                        <p class="p">)) PAYEE,</p>
+                        <p class="p">PPP.THIRD_PARTY_PAYEE_ID AS PAYEE_ID ,</p>
+                        <p class="p">PPR.PAYROLL_RELATIONSHIP_NUMBER,</p>
+                        <p class="p">PNM.PERSON_NUMBER,</p>
+                        <p class="p">PNM.PERSON_ID,</p>
+                        <p class="p">PPR.LEGISLATIVE_DATA_GROUP_ID AS LEGISLATIVE_DATA_GROUP_ID,</p>
+                        <p class="p">extcal.pmt_object_action_id ORI_PAYMENT_REL_ACTION_ID,</p>
+                        <p class="p">decode(OPM.ROLLUP_PAYMENT_FLAG,'N',null,</p>
+                        <p class="p">(select PAYROLL_RELATIONSHIP_ACTION_ID from pay_contrib_payments pcp</p>
+                        <p class="p">where pcp.CONTRIBUTING_PRE_PAYMENT_ID=ppp.PRE_PAYMENT_ID</p>
+                        <p class="p">and rownum=1 )) ROLL_UP_PAYMENT_ACTION_ID,</p>
+                        <p class="p">decode(extcal.payment_reason,'ORA_EXTERNAL_PAYMENT',extcal.emp_object_action_id,null) EMP_REL_ACTION_ID,</p>
+                        <p class="p">decode(extcal.payment_reason,'ORA_PREVENT_PAYMENT',extcal.emp_object_action_id,null) CANCEL_REL_ACTION_ID,</p>
+                        <p class="p">decode(PAAC1.object_type,'PRE',</p>
+                        <p class="p">nvl((select pralk.PAYROLL_REL_ACTION_ID</p>
+                        <p class="p">from</p>
+                        <p class="p">pay_payroll_actions ppalk,</p>
+                        <p class="p">pay_action_interlocks plk,</p>
+                        <p class="p">PAY_PAYROLL_REL_ACTIONS pralk</p>
+                        <p class="p">where plk.locked_action_id=PAAC1.PAYROLL_REL_ACTION_ID</p>
+                        <p class="p">and pralk.PAYROLL_REL_ACTION_ID = plk.locking_action_id</p>
+                        <p class="p">and pralk.payroll_action_id = ppalk.payroll_action_id</p>
+                        <p class="p">and ppalk.action_type='D'),-1),</p>
+                        <p class="p">nvl((select pralk.OBJECT_ACTION_ID</p>
+                        <p class="p">from</p>
+                        <p class="p">pay_payroll_actions ppalk,</p>
+                        <p class="p">pay_action_interlocks plk,</p>
+                        <p class="p">pay_object_actions pralk</p>
+                        <p class="p">where plk.locked_action_id=PAAC1.PAYROLL_REL_ACTION_ID</p>
+                        <p class="p">and pralk.object_ACTION_ID = plk.locking_action_id</p>
+                        <p class="p">and pralk.payroll_action_id = ppalk.payroll_action_id</p>
+                        <p class="p">and ppalk.action_type='D'),-1)) PAY_LOCKING_FLAG,</p>
+                        <p class="p">null PAY_LOCKING_ACTION,</p>
+                        <p class="p">PPAC1.payment_reason,</p>
+                        <p class="p">PAAC1.OBJECT_TYPE</p>
+                        <p class="p">FROM PAY_ORG_PAY_METHODS_TL OPMTL,</p>
+                        <p class="p">PAY_PAYMENT_TYPES_TL PPTTL,</p>
+                        <p class="p">PAY_ORG_PAY_METHODS_F OPM,</p>
+                        <p class="p">PAY_PRE_PAYMENTS PPP,</p>
+                        <p class="p">PAY_PERSON_PAY_METHODS_F PPM,</p>
+                        <p class="p">HCM_LOOKUPS LO1,</p>
+                        <p class="p">HCM_LOOKUPS LO2,</p>
+                        <p class="p">PAY_PAYMENT_TYPES PPT,</p>
+                        <p class="p">PAY_PAYROLL_REL_ACTIONS AAC1,</p>
+                        <p class="p">PAY_PAYROLL_ACTIONS PAC1,</p>
+                        <p class="p">(select pra.object_action_id PAYROLL_REL_ACTION_ID, pra.serial_number,</p>
+                        <p class="p">pra.payroll_action_id,pcp.CONTRIBUTING_PRE_PAYMENT_ID PRE_PAYMENT_ID,'POA' object_type</p>
+                        <p class="p">from pay_contrib_payments pcp</p>
+                        <p class="p">,pay_object_actions pra</p>
+                        <p class="p">,pay_payroll_actions ppa</p>
+                        <p class="p">where pcp.pre_payment_id=pra.object_id</p>
+                        <p class="p">and pra.object_type in ('PRE_PAYMENT_ID','PPP')</p>
+                        <p class="p">and pra.action_status='C'</p>
+                        <p class="p">and ppa.action_type &lt;&gt; 'D'</p>
+                        <p class="p">and ppa.payroll_action_id=pra.payroll_action_id</p>
+                        <p class="p">union</p>
+                        <p class="p">select pra.PAYROLL_REL_ACTION_ID, pra.serial_number,</p>
+                        <p class="p">pra.payroll_action_id,pra.PRE_PAYMENT_ID ,'PRE' object_type</p>
+                        <p class="p">from pay_payroll_rel_actions pra) PAAC1,</p>
+                        <p class="p">PAY_PAYROLL_ACTIONS PPAC1,</p>
+                        <p class="p">PAY_ALL_PAYROLLS_F PPAY,</p>
+                        <p class="p">PAY_PAY_RELATIONSHIPS_DN PPR,</p>
+                        <p class="p">PER_PERSON_NAMES_F PEO,</p>
+                        <p class="p">PER_ALL_PEOPLE_F PNM,</p>
+                        <p class="p">PER_LEGISLATIVE_DATA_GROUPS PLDG,</p>
+                        <p class="p">PAY_PAYMENT_TYPES PPTLEG,</p>
+                        <p class="p">PAY_PAYMENT_TYPES_TL PPTLEGTL,</p>
+                        <p class="p">PAY_REQUESTS PRQ,</p>
+                        <p class="p">PAY_FLOW_INSTANCES FTI,</p>
+                        <p class="p">PAY_REQUESTS PPRQ,</p>
+                        <p class="p">PAY_FLOW_INSTANCES PFTI,</p>
+                        <p class="p">iby_ext_bank_accounts IEBA,</p>
+                        <p class="p">CE_ALL_BANK_BRANCHES_V CABB,</p>
+                        <p class="p">(SELECT emp_poa.object_action_id emp_object_action_id,</p>
+                        <p class="p">nvl(emp_ppa.payment_reason,'ORA_EXTERNAL_PAYMENT') payment_reason,</p>
+                        <p class="p">pymt_poa.object_action_id pmt_object_action_id</p>
+                        <p class="p">from (select payroll_rel_action_id object_action_id,</p>
+                        <p class="p">payroll_action_id,</p>
+                        <p class="p">action_status,</p>
+                        <p class="p">pre_payment_id</p>
+                        <p class="p">from pay_payroll_rel_actions pra</p>
+                        <p class="p">) pymt_poa,</p>
+                        <p class="p">pay_action_interlocks int_pymt,</p>
+                        <p class="p">pay_payroll_rel_actions pra_pp,</p>
+                        <p class="p">pay_payroll_actions ppa_pp,</p>
+                        <p class="p">pay_action_interlocks int_pp,</p>
+                        <p class="p">(select payroll_rel_action_id object_action_id,</p>
+                        <p class="p">payroll_action_id,</p>
+                        <p class="p">action_status,</p>
+                        <p class="p">pre_payment_id</p>
+                        <p class="p">from pay_payroll_rel_actions pra</p>
+                        <p class="p">) emp_poa,</p>
+                        <p class="p">pay_payroll_actions emp_ppa</p>
+                        <p class="p">where int_pymt.locking_action_id=pymt_poa.object_action_id</p>
+                        <p class="p">and int_pymt.locked_action_id=pra_pp.payroll_rel_action_id</p>
+                        <p class="p">and pra_pp.payroll_action_id =ppa_pp.payroll_action_id</p>
+                        <p class="p">and ppa_pp.action_type in ('PP','P','U')</p>
+                        <p class="p">and pra_pp.action_status='C'</p>
+                        <p class="p">and pra_pp.payroll_rel_action_id=int_pp.locked_action_id</p>
+                        <p class="p">and int_pp.locking_action_id=emp_poa.object_action_id</p>
+                        <p class="p">and emp_poa.action_status='C'</p>
+                        <p class="p">and emp_poa.payroll_action_id=emp_ppa.payroll_action_id</p>
+                        <p class="p">and emp_ppa.action_type='E'</p>
+                        <p class="p">and emp_poa.pre_payment_id= pymt_poa.pre_payment_id</p>
+                        <p class="p">union all</p>
+                        <p class="p">SELECT emp_poa.object_action_id emp_object_action_id,</p>
+                        <p class="p">emp_ppa.payment_reason,</p>
+                        <p class="p">pymt_poa.object_action_id pmt_object_action_id</p>
+                        <p class="p">from (</p>
+                        <p class="p">select object_action_id,</p>
+                        <p class="p">payroll_action_id,</p>
+                        <p class="p">action_status,</p>
+                        <p class="p">object_id pre_payment_id</p>
+                        <p class="p">from pay_object_actions poa) pymt_poa,</p>
+                        <p class="p">pay_action_interlocks int_pymt,</p>
+                        <p class="p">pay_payroll_rel_actions pra_pp,</p>
+                        <p class="p">pay_payroll_actions ppa_pp,</p>
+                        <p class="p">pay_action_interlocks int_pp,</p>
+                        <p class="p">(select object_action_id,</p>
+                        <p class="p">payroll_action_id,</p>
+                        <p class="p">action_status,</p>
+                        <p class="p">object_id pre_payment_id</p>
+                        <p class="p">from pay_object_actions poa) emp_poa,</p>
+                        <p class="p">pay_payroll_actions emp_ppa</p>
+                        <p class="p">where int_pymt.locking_action_id=pymt_poa.object_action_id</p>
+                        <p class="p">and int_pymt.locked_action_id=pra_pp.payroll_rel_action_id</p>
+                        <p class="p">and pra_pp.payroll_action_id =ppa_pp.payroll_action_id</p>
+                        <p class="p">and ppa_pp.action_type in ('PP','P','U')</p>
+                        <p class="p">and pra_pp.action_status='C'</p>
+                        <p class="p">and pra_pp.payroll_rel_action_id=int_pp.locked_action_id</p>
+                        <p class="p">and int_pp.locking_action_id=emp_poa.object_action_id</p>
+                        <p class="p">and emp_poa.action_status='C'</p>
+                        <p class="p">and emp_poa.payroll_action_id=emp_ppa.payroll_action_id</p>
+                        <p class="p">and emp_ppa.action_type='E'</p>
+                        <p class="p">and emp_poa.pre_payment_id= pymt_poa.pre_payment_id</p>
+                        <p class="p">) extcal</p>
+                        <p class="p">WHERE extcal.emp_object_action_id(+) &lt;&gt;PAAC1.PAYROLL_REL_ACTION_ID</p>
+                        <p class="p">and extcal.pmt_object_action_id(+) =PAAC1.PAYROLL_REL_ACTION_ID</p>
+                        <p class="p">and OPM.ORG_PAYMENT_METHOD_ID = OPMTL.ORG_PAYMENT_METHOD_ID</p>
+                        <p class="p">AND OPMTL.LANGUAGE = USERENV('LANG')</p>
+                        <p class="p">AND PPT.PAYMENT_TYPE_ID = PPTTL.PAYMENT_TYPE_ID</p>
+                        <p class="p">AND PPTLEGTL.LANGUAGE = USERENV('LANG')</p>
+                        <p class="p">AND PPTLEG.LEGISLATION_CODE =PLDG.LEGISLATION_CODE</p>
+                        <p class="p">AND PLDG.LEGISLATIVE_DATA_GROUP_ID=OPM.LEGISLATIVE_DATA_GROUP_ID</p>
+                        <p class="p">AND PPTLEG.BASE_PAYMENT_TYPE_ID =PPT.PAYMENT_TYPE_ID</p>
+                        <p class="p">AND PPTLEGTL.PAYMENT_TYPE_ID =PPTLEG.PAYMENT_TYPE_ID</p>
+                        <p class="p">AND PPAY.PAYROLL_ID = PAC1.PAYROLL_ID</p>
+                        <p class="p">AND PPR.PAYROLL_RELATIONSHIP_ID = AAC1.PAYROLL_RELATIONSHIP_ID</p>
+                        <p class="p">AND PPR.PERSON_ID = PNM.PERSON_ID (+)</p>
+                        <p class="p">AND PPR.PERSON_ID = PEO.PERSON_ID (+)</p>
+                        <p class="p">AND PPP.PAYROLL_REL_ACTION_ID = AAC1.PAYROLL_REL_ACTION_ID</p>
+                        <p class="p">AND PAC1.PAYROLL_ACTION_ID = AAC1.PAYROLL_ACTION_ID</p>
+                        <p class="p">AND PPAC1.PAYROLL_ACTION_ID(+) = PAAC1.PAYROLL_ACTION_ID</p>
+                        <p class="p">AND LO1.LOOKUP_TYPE = 'PAY_PAYMENT_SOURCE'</p>
+                        <p class="p">AND LO1.LOOKUP_CODE =</p>
+                        <p class="p">DECODE(PAC1.ORG_PAYMENT_METHOD_ID,NULL,DECODE(PPM.PERSONAL_PAYMENT_METHOD_ID,NULL,'D',</p>
+                        <p class="p">'P'), 'O')</p>
+                        <p class="p">AND LO2.LOOKUP_TYPE = 'ACTION_TYPE'</p>
+                        <p class="p">AND LO2.LOOKUP_CODE = PAC1.ACTION_TYPE</p>
+                        <p class="p">AND OPM.ORG_PAYMENT_METHOD_ID = PPP.ORG_PAYMENT_METHOD_ID</p>
+                        <p class="p">AND PAC1.EFFECTIVE_DATE BETWEEN OPM.EFFECTIVE_START_DATE AND OPM.EFFECTIVE_END_DATE</p>
+                        <p class="p">AND PPT.PAYMENT_TYPE_ID = OPM.PAYMENT_TYPE_ID</p>
+                        <p class="p">AND PPP.PERSONAL_PAYMENT_METHOD_ID = PPM.PERSONAL_PAYMENT_METHOD_ID (+)</p>
+                        <p class="p">AND (PPP.PERSONAL_PAYMENT_METHOD_ID IS NULL</p>
+                        <p class="p">OR PAC1.EFFECTIVE_DATE BETWEEN PPM.EFFECTIVE_START_DATE AND</p>
+                        <p class="p">PPM.EFFECTIVE_END_DATE)</p>
+                        <p class="p">AND (PEO.PERSON_ID IS NULL</p>
+                        <p class="p">OR PAC1.EFFECTIVE_DATE BETWEEN PEO.EFFECTIVE_START_DATE AND</p>
+                        <p class="p">PEO.EFFECTIVE_END_DATE)</p>
+                        <p class="p">AND (PNM.PERSON_ID IS NULL</p>
+                        <p class="p">OR PAC1.EFFECTIVE_DATE BETWEEN PNM.EFFECTIVE_START_DATE AND</p>
+                        <p class="p">PNM.EFFECTIVE_END_DATE)</p>
+                        <p class="p">AND PAC1.EFFECTIVE_DATE BETWEEN PPAY.EFFECTIVE_START_DATE AND PPAY.EFFECTIVE_END_DATE</p>
+                        <p class="p">AND PAAC1.PRE_PAYMENT_ID (+) = PPP.PRE_PAYMENT_ID</p>
+                        <p class="p">AND PEO.NAME_TYPE ='GLOBAL'</p>
+                        <p class="p">AND PRQ.PAY_REQUEST_ID =PAC1.PAY_REQUEST_ID</p>
+                        <p class="p">AND FTI.FLOW_INSTANCE_ID = PRQ.FLOW_INSTANCE_ID</p>
+                        <p class="p">AND PPRQ.PAY_REQUEST_ID(+) =PPAC1.PAY_REQUEST_ID</p>
+                        <p class="p">AND PFTI.FLOW_INSTANCE_ID(+) = PPRQ.FLOW_INSTANCE_ID</p>
+                        <p class="p">AND PPP.PAYEE_BANK_ACCOUNT_ID =IEBA.EXT_BANK_ACCOUNT_ID(+)</p>
+                        <p class="p">AND IEBA.BRANCH_ID = CABB.BRANCH_PARTY_ID(+)</p>
+                        <p class="p">)</p>
+                        <p class="p">)</p>
+                        <p class="p">ORDER BY PROCESS_DATE DESC,</p>
+                        <p class="p">PRE_PAYMENT_ID DESC,</p>
+                        <p class="p">PAYMENT_REL_ACTION_ID DESC</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

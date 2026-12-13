@@ -1,0 +1,1031 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="bencntnuprtnctfntypf-14755.html" title="Previous" type="text/html"><link rel="next" href="bencompobjcache-18012.html" title="Next" type="text/html"><meta name="description" content="BEN_COMP_LVL_FCTR identifies how to calculate a person's compensation level,for example, base pay, for such purposes as determining eligibility and calculating rates, in those cases when compensation level is a factor. In addition it identifies a range of compensation levels, again for eligibility and rate purposes."><meta property="og:description" content="BEN_COMP_LVL_FCTR identifies how to calculate a person's compensation level,for example, base pay, for such purposes as determining eligibility and calculating rates, in those cases when compensation level is a factor. In addition it identifies a range of compensation levels, again for eligibility and rate purposes."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:29:59 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>BEN_COMP_LVL_FCTR</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"BEN_COMP_LVL_FCTR","description":"BEN_COMP_LVL_FCTR identifies how to calculate a person's compensation level,for example, base pay, for such purposes as determining eligibility and calculating rates, in those cases when compensation level is a factor. In addition it identifies a range of compensation levels, again for eligibility and rate purposes.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="bencntnuprtnctfntypf-14755.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="bencompobjcache-18012.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">BEN_COMP_LVL_FCTR<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="bencomplvlfctr-26615"></span><span id="OEDMHbencomplvlfctr-26615" data-help-type="cloud-saas-docid"></span><span id="BEN_COMP_LVL_FCTR" data-help-type="cloud-saas"></span><span class="chapterstart" id="bencomplvlfctr-26615">BEN_COMP_LVL_FCTR</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">BEN_COMP_LVL_FCTR  identifies how to calculate a person's compensation level,for example, base pay, for such purposes as determining eligibility and calculating rates, in those cases when compensation level is a factor. In addition it identifies a range of compensation  levels, again for eligibility and rate purposes.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: BEN</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: TRANSACTION_TABLES</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="bencomplvlfctr-26615__entry__1">Name </th>
+                     <th class="entry" id="bencomplvlfctr-26615__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__1">
+                        <p class="p">BEN_COMP_LVL_FCTR_PK</p>
+                     </td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__2">
+                        <p class="p">COMP_LVL_FCTR_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="bencomplvlfctr-26615__entry__5">Name</th>
+                     <th class="entry" id="bencomplvlfctr-26615__entry__6">Datatype</th>
+                     <th class="entry" id="bencomplvlfctr-26615__entry__7">Length</th>
+                     <th class="entry" id="bencomplvlfctr-26615__entry__8">Precision</th>
+                     <th class="entry" id="bencomplvlfctr-26615__entry__9">Not-null</th>
+                     <th class="entry" id="bencomplvlfctr-26615__entry__10">Comments</th>
+                     <th class="entry" id="bencomplvlfctr-26615__entry__11">Flexfield-mapping</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">COMP_LVL_FCTR_ID</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8">18</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9">Yes</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">System generated primary key column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">NAME</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">240</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9">Yes</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Name of the compensation level factor.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">COMP_LVL_DET_CD</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">30</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Compensation determination type.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">COMP_LVL_DET_RL</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8">18</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">COMP_LVL_UOM</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">30</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Compensation level unit of measure.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">COMP_SRC_CD</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">30</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Compensation source.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">NO_MN_COMP_FLAG</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">30</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9">Yes</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">No Minimum Compensation Y or N.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">NO_MX_COMP_FLAG</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">30</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9">Yes</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">No Maximum Compensation Y or N.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">MX_COMP_VAL</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Maximum compensation value.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">MN_COMP_VAL</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Minimum compensation value.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">RNDG_CD</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">30</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Rounding code.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">RNDG_RL</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8">18</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">BALANCE_TYPE_ID</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8">18</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">System-generated primary key column from PAY_BALANCE_TYPES.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">BNFTS_BAL_ID</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8">18</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Foreign key to BEN_BNFTS_BAL_F.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8">18</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9">Yes</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Foreign Key to HR_ORGANIZATION_UNITS</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">30</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield structure defining column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE1</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE3</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE4</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE5</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE6</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE7</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE8</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE9</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE10</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE11</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE12</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE13</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE14</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE15</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE16</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE17</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE18</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE19</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE20</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE21</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE22</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE23</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE24</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE25</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE26</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE27</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE28</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE29</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE30</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">150</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER6</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER7</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER8</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER9</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER10</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER11</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER12</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER13</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER14</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER15</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER16</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER17</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER18</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER19</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_NUMBER20</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE1</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE3</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE4</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE5</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE6</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE7</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE8</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE9</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE10</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE11</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE12</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE13</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE14</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CLF_ATTRIBUTE_DATE15</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11">Compensation Factor Attributes (BEN_COMP_LVL_FCTR_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9">Yes</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">64</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9">Yes</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Who column: indicates the user who last updated the row.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">32</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">64</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9">Yes</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Who column: indicates the user who created the row.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9">Yes</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8">9</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9">Yes</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">COMP_ALT_VAL_TO_USE_CD</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">30</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Compensation alternative value to use code.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">STTD_SAL_PRDCTY_CD</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">30</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Stated salary periodicity.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">COMP_CALC_RL</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8">18</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Foreign key to FF_FORMULAS_F.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">DEFINED_BALANCE_ID</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8">18</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Foreign key to PAY_DEFINED_BALANCE.</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">PRORATION_FLAG</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">30</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Flag to determine prorated amount</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">START_DAY_MO</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">4</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Start Day and month</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">END_DAY_MO</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">4</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">End Day and month</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">START_YEAR</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">4</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">Start Year</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__5">END_YEAR</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__7">4</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__8"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__9"></td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__10">End Year</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__11"></td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="bencomplvlfctr-26615__entry__684">Table</th>
+                     <th class="entry" id="bencomplvlfctr-26615__entry__685">Foreign Table</th>
+                     <th class="entry" id="bencomplvlfctr-26615__entry__686">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__684">ben_vrbl_rt_prfl_f</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__685">ben_comp_lvl_fctr</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__686">COMP_LVL_FCTR_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__684">ben_cvg_amt_calc_mthd_f</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__685">ben_comp_lvl_fctr</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__686">COMP_LVL_FCTR_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__684">ben_elig_comp_lvl_prte</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__685">ben_comp_lvl_fctr</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__686">COMP_LVL_FCTR_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__684">ben_acty_base_rt_f</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__685">ben_comp_lvl_fctr</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__686">COMP_LVL_FCTR_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__684">ben_acty_base_rt_f</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__685">ben_comp_lvl_fctr</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__686">TTL_COMP_LVL_FCTR_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="bencomplvlfctr-26615__entry__702">Index</th>
+                     <th class="entry" id="bencomplvlfctr-26615__entry__703">Uniqueness</th>
+                     <th class="entry" id="bencomplvlfctr-26615__entry__704">Tablespace</th>
+                     <th class="entry" id="bencomplvlfctr-26615__entry__705">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__702">BEN_COMP_LVL_FCTR_N1</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__703">Non Unique</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__704">Default</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__705">COMP_LVL_DET_RL</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__702">BEN_COMP_LVL_FCTR_N2</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__703">Non Unique</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__704">Default</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__705">RNDG_RL</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__702">BEN_COMP_LVL_FCTR_N3</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__703">Non Unique</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__704">Default</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__705">BNFTS_BAL_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__702">BEN_COMP_LVL_FCTR_N4</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__703">Non Unique</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__704">Default</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__705">NAME</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__702">BEN_COMP_LVL_FCTR_PK</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__703">Unique</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__704">Default</td>
+                     <td class="entry" headers="bencomplvlfctr-26615__entry__705">COMP_LVL_FCTR_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

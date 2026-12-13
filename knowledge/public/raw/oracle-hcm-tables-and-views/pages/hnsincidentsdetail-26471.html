@@ -1,0 +1,1196 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="hnsincidentsdetail-31806.html" title="Previous" type="text/html"><link rel="next" href="hnsincidentssummary-18253.html" title="Next" type="text/html"><meta name="description" content="HNS INCIDENT DETAIL. This table stores the incident event related data."><meta property="og:description" content="HNS INCIDENT DETAIL. This table stores the incident event related data."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:27:20 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>HNS_INCIDENTS_DETAIL_</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"HNS_INCIDENTS_DETAIL_","description":"HNS INCIDENT DETAIL. This table stores the incident event related data.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="hnsincidentsdetail-31806.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="hnsincidentssummary-18253.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">HNS_INCIDENTS_DETAIL_<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="hnsincidentsdetail-26471"></span><span id="OEDMHhnsincidentsdetail-26471" data-help-type="cloud-saas-docid"></span><span id="HNS_INCIDENTS_DETAIL_" data-help-type="cloud-saas"></span><span class="chapterstart" id="hnsincidentsdetail-26471">HNS_INCIDENTS_DETAIL_</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">HNS INCIDENT DETAIL. This table stores the incident event related data.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: HNS</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: TRANSACTION_TABLES</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hnsincidentsdetail-26471__entry__1">Name </th>
+                     <th class="entry" id="hnsincidentsdetail-26471__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__1">
+                        <p class="p">HNS_INCIDENTS_DETAIL_PK_</p>
+                     </td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__2">
+                        <p class="p">LAST_UPDATE_DATE, LAST_UPDATED_BY, INCIDENT_DETAIL_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hnsincidentsdetail-26471__entry__5">Name</th>
+                     <th class="entry" id="hnsincidentsdetail-26471__entry__6">Datatype</th>
+                     <th class="entry" id="hnsincidentsdetail-26471__entry__7">Length</th>
+                     <th class="entry" id="hnsincidentsdetail-26471__entry__8">Precision</th>
+                     <th class="entry" id="hnsincidentsdetail-26471__entry__9">Not-null</th>
+                     <th class="entry" id="hnsincidentsdetail-26471__entry__10">Comments</th>
+                     <th class="entry" id="hnsincidentsdetail-26471__entry__11">Status</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">INCIDENT_DETAIL_ID</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8">18</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9">Yes</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Unique identifier for the Incident detail.Primary key for HNS_INCIDENTS_DETAIL table.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">INCIDENT_ID</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8">18</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Incident identifier. Primary key for Incidents Summary table.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">INCIDENT_EVENT_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Unique Identifier for each Incident Event. Connect to FND_LOOKUP_VALUES_VL to get Incident Events.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">INCIDENT_EVENT_NO</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">32</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Unique user generated Incident Event Number.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">INCIDENT_EVENT_OWNER_ID</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8">18</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Owner identifier for an Incident Event. Owner is an employee.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">INC_EVENT_OWNER_ASSIGN_ID</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8">18</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Assignment id of the incident event owner</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">COMPLETED_FLAG</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">1</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Incident event completed flag. This signifies if the incident event is completed.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">DELETED_FLAG</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">1</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Deleted flag.This column signifies whether the incident event is checked for deletion.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">INCI_EVENT_STATUS_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">INCI_EVENT_STATUS_ID column: Current Incident Event Status. Lookup to FND_LOOKUP INCIDENT_STATUS.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">TARGET_COMPLETION_DATE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Target completion date set for each incident event.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ACTUAL_COMPLETION_DATE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Actual Completion date set per incident event.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">SEVERITY_LEVEL_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Severity level set per incident event.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">INCIDENT_EVENT_SUMMARY</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">1000</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">The Summary information entered by the reporter for each incident event.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">INCI_DETAIL_DESCR</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">CLOB</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Description for each incident event.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">THIRD_PARTY_DETAILS</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">CLOB</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Details per incident event from the third party.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">NOTICE_OF_VIOLATION_CD</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Notice of violation sent per incident event.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">SPILL_RELEASE_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Spill Release Identifier. This column is related to Spill / Release incident event type.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">SPILLKIT_DEPLOYED_FLAG</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">1</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Spill kit deployed flag. This column is related to spill/release incident event.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">CLEANUP_TEAM_NOTIFIED</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">1</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Cleanup team notified flag. This column is related to Spill/ Release incident event.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">AMOUNT_SPILLED</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Amount in volume spilled during the incident.. This column is related to Spill/Relase incident event.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">AMOUNT_SPILLED_UNIT_CD</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Unit of measurement for Amount spilled.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">AMOUNT_RECOVERED</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Amount in volume recovred during the event. This column is related to Spill/Release incident event.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">AMOUNT_RECOVERED_UNIT_CD</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Unit of measurement for Amount recovered.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">PROPERTY_DAMAGE_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Property damage type  identifier. Lookup from FND_LOOKUP PROPERTY_DAMAGE.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">NEAR_MISS_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Near miss type identifier.Lookup from FND_LOOKUP NEAR_MISS.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">UNSAFE_CONDITION_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Unsafe condition type identifier.Lookup from FND_LOOKUP UNSAFE CONDITION.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ROAD_CONDITION_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Road condition type identifier.Lookup from FND_LOOKUP ROAD CONDITION.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">LIGHT_CONDITION_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Light condition type identifier.Lookup from FND_LOOKUP LIGHT_CONDITION.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">TRAFFIC_CONDITION_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Traffic condition type identifier.Lookup from FND_LOOKUP TRAFFIC CONDITION.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">WEATHER_CONDITION_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Weather condition type identifier.Lookup from FND_LOOKUP WEATHER CONDITION.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">INCIDENT_EVENT_DATE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">INCIDENT_EVENT_DATE column : Date incident event was reported.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">64</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Who column: indicates the user who created the row.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">64</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9">Yes</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Who column: indicates the user who last updated the row.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9">Yes</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">32</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8">9</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">VEHICLE_STRUCK_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Vehicle Struck code. Lookup from FND_LOOKUP.ORA_HNS_VEHICLE_STRUCK.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">VEHICLE_COLLISION_TYPE_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Vehicle Collision Type code. Lookup from FND_LOOKUP.ORA_HNS_COLLISION_TYPE.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">VEHICLE_STRUCK_BY_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Vehicle Struck by code. Lookup from FND_LOOKUP.ORA_HNS_VEHICLE_STRUCK_BY.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">VEHICLE_ACC_CATEGORY_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Vehicle Accident Category code. Lookup from FND_LOOKUP.ORA_HNS_ACCIDENT_CATEGORY.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">TRAFFIC_CONTROLS_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Traffic Controls code. Lookup from FND_LOOKUP.ORA_HNS_TRAFFIC_CONTROLS.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">VEHICLE_SPEED_LIMIT</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Vehicle Speed Limit.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">VEHICLE_SPEED_UNIT_CD</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Unit of measurement for Vehicle Speed. Lookup from FND_LOOKUP.ORA_HNS_SPEED_UOM.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">POLICE_REPORT_FLAG</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">1</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">This column signifies whether the Police Agency has been notified.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">POLICE_AGENCY_LOCATION</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">1000</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Police Agency Location.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">POLICE_BADGE_NUM</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">100</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Police Badge Number.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">CITATION_NUM</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">100</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Citation Number.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">UNSAFE_ACT_TYPE_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Unsafe Act Type code. Lookup from FND_LOOKUP.ORA_HNS_UNSAFE_ACT_TYPE.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ISSUE_TYPE_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Issue Type code. Lookup from FND_LOOKUP.ORA_HNS_ISSUE_TYPE.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">IMPROVEMENT_TYPE_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Improvement Type code. Lookup from FND_LOOKUP.ORA_HNS_IMPROVEMENT_TYPE.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">LESSONS_LEARNED</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">4000</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Lessons Learned.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">EMPLOYEE_ID</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8">18</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Employee ID of the Employee.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">EMPLOYEE_ASSIGN_ID</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8">18</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Assignment ID of the Employee.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">AIR_QUALITY_TYPE_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Air Quality Type code. Lookup from FND_LOOKUP.ORA_HNS_AIR_QUALITY_TYPE.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ERGONOMIC_TYPE_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Ergonomic Type code. Lookup from FND_LOOKUP.ORA_HNS_ERGONOMIC_TYPE.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ERGONOMIC_ASS_REQ_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">1</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Request an Ergonomic Assessment. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">RESULT_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Result Code Column : Incident Owner check result code.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ACTION_REQUIRED_FLAG</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">1</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Action Required Flag Column : Check box to confirm whether an action is required.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">EVENT_CREATION_DATE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">The date incident event was created in the system.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">WHAT_WAS_SPILLED_OR_RELEASED</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">1000</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">What was spilled or released.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">CLEANUP_TEAM_NOTIFIED_AT</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">At what time Cleanup team or Contractor notified.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">SPILL_POSSIBLE_CAUSE_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Possible cause of the spill or release. Lookup from FND_LOOKUP.ORA_HNS_SPILL_POSSIBLE_CAUSE.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">SPILL_SOURCE_CODE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Spill or release source. Lookup from FND_LOOKUP.ORA_HNS_SPILL_SOURCE.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">REPLN_SPILL_KIT_FLAG</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">1</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Replenish Spill Kit Flag. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">DATE_DISCLOSED</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Date Disclosed Column : Date employee notified the organization about the event.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: structure definition of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE1</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE3</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE4</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE5</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE6</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE7</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE8</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE9</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE10</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE11</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE12</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE13</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE14</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE15</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE16</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE17</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE18</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE19</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE20</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE21</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE22</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE23</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE24</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE25</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE26</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE27</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE28</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE29</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE30</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">150</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_NUMBER6</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_NUMBER7</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_NUMBER8</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_NUMBER9</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_NUMBER10</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_TIMESTAMP1</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_TIMESTAMP2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_TIMESTAMP3</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_TIMESTAMP4</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_TIMESTAMP5</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_TIMESTAMP6</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_TIMESTAMP7</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_TIMESTAMP8</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_TIMESTAMP9</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">ATTRIBUTE_TIMESTAMP10</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">AUDIT_ACTION_TYPE_</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">10</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Action Type - have values like INSERT, UPDATE and DELETE. </td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">AUDIT_CHANGE_BIT_MAP_</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">1000</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Used to store a bit map of 1s and 0s for each column in the table.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__5">AUDIT_IMPERSONATOR_</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__7">64</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__8"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__9"></td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__10">Original Impersonator User.</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__11"></td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hnsincidentsdetail-26471__entry__852">Index</th>
+                     <th class="entry" id="hnsincidentsdetail-26471__entry__853">Uniqueness</th>
+                     <th class="entry" id="hnsincidentsdetail-26471__entry__854">Tablespace</th>
+                     <th class="entry" id="hnsincidentsdetail-26471__entry__855">Columns</th>
+                     <th class="entry" id="hnsincidentsdetail-26471__entry__856">Status</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__852">HNS_INCIDENTS_DETAILN1_</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__853">Non Unique</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__854">Default</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__855">INCIDENT_DETAIL_ID, LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__856"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__852">HNS_INCIDENTS_DETAIL_UK1_</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__853">Unique</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__854">FUSION_TS_TX_IDX</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__855">LAST_UPDATE_DATE, LAST_UPDATED_BY, INCIDENT_DETAIL_ID</td>
+                     <td class="entry" headers="hnsincidentsdetail-26471__entry__856">Active</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

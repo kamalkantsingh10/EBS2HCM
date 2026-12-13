@@ -1,0 +1,2011 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="ircmsgdesigntypes-8699.html" title="Previous" type="text/html"><link rel="next" href="irconboardingosn-30532.html" title="Next" type="text/html"><meta name="description" content="Stores all the offer related details."><meta property="og:description" content="Stores all the offer related details."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:00:35 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>IRC_OFFERS</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"IRC_OFFERS","description":"Stores all the offer related details.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="ircmsgdesigntypes-8699.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="irconboardingosn-30532.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">IRC_OFFERS<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="ircoffers-15039"></span><span id="OEDMHircoffers-15039" data-help-type="cloud-saas-docid"></span><span id="IRC_OFFERS" data-help-type="cloud-saas"></span><span class="chapterstart" id="ircoffers-15039">IRC_OFFERS</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Stores all the offer related details.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: IRC</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: Default</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircoffers-15039__entry__1">Name </th>
+                     <th class="entry" id="ircoffers-15039__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1">
+                        <p class="p">IRC_OFFERS_PK</p>
+                     </td>
+                     <td class="entry" headers="ircoffers-15039__entry__2">
+                        <p class="p">OFFER_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircoffers-15039__entry__5">Name</th>
+                     <th class="entry" id="ircoffers-15039__entry__6">Datatype</th>
+                     <th class="entry" id="ircoffers-15039__entry__7">Length</th>
+                     <th class="entry" id="ircoffers-15039__entry__8">Precision</th>
+                     <th class="entry" id="ircoffers-15039__entry__9">Not-null</th>
+                     <th class="entry" id="ircoffers-15039__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">OFFER_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9">Yes</td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">System generated primary key for this entity.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">SYSTEM_PERSON_TYPE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">30</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the Person type of Candidate when applied to the job Application</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">START_DATE_CHANGED_FLAG</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Indicates if proposed start date is changed in HR phase.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">BATCH_CREATION_FLAG</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Indicates if offer was created as part of a batch.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ADDITIONALTEXT1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">CLOB</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Offer Letter additional text 1.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ADDITIONALTEXT2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">CLOB</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Offer Letter additional text 2.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">OFFER_LETTER_LAYOUT_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Foreign key to IRC_DESCRIPTIONS_B table. Refers to BIP template used to generate the offer letter.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">OFFER_LETTER_LAYOUT_VERSION_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Foreign key to IRC_DESC_VERSIONS_B table. Refers to BIP template used to generate the offer letter when irc setting ORA_IRC_OFFER_LETTER_VERSIONS_ENABLED is turned on.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ONBOARDING_OSN_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Foreign key to IRC_ONBOARDING_OSN</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">EXPIRATION_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores offer expiration date of this offer.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">OFFER_NAME</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">240</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9">Yes</td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the name of this offer. Offer name is not translatable.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">SUBMISSION_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Foreign key to IRC_SUBMISSIONS table. Refers to the Job submission.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">PRESELECTED_HR_ACTION_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the action id of the Offer. Foreign key to the PER_ACTIONS_B table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">HANDOFF_HR_SCENARIO_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores Offer handoff scenario ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">PERSON_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the person id of the candidate for  this Offer. Foreign key to PER_PERSONS table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">PRESELECTED_HR_ACTIONTYPE_CODE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">30</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the action type code that you can also get on the preselected hr action relation.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">RECRUITER_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9">Yes</td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the PERSON_ID of the recruiter for this Offer. Foreign key to PER_PERSONS table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">RECRUITER_ASSIGNMENT_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the ASSIGNMENT_ID of the recruiter's assignment for this Offer. Foreign key to PER_ALL_ASSIGNMENTS_M table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ASSIGNMENT_OFFER_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the ASSIGNMENT_ID of the Offer. Foreign key to PER_ALL_ASSIGNMENTS_M table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">HIRING_MANAGER_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9">Yes</td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the PERSON_ID of the hiring manager for this Offer. Foreign key to PER_PERSONS table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">MANAGER_ASSIGNMENT_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the ASSIGNMENT_ID of the hiring manager's assignment for this Offer. Foreign key to PER_ALL_ASSIGNMENTS_M table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">OFFER_COMMENTS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">CLOB</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Contains the text in the "Comments" field of the Comments And Attachments section for an Offer</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">COMMENTS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the comments associated to the offer.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">DESCRIPTION</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">CLOB</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">(Rich) text for describing the offer to the candidate.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ESIGNATURE_INSTRUCTIONS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">CLOB</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Copy of the ESignature instructions for EOffer.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ACCEPTED_ON_BEHALF</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">To recall if current Offer got accepted on behalf of the candidate. The default value 'N' represents Candidate Acceptance, 'Y' represents Recruiter Acceptance on behalf of the candidate and 'A' represents Agent Acceptance on behalf of the candidate.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ACCEPTED_ON_BEHALF_BY_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">User who has accepted on behalf of the candidate</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ACCEPTED_ON_BEHALF_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Date at which the offer got accepted on behalf</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">APPROVAL_SUBMITTED_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Indicates Date and Time of Offer Submission for approval</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">APPROVAL_REJECTED_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Indicates Date and Time of Offer approval rejection</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">EXTENDED_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores last extended date of the offer.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">WITHDRAWN_REJECTED_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores last withdrawn date of the offer.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ACCEPTED_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores last accepted date of the offer.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">APPROVED_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the approved date of the offer.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">DRAFTED_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores last drafted date of the offer.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_TIMESTAMP1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_TIMESTAMP2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_TIMESTAMP3</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_TIMESTAMP4</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_TIMESTAMP5</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_TIMESTAMP6</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_TIMESTAMP7</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_TIMESTAMP8</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_TIMESTAMP9</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_TIMESTAMP10</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_DATE1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_DATE2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_DATE3</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_DATE4</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_DATE5</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_DATE6</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_DATE7</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_DATE8</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_DATE9</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_DATE10</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER6</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER7</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER8</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER9</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER10</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER11</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER12</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER13</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER14</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER15</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER16</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER17</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER19</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER20</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER21</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER22</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER23</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER24</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER25</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER26</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER27</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER28</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER29</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_NUMBER30</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR3</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR4</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR5</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR6</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR7</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR8</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR9</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR10</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR11</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR12</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR13</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR14</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR15</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR16</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR17</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR19</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR20</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR21</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR22</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR23</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR24</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR25</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR26</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR27</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR28</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR29</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR30</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR31</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR32</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR33</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR34</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR35</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR36</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR37</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR38</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR39</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR40</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR41</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR42</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR43</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR44</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR45</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR46</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR47</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR48</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR49</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR50</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR51</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR52</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR53</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR54</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR55</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR56</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR57</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR58</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR59</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR60</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR61</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR62</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR63</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR64</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR65</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR66</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR67</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR68</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR69</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR70</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR71</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR72</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR73</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR74</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR75</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR76</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR77</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR78</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR79</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR80</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR81</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR82</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR83</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR84</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR85</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR86</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR87</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR88</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR89</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CHAR90</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1000</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">150</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Descriptive Flexfield: structure definition of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">9</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9">Yes</td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">64</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9">Yes</td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9">Yes</td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">64</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9">Yes</td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9">Yes</td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">32</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">OFFER_LETTER_CUSTOMIZED_FLAG</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9">Yes</td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Column that tells if the offer letter is customized or relies on the Content Library version.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">RTF_RESOLVED_FLAG</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9">Yes</td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Column that indicates whether the custom offer letter was resolved before downloading.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">MOVE_TO_HR_STATUS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">30</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the Move to HR status lookup code of the offer.  The corresponding lookup type is ORA_IRC_OFFER_MOVE_TO_HR_STATUS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">MOVE_TO_HR_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Timestamp when the offer got moved to HR phase.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">OFFER_MOVE_STATUS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">30</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Indicates last move status of offer. The corresponding lookup type is ORA_IRC_OFFER_MOVE_STATUS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">EXTEND_SCHEDULE_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Indicates the date and time when the offer is scheduled to be extended.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">EXTEND_UPDATE_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Indicates the date and time of the last update of extend offer.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">EXTEND_UPDATED_BY</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">64</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Indicates the user who last updated extend offer.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">EXTEND_REQUEST_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Indicates the latest request ID of the job for extend offer.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">OBJECT_STATUS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">30</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the status of the object.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">PARENT_OFFER_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Foreign key to IRC_OFFERS_B.OFFER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">MERGED_FLAG</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Determines if the Offer is a result of merge.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">BYPASS_OFFER_LC_FLAG</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Determines if the user has opted to speed through offer phase.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">DUP_CHECK_FAILED_FLAG</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Flag to determine duplicate check status.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">STATE_POST_PROCESS_STATUS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">30</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the Post processing status for a given state. Lookup ORA_IRC_STATE_PROCESS_STATUS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ASYNC_QUEUED_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Indicates the date when the offer was queued for asynchronous processing.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ASYNC_RETRY_COUNT</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Indicates the number of times the retry has been attempted for an asynchronous process.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">HR_PROCESSED_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the timestamp when the Offer was last moved to HR Processed State.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">AUTO_PROCESS_FLAG</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Column that determines whether the offer for internal candidate should be included or excluded in Auto Processing.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">MOVE_TO_HR_PREVAL_FLAG</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Column that determines if the Move to HR prevalidations are completed.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">REDRAFT_COUNT</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Indicates the number of times that the current offer is redrafted.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">VISITED_SECTIONS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">CLOB</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Offer visited sections information</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">PROJECTED_START_DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">DATE</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the Proposed start date entered on the Basic Info of Assignment</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">CURRENT_STATE_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the current state of the Job Application.Foreign Key to IRC_STATES_B</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">CURRENT_PHASE_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the current phase of the Job Application. Foreign Key to table IRC_PHASES_B</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">REQUISITION_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the Requisition ID of the Job Offer. Foreign Key to IRC_REQUISITIONS_B</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">CANDIDATE_NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">30</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the Candidate Number of Candidate on the Job Offer</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">REQUISITION_NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7">240</td>
+                     <td class="entry" headers="ircoffers-15039__entry__8"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the Requisition Number of Requisition on the Job Offer</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">BUSINESS_UNIT_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the Business Unit ID of the Offer Assignment</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">ORGANIZATION_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the Department ID of the Offer Assignment</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">POSITION_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the Position ID of the Offer Assignment</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">LEGAL_ENTITY_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the Legal Employer ID of the Offer Assignment</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">JOB_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the Job ID of the Offer Assignment</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__5">LOCATION_ID</td>
+                     <td class="entry" headers="ircoffers-15039__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircoffers-15039__entry__7"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__8">18</td>
+                     <td class="entry" headers="ircoffers-15039__entry__9"></td>
+                     <td class="entry" headers="ircoffers-15039__entry__10">Stores the Work Location ID of the Offer Assignment</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircoffers-15039__entry__1307">Table</th>
+                     <th class="entry" id="ircoffers-15039__entry__1308">Foreign Table</th>
+                     <th class="entry" id="ircoffers-15039__entry__1309">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1307">IRC_OFFERS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1308">irc_submissions</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1309">SUBMISSION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1307">IRC_OFFERS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1308">per_persons</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1309">HIRING_MANAGER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1307">IRC_OFFERS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1308">per_persons</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1309">RECRUITER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1307">IRC_OFFERS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1308">per_actions_b</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1309">PRESELECTED_HR_ACTION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1307">IRC_OFFERS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1308">per_persons</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1309">ACCEPTED_ON_BEHALF_BY_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1307">IRC_OFFERS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1308">per_persons</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1309">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1307">IRC_OFFERS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1308">irc_descriptions_b</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1309">OFFER_LETTER_LAYOUT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1307">IRC_OFFERS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1308">IRC_OFFERS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1309">PARENT_OFFER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1307">IRC_OFFERS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1308">irc_onboarding_osn</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1309">ONBOARDING_OSN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1307">IRC_OFFERS</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1308">irc_desc_versions_b</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1309">OFFER_LETTER_LAYOUT_VERSION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1307">irc_batch_offer_items</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1308">irc_offers</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1309">OFFER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1307">irc_batch_offers</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1308">irc_offers</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1309">SOURCE_OFFER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1307">irc_auto_sync_to_hr</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1308">irc_offers</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1309">OFFER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1307">irc_cx_cndt_email_tkns</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1308">irc_offers</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1309">OFFER_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircoffers-15039__entry__1352">Index</th>
+                     <th class="entry" id="ircoffers-15039__entry__1353">Uniqueness</th>
+                     <th class="entry" id="ircoffers-15039__entry__1354">Tablespace</th>
+                     <th class="entry" id="ircoffers-15039__entry__1355">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_FK1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">SUBMISSION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_FK10</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">REQUISITION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_FK2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">RECRUITER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_FK3</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">HIRING_MANAGER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_FK4</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">PRESELECTED_HR_ACTION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_FK5</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">ACCEPTED_ON_BEHALF_BY_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_FK6</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_FK7</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">OFFER_LETTER_LAYOUT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_FK8</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">PARENT_OFFER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_FK9</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">ASSIGNMENT_OFFER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_IRC_ONBOARDING_FK1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">ONBOARDING_OSN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_N1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">CURRENT_STATE_ID, CURRENT_PHASE_ID, PROJECTED_START_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_N2</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">CANDIDATE_NUMBER</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_N3</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">REQUISITION_NUMBER</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_N4</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">APPROVAL_SUBMITTED_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_U1</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">OFFER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircoffers-15039__entry__1352">IRC_OFFERS_FK11</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1353">Non Unique</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1354">Default</td>
+                     <td class="entry" headers="ircoffers-15039__entry__1355">OFFER_LETTER_LAYOUT_VERSION_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

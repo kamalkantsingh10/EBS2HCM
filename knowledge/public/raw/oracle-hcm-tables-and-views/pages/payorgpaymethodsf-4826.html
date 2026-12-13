@@ -1,0 +1,1676 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="payorgpayermappingsf-25741.html" title="Previous" type="text/html"><link rel="next" href="payorgpaymethodstl-24684.html" title="Next" type="text/html"><meta name="description" content="table to define payment methods for org"><meta property="og:description" content="table to define payment methods for org"><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:09:44 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>PAY_ORG_PAY_METHODS_F</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PAY_ORG_PAY_METHODS_F","description":"table to define payment methods for org","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="payorgpayermappingsf-25741.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="payorgpaymethodstl-24684.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">PAY_ORG_PAY_METHODS_F<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="payorgpaymethodsf-4826"></span><span id="OEDMHpayorgpaymethodsf-4826" data-help-type="cloud-saas-docid"></span><span id="PAY_ORG_PAY_METHODS_F" data-help-type="cloud-saas"></span><span class="chapterstart" id="payorgpaymethodsf-4826">PAY_ORG_PAY_METHODS_F</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">table to define payment methods for org</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: PAY</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: SYSTEM</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="payorgpaymethodsf-4826__entry__1">Name </th>
+                     <th class="entry" id="payorgpaymethodsf-4826__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__1">
+                        <p class="p">PAY_ORG_PAYMENT_METHODS_F_PK</p>
+                     </td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__2">
+                        <p class="p">ORG_PAYMENT_METHOD_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="payorgpaymethodsf-4826__entry__5">Name</th>
+                     <th class="entry" id="payorgpaymethodsf-4826__entry__6">Datatype</th>
+                     <th class="entry" id="payorgpaymethodsf-4826__entry__7">Length</th>
+                     <th class="entry" id="payorgpaymethodsf-4826__entry__8">Precision</th>
+                     <th class="entry" id="payorgpaymethodsf-4826__entry__9">Not-null</th>
+                     <th class="entry" id="payorgpaymethodsf-4826__entry__10">Comments</th>
+                     <th class="entry" id="payorgpaymethodsf-4826__entry__11">Flexfield-mapping</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ORG_PAYMENT_METHOD_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9">Yes</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">ORG_PAYMENT_METHOD_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EFFECTIVE_START_DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9">Yes</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Date Effective Entity: indicates the date at the beginning of the date range within which the row is effective.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EFFECTIVE_END_DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9">Yes</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Date Effective Entity: indicates the date at the end of the date range within which the row is effective.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">LEGISLATIVE_DATA_GROUP_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9">Yes</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Foreign key to PER_LEGISLATIVE_DATA_GROUPS.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ENTERPRISE_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9">Yes</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Foreign key to PER_ENTERPRISES.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">BANK_ACCOUNT_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">BANK_ACCOUNT_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PAYMENT_TYPE_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9">Yes</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">PAYMENT_TYPE_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">CURRENCY_CODE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">15</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">CURRENCY_CODE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">DEFINED_BALANCE_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Foreign key to PAY_DEFINED_BALANCES.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">THIRD_PARTY_FLAG</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">THIRD_PARTY_FLAG</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">BASE_ORG_PAY_METHOD_NAME</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">80</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9">Yes</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">BASE_ORG_PAY_METHOD_NAME</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">TYPE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">TYPE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ORGANIZATION_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">ORGANIZATION_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">TIME_DEFINITION_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">TIME_DEFINITION_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PARENT_ORG_PAY_METHOD_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">PARENT_ORG_PAY_METHOD_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">DEFER_PAYMENT_MODE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">If the Payment Date is a weekend or bank holiday should the Payment be made before or after the holiday.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PRE_VALIDATION_REQUIRED</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">PRE_VALIDATION_REQUIRED</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">VALIDATION_DAYS</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">VALIDATION_DAYS</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">VALIDATION_VALUE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">15</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">VAIDATION_VALUE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EXT_DELIVERY_OPTION_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">EXT_DELIVERY_OPTION_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">THIRD_PARTY_DEL_OPTION_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">THIRD_PARTY_DEL_OPTION_ID</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ROLLUP_PAYMENT_FLAG</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Indicates whether Payments can be rolled up across employees when paying.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PAYMENT_REFERENCE_FLAG</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Indicates whether multiple payments from a single employee needs to be separated out by reference number.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EFT_TEXT</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">120</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Text that appears in the header of the XML</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EFT_TEXT2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">120</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">EFT_TEXT2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EFT_TRANSACTION_LIMIT</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">32</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">EFT_TRANSACTION_LIMIT</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EFT_FILE_LIMIT</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">32</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">EFT_FILE_LIMIT</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EFT_REFERENCE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Reference Code for used on the EFT Payment.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EFT_USER_REFERENCE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">EFT_USER_REFERENCE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EFT_USER_REFERENCE_TYPE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">EFT_USER_REFERENCE_TYPE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EFT_USER_NAME</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">EFT_USER_NAME</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EFT_BUREAU_REFERENCE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">EFT_BUREAU_REFERANCE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EFT_BUREAU_REFERENCE_TYPE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">EFT_BUREAU_REFERENCE_TYPE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EFT_BUREAU_NAME</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">EFT_BUREAU_NAME</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">EFT_BALANCING_FLAG</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">1</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">This is used to indicate that a XML generated should produce a balancing entry. Y or N</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: structure definition of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE1</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE3</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE4</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE5</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE6</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE7</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE8</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE9</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE10</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE11</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE12</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE13</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE14</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE15</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE16</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE17</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE19</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE20</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE21</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE22</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE23</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE24</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE25</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE26</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE27</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE28</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE29</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER6</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER7</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER8</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER9</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER10</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER11</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER12</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER13</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER14</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER15</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER16</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER17</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER19</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_NUMBER20</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE1</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE3</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE4</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE5</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE6</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE7</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE8</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE9</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE10</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE11</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE12</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE13</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE14</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">ATTRIBUTE_DATE15</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Attributes (PAY_ORG_PAY_METHODS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9">Yes</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">64</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9">Yes</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Who column: indicates the user who last updated the row.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">32</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">64</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9">Yes</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Who column: indicates the user who created the row.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9">Yes</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8">9</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9">Yes</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_CATEGORY</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">PMETH_INFORMATION_CATEGORY</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION1</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION3</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION4</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION5</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION6</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION7</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION8</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION9</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION10</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION11</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION12</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION13</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION14</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION15</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION16</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION17</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION19</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION20</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION21</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION22</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION23</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION24</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION25</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION26</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION27</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION28</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION29</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION30</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7">150</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER1</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER3</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER4</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER5</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER6</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER7</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER8</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER9</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER10</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER11</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER12</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER13</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER14</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER15</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER16</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER17</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER18</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER19</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_NUMBER20</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">NUMBER</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE1</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE2</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE3</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE4</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE5</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE6</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE7</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE8</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE9</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE10</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE11</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE12</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE13</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE14</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__5">PMETH_INFORMATION_DATE15</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__6">DATE</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__7"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__8"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__9"></td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__11">Org Payment Information (PAY_ORG_PAY_METHODS_DDF)</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="payorgpaymethodsf-4826__entry__1223">Index</th>
+                     <th class="entry" id="payorgpaymethodsf-4826__entry__1224">Uniqueness</th>
+                     <th class="entry" id="payorgpaymethodsf-4826__entry__1225">Tablespace</th>
+                     <th class="entry" id="payorgpaymethodsf-4826__entry__1226">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__1223">PAY_ORG_PAY_METHODS_F_FK4</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__1224">Non Unique</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__1225">Default</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__1226">DEFINED_BALANCE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__1223">PAY_ORG_PAY_METHODS_F_N1</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__1224">Non Unique</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__1225">Default</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__1226">PARENT_ORG_PAY_METHOD_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__1223">PAY_ORG_PAY_METHODS_F_PK</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__1224">Unique</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__1225">Default</td>
+                     <td class="entry" headers="payorgpaymethodsf-4826__entry__1226">ORG_PAYMENT_METHOD_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

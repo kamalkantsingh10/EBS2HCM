@@ -1,0 +1,1810 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="perpeoplelegislativef-6184.html" title="Previous" type="text/html"><link rel="next" href="perperiodsofservice-26707.html" title="Next" type="text/html"><meta name="description" content="This table stores all information related to the person?s Work Relationships. An Work Relationship denotes a formal relationship between a person and a legal employer. Therefore, this table will hold information for employees and contingent workers. Current design allows for a person to have multiple active ?periods of service? as long as they are for different legal entities. This is not Effective Dated."><meta property="og:description" content="This table stores all information related to the person?s Work Relationships. An Work Relationship denotes a formal relationship between a person and a legal employer. Therefore, this table will hold information for employees and contingent workers. Current design allows for a person to have multiple active ?periods of service? as long as they are for different legal entities. This is not Effective Dated."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:38:36 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>PER_PERIODS_OF_SERVICE</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PER_PERIODS_OF_SERVICE","description":"This table stores all information related to the person?s Work Relationships. An Work Relationship denotes a formal relationship between a person and a legal employer. Therefore, this table will hold information for employees and contingent workers. Current design allows for a person to have multiple active ?periods of service? as long as they are for different legal entities. This is not Effective Dated.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="perpeoplelegislativef-6184.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="perperiodsofservice-26707.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">PER_PERIODS_OF_SERVICE<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="perperiodsofservice-4210"></span><span id="OEDMHperperiodsofservice-4210" data-help-type="cloud-saas-docid"></span><span id="PER_PERIODS_OF_SERVICE" data-help-type="cloud-saas"></span><span class="chapterstart" id="perperiodsofservice-4210">PER_PERIODS_OF_SERVICE</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">This table stores all information related to the person?s Work Relationships. An Work Relationship denotes a formal relationship between a person and a legal employer.  Therefore, this table will hold information for employees and contingent workers.
+
+Current design allows for a person to have multiple active ?periods of service? as long as they are for different legal entities. This is not Effective Dated.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: PER</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: TRANSACTION_TABLES</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perperiodsofservice-4210__entry__1">Name </th>
+                     <th class="entry" id="perperiodsofservice-4210__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1">
+                        <p class="p">PER_PERIODS_OF_SERVICE_PK</p>
+                     </td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__2">
+                        <p class="p">PERIOD_OF_SERVICE_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perperiodsofservice-4210__entry__5">Name</th>
+                     <th class="entry" id="perperiodsofservice-4210__entry__6">Datatype</th>
+                     <th class="entry" id="perperiodsofservice-4210__entry__7">Length</th>
+                     <th class="entry" id="perperiodsofservice-4210__entry__8">Precision</th>
+                     <th class="entry" id="perperiodsofservice-4210__entry__9">Not-null</th>
+                     <th class="entry" id="perperiodsofservice-4210__entry__10">Comments</th>
+                     <th class="entry" id="perperiodsofservice-4210__entry__11">Flexfield-mapping</th>
+                     <th class="entry" id="perperiodsofservice-4210__entry__12">Status</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PERIOD_OF_SERVICE_ID</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8">18</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">System generated primary key.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8">18</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Identifier of Enterprise, used for multi-tenancy partitioning. Foreign key to HR_ORGANIZATION_UNITS.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">TERMINATION_ACCEPTED_PERSON_ID</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8">18</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Person who accepted or authorized employee termination. Foreign key to PER_PERSONS.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PERSON_ID</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8">18</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Foreign key to PER_PERSONS.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">DATE_START</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Start date of the period of employment.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ACCEPTED_TERMINATION_DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Date when termination of employment was accepted.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ACTUAL_TERMINATION_DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Actual date of termination of employment.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">NOTIFIED_TERMINATION_DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Date when the termination of employment was noted.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PROJECTED_TERMINATION_DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Projected employment termination date.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">30</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: structure definition of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE1</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE3</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE4</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE5</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE6</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE7</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE8</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE9</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE10</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE11</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE12</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE13</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE14</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE15</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE16</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE17</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE18</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE19</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE20</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">64</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Who column: indicates the user who last updated the row.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">32</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">64</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Who column: indicates the user who created the row.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8">9</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ADJUSTED_SVC_DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Adjusted Service Date. For example, a rehire that was part of an acquisition, all of his plans might use original hire date if rehired within 90 days of termination except a 401k plan which might use adjusted service date which was originally populated upon acquisition.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_CATEGORY</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">30</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: structure definition of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION1</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION3</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION4</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION5</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION6</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION7</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION8</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION9</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION10</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION11</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION12</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION13</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION14</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION15</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION16</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION17</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION18</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION19</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION20</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION21</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION22</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION23</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION24</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION25</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION26</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION27</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION28</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION29</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION30</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Developer Descriptive Flexfield: segment of the developer descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER1</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER3</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER4</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER5</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER6</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER7</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER8</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER9</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER10</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER11</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER12</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER13</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER14</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER15</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER16</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER17</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER18</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER19</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_NUMBER20</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE1</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE3</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE4</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE5</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE6</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE7</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE8</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE9</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE10</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE11</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE12</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE13</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE14</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PDS_INFORMATION_DATE15</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Legislative Information (PER_PPS_LEG_DDF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE21</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE22</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE23</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE24</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE25</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE26</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE27</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE28</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE29</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE30</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER6</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER7</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER8</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER9</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER10</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER11</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER12</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER13</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER14</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER15</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER16</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER17</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER18</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER19</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_NUMBER20</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE1</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE3</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE4</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE5</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE6</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE7</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE8</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE9</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE10</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE11</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE12</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE13</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE14</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ATTRIBUTE_DATE15</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11">Work Relationship Attributes (PER_PPS_DF)</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">DATE_EMPLOYEE_DATA_VERIFIED</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Date when the employee last verified the data.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">FAST_PATH_EMPLOYEE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">30</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Accepts values of ?Yes?  or ?No?.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">LAST_WORKING_DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Last Date Worked (for terminated workers).</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">LEGAL_ENTITY_ID</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8">18</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Represents Legal Entity.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">LEGISLATION_CODE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">150</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Legislation code derived from Legal Entity.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ON_MILITARY_SERVICE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">30</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Accepts Yes or No values. If Yes, employee is also on military service.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ORIGINAL_DATE_OF_HIRE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">DATE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Original date of hire.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PERIOD_TYPE</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">30</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Determines whether it is a period of service for an Employee, or Contingent worker: ?E? or ?C?, or ?N?: non-worker.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">PRIMARY_FLAG</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">30</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Accepts Yes or No values. If Yes, this employment period is considered the primary for the Legal Entity.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">REHIRE_AUTHORIZOR</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">30</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Obsolete</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">REHIRE_REASON</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">60</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">If rehire recommendation is ?yes?, then reason from recommending person is tracked via this field.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">REHIRE_RECOMMENDATION</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">30</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9">Yes</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Accepts Yes or No values. If Yes, person is recommended for re-hiring.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">WORKER_NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">30</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Uniquely identifies an employee or contingent worker. Can be system-generated or manually populated.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">ACTION_OCCURRENCE_ID</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8">18</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Foreign Key to PER_ACTION_OCCURRENCES.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">COMMENTS</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">1000</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">This stores a comment associated with termination of work relationship.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">WORKER_COMMENTS</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">1000</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">This stores a worker comment associated with the Resignation Process.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">REHIRE_AUTHORIZER_PERSON_ID</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">NUMBER</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8">18</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Foreign Key to PER_PERSONS. Represents the person who recommends the worker for rehire.</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">REVOKE_USER_ACCESS</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">30</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">This stores user?s option of revoking user access on Termination. Values accepted are ?I? for Immediately or ?A? for After termination</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__5">READY_TO_CONVERT</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__7">10</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__8"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__9"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__10">Column to use to convert pending worker to employee based on flag</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__11"></td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__12"></td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perperiodsofservice-4210__entry__1349">Index</th>
+                     <th class="entry" id="perperiodsofservice-4210__entry__1350">Uniqueness</th>
+                     <th class="entry" id="perperiodsofservice-4210__entry__1351">Tablespace</th>
+                     <th class="entry" id="perperiodsofservice-4210__entry__1352">Columns</th>
+                     <th class="entry" id="perperiodsofservice-4210__entry__1353">Status</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1349">PER_PERIODS_OF_SERVICE_FK1</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1350">Non Unique</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1351">Default</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1352">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1353">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1349">PER_PERIODS_OF_SERVICE_FK2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1350">Non Unique</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1351">Default</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1352">REHIRE_AUTHORIZER_PERSON_ID</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1353"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1349">PER_PERIODS_OF_SERVICE_N2</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1350">Non Unique</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1351">Default</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1352">TERMINATION_ACCEPTED_PERSON_ID</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1353">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1349">PER_PERIODS_OF_SERVICE_N3</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1350">Non Unique</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1351">Default</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1352">PERSON_ID, PERIOD_TYPE, LEGAL_ENTITY_ID</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1353">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1349">PER_PERIODS_OF_SERVICE_PK</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1350">Unique</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1351">Default</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1352">PERIOD_OF_SERVICE_ID</td>
+                     <td class="entry" headers="perperiodsofservice-4210__entry__1353"></td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

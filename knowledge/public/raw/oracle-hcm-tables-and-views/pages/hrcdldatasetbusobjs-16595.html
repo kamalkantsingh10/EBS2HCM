@@ -1,0 +1,589 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="hrcdldatasets-32205.html" title="Previous" type="text/html"><link rel="next" href="hrcdldspostprocoverrides-32075.html" title="Next" type="text/html"><meta name="description" content="Each row in this table corresponds to a DAT file for a given data set. It also Supports UI by providing DAT file status and counts value during TRANSFER,IMPORT,LOAD and VALIDATE processes. Each Individual DAT file status and counts for a given data set can be consolidated and derive its data set information."><meta property="og:description" content="Each row in this table corresponds to a DAT file for a given data set. It also Supports UI by providing DAT file status and counts value during TRANSFER,IMPORT,LOAD and VALIDATE processes. Each Individual DAT file status and counts for a given data set can be consolidated and derive its data set information."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 02:56:56 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>HRC_DL_DATA_SET_BUS_OBJS</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"HRC_DL_DATA_SET_BUS_OBJS","description":"Each row in this table corresponds to a DAT file for a given data set. It also Supports UI by providing DAT file status and counts value during TRANSFER,IMPORT,LOAD and VALIDATE processes. Each Individual DAT file status and counts for a given data set can be consolidated and derive its data set information.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="hrcdldatasets-32205.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="hrcdldspostprocoverrides-32075.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">HRC_DL_DATA_SET_BUS_OBJS<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="hrcdldatasetbusobjs-16595"></span><span id="OEDMHhrcdldatasetbusobjs-16595" data-help-type="cloud-saas-docid"></span><span id="HRC_DL_DATA_SET_BUS_OBJS" data-help-type="cloud-saas"></span><span class="chapterstart" id="hrcdldatasetbusobjs-16595">HRC_DL_DATA_SET_BUS_OBJS</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Each row in this table corresponds to a DAT file for a given data set.  It also Supports UI by providing DAT file status and counts value during TRANSFER,IMPORT,LOAD and VALIDATE processes. Each Individual DAT file status and counts for a given data set can be  consolidated and derive its data set information.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: HRC</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: Default</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__1">Name </th>
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__1">
+                        <p class="p">HRC_DL_DATA_SET_BUS_OBJS_PK</p>
+                     </td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__2">
+                        <p class="p">DATA_SET_BUS_OBJ_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__5">Name</th>
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__6">Datatype</th>
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__7">Length</th>
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__8">Precision</th>
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__9">Not-null</th>
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">DATA_SET_BUS_OBJ_ID</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">18</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">ROLLBACK_ERROR_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">ROLLBACK_ERROR_COUNT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">DATA_FILE_NAME</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">200</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">DATA_FILE_NAME</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">BUSINESS_OBJECT_ID</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">18</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">BUSINESS_OBJECT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">IMPORTED_STATUS</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">30</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">IMPORTED_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">TRANSFER_STATUS</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">30</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">Transfer status for the Data Set Business Object</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">VALIDATED_STATUS</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">30</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">VALIDATED_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">LOADED_STATUS</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">30</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">LOADED_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">SKIPPED_STATUS</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">1</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">SKIPPED_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">IMPORT_LINES_SUCCESS_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">IMPORT_LINES_SUCCESS_COUNT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">IMPORT_LINES_ERROR_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">IMPORT_LINES_ERROR_COUNT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">IMPORT_LINES_TOTAL_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">IMPORT_LINES_TOTAL_COUNT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">IMPORT_SUCCESS_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">IMPORT_SUCCESS_COUNT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">IMPORT_ERROR_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">IMPORT_ERROR_COUNT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">LINE_LOADED_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">The count of hrc_dl_physical_lines where the top hrc_dl_logical_line has a validated_loaded_status = LOADED_SUCCESS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">LINE_HELD_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">The count of hrc_dl_physical_lines where the top hrc_dl_logical_line has a validated_loaded_status = UNPROCESSED</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">LINE_UNPROCESSED_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">The count of hrc_dl_physical_lines where the top hrc_dl_logical_line has a validated_loaded_status = UNPROCESSED</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">LINE_ERROR_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">The sum of the number of file lines not transferred to file rows, the number of file rows not imported to physical lines and the number of physical lines in error.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">UNPROCESSED_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">UNPROCESSED_COUNT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">VALIDATED_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">VALIDATED_COUNT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">LOADED_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">LOADED_COUNT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">ERROR_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">ERROR_COUNT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">SKIPPED_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">SKIPPED_COUNT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">CORRECTED_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">CORRECTED_COUNT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">PROCESSING_ORDER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">18</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">PROCESSING_ORDER</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">PROCESSING_LEVEL</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">Processing level of the data set business object</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">REQUEST_ID</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">18</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">Enterprise Service Scheduler: indicates the request ID of the job that created or last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">ENTERPRISE_ID</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">18</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">ENTERPRISE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">64</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">64</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">32</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">DATA_SET_ID</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">18</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">DATA_SET_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">MAPPING_FILE_UCM_CONTENT_ID</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">30</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">MAPPING_FILE_UCM_CONTENT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">MAPPING_FILE_NAME</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">200</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">MAPPING_FILE_NAME</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">ERR_ROWS_FILE_GEN_STATUS</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">30</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">ERR_ROWS_FILE_GEN_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">ERR_ROWS_FILE_UCM_CONTENT_ID</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">30</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">ERR_ROWS_FILE_UCM_CONTENT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">CUSTOM_UCM_CONTENT_ID</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">30</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">CUSTOM
+_UCM_CONTENT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">ENCRYPTION_TYPE</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">30</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">ENCRYPTION_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">ERR_ROWS_FILE_NAME</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">200</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">ERR_ROWS_FILE_NAME</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">POST_PROCESS_STATUS</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7">30</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">POST_PROCESS_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">DAT_FILE_SIZE</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">18</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">This denotes the dat file size in bytes</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__5">MSG_COUNT</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__7"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__8">9</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__9"></td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__10">This denotes the data set business object messages count.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__281">Table</th>
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__282">Foreign Table</th>
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__283">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">HRC_DL_DATA_SET_BUS_OBJS</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_business_objects</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">BUSINESS_OBJECT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">HRC_DL_DATA_SET_BUS_OBJS</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_sets</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_rollback_log_lines</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_file_headers</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_file_lines</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_file_parameters</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_arc_logical_lines</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_stg_logical_lines</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_rollback_info</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_arc_physical_lines</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_logical_lines</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_rollback_phy_lines</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_rem_process_count</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_source_keys</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_stg_physical_lines</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_rem_disposed_count</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_transfer_chunks</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_arc_file_lines</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_physical_lines</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_processes</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__281">hrc_dl_physical_lines_src</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__282">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__283">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__347">Index</th>
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__348">Uniqueness</th>
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__349">Tablespace</th>
+                     <th class="entry" id="hrcdldatasetbusobjs-16595__entry__350">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__347">HRC_DL_DATA_SET_BUS_OBJS_N1</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__348">Non Unique</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__349">Default</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__350">DATA_SET_ID, BUSINESS_OBJECT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__347">HRC_DL_DATA_SET_BUS_OBJS_PK</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__348">Unique</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__349">Default</td>
+                     <td class="entry" headers="hrcdldatasetbusobjs-16595__entry__350">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

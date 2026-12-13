@@ -1,0 +1,1155 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="cmpsalarybackup-27158.html" title="Previous" type="text/html"><link rel="next" href="cmpsalarybasestl-28503.html" title="Next" type="text/html"><meta name="description" content="Salary Basis is the entity that establishes the period of time for which an employee's salary is quoted, typically either Monthly, Hourly or Annually. Salary Basis also allows a link to a payroll element or a link to a Grade Rate."><meta property="og:description" content="Salary Basis is the entity that establishes the period of time for which an employee's salary is quoted, typically either Monthly, Hourly or Annually. Salary Basis also allows a link to a payroll element or a link to a Grade Rate."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:02:54 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>CMP_SALARY_BASES</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"CMP_SALARY_BASES","description":"Salary Basis is the entity that establishes the period of time for which an employee's salary is quoted, typically either Monthly, Hourly or Annually. Salary Basis also allows a link to a payroll element or a link to a Grade Rate.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="cmpsalarybackup-27158.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="cmpsalarybasestl-28503.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">CMP_SALARY_BASES<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="cmpsalarybases-19919"></span><span id="OEDMHcmpsalarybases-19919" data-help-type="cloud-saas-docid"></span><span id="CMP_SALARY_BASES" data-help-type="cloud-saas"></span><span class="chapterstart" id="cmpsalarybases-19919">CMP_SALARY_BASES</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Salary Basis is the entity that establishes the period of time for which an employee's salary is quoted, typically either Monthly, Hourly or Annually. Salary Basis also allows a link to a payroll element or a link to a Grade Rate.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: CMP</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: APPS_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpsalarybases-19919__entry__1">Name </th>
+                     <th class="entry" id="cmpsalarybases-19919__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__1">
+                        <p class="p">CMP_SALARY_BASES_PK</p>
+                     </td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__2">
+                        <p class="p">SALARY_BASIS_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpsalarybases-19919__entry__5">Name</th>
+                     <th class="entry" id="cmpsalarybases-19919__entry__6">Datatype</th>
+                     <th class="entry" id="cmpsalarybases-19919__entry__7">Length</th>
+                     <th class="entry" id="cmpsalarybases-19919__entry__8">Precision</th>
+                     <th class="entry" id="cmpsalarybases-19919__entry__9">Not-null</th>
+                     <th class="entry" id="cmpsalarybases-19919__entry__10">Comments</th>
+                     <th class="entry" id="cmpsalarybases-19919__entry__11">Flexfield-mapping</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">SALARY_BASIS_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8">18</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">SALARY_BASIS_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ANNUAL_ROUNDING_CODE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">ANNUAL_ROUNDING_CODE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">RANGE_ROUNDING_CODE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">RANGE_ROUNDING_CODE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">RANGE_DIFF_METHOD</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">RANGE_DIFF_METHOD</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">RANGE_DIFF_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8">18</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">RANGE_DIFF_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">COMPONENT_USAGE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">COMPONENT_USAGE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8">18</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">NAME</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">80</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">NAME</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">SALARY_BASIS_CODE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">SALARY_BASIS_CODE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ANNUALIZED_HOURS</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">ANNUALIZED_HOURS</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">AMOUNT_DECIMAL_PRECISION</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">AMOUNT_DECIMAL_PRECISION</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">RANGE_ERROR_WARNING</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">RANGE_ERROR_WARNING</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ELEMENT_ENTRY_VALIDATION</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">ELEMENT_ENTRY_VALIDATION</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">SALARY_ANNUALIZATION_FACTOR</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">SALARY_ANNUALIZATION_FACTOR</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">LEGAL_ENTITY_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8">18</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">LEGAL_ENTITY_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">GRADE_RATE_BASIS_CODE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">GRADE_RATE_BASIS_CODE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">GRADE_RATE_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8">18</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">GRADE_RATE_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ELEMENT_TYPE_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8">18</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">ELEMENT_TYPE_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">INPUT_VALUE_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8">18</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">INPUT_VALUE_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">GRADE_ANNUALIZATION_FACTOR</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">GRADE_ANNUALIZATION_FACTOR</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">LEGISLATIVE_DATA_GROUP_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8">18</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">LEGISLATIVE_DATA_GROUP_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">SALARY_BASIS_TYPE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">SALARY_BASIS_TYPE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">AMOUNT_ROUNDING_CODE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">AMOUNT_ROUNDING_CODE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">AVAILABLE_FROM_DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">AVAILABLE_FROM_DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">CODE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">80</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">CODE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">STATUS</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">STATUS</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">DEFAULT_TYPE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">DEFAULT_TYPE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">DEFAULT_SOURCE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">DEFAULT_SOURCE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">DEFAULT_GRADE_RATE_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8">18</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">DEFAULT_GRADE_RATE_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">DEFAULT_AMOUNT</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">DEFAULT_AMOUNT</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">DEFAULT_FORMULA_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8">18</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">DEFAULT_FORMULA_ID</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">SALARY_RANGE_SCALE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8">3</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">SALARY_RANGE_SCALE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">RANGE_POSITION_SCALE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8">3</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">RANGE_POSITION_SCALE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">COMPA_RATIO_FORMAT</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">COMPA_RATIO_FORMAT</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">RANGE_ANALYTICS_FOR_EMP</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">1</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">RANGE_ANALYTICS_FOR_EMP</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">RANGE_ANALYTICS_FOR_MGR</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">1</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">RANGE_ANALYTICS_FOR_MGR</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">DISABLE_QUARTILE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">1</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">DISABLE_QUARTILE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">DISABLE_QUINTILE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">1</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">DISABLE_QUINTILE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">DISABLE_COMPA_RATIO</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">1</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">DISABLE_COMPA_RATIO</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">DISABLE_RANGE_POSITION</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">1</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">DISABLE_RANGE_POSITION</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">CALCULATION_MODE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">CALCULATION_MODE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">FTE_IMPACT</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">FTE_IMPACT</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: structure definition of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE1</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE3</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE4</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE5</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE6</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE7</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE8</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE9</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE10</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE11</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE12</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE13</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE14</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE15</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE16</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE17</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE18</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE19</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE20</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE21</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE22</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE23</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE24</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE25</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE26</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE27</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE28</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE29</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE30</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">150</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER6</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER7</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER8</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER9</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER10</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER11</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER12</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER13</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER14</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER15</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER16</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER17</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER18</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER19</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_NUMBER20</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE1</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE3</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE4</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE5</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE6</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE7</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE8</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE9</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE10</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE11</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE12</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE13</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE14</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">ATTRIBUTE_DATE15</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11">Salary Basis Information (CMP_SALARY_BASES)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8">9</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">64</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Who column: indicates the user who created the row.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">64</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Who column: indicates the user who last updated the row.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__7">32</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__8"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__9"></td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__11"></td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpsalarybases-19919__entry__810">Table</th>
+                     <th class="entry" id="cmpsalarybases-19919__entry__811">Foreign Table</th>
+                     <th class="entry" id="cmpsalarybases-19919__entry__812">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__810">cmp_salary</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__811">cmp_salary_bases</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__812">SALARY_BASIS_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpsalarybases-19919__entry__816">Index</th>
+                     <th class="entry" id="cmpsalarybases-19919__entry__817">Uniqueness</th>
+                     <th class="entry" id="cmpsalarybases-19919__entry__818">Tablespace</th>
+                     <th class="entry" id="cmpsalarybases-19919__entry__819">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__816">CMP_SALARY_BASES_PK</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__817">Unique</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__818">Default</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__819">SALARY_BASIS_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalarybases-19919__entry__816">CMP_SALARY_BASES_U1</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__817">Unique</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__818">Default</td>
+                     <td class="entry" headers="cmpsalarybases-19919__entry__819">NAME, BUSINESS_GROUP_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

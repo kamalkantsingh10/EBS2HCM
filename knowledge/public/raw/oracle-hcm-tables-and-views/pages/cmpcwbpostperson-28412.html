@@ -1,0 +1,1038 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="cmpcwbpostparmhdr-10915.html" title="Previous" type="text/html"><link rel="next" href="cmpcwbpostrun-20526.html" title="Next" type="text/html"><meta name="description" content="Stores Post Process Person Information"><meta property="og:description" content="Stores Post Process Person Information"><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 04:07:27 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>CMP_CWB_POST_PERSON</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"CMP_CWB_POST_PERSON","description":"Stores Post Process Person Information","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="cmpcwbpostparmhdr-10915.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="cmpcwbpostrun-20526.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">CMP_CWB_POST_PERSON<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="cmpcwbpostperson-28412"></span><span id="OEDMHcmpcwbpostperson-28412" data-help-type="cloud-saas-docid"></span><span id="CMP_CWB_POST_PERSON" data-help-type="cloud-saas"></span><span class="chapterstart" id="cmpcwbpostperson-28412">CMP_CWB_POST_PERSON</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Stores Post Process Person Information</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: CMP</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: FUSION_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpcwbpostperson-28412__entry__1">Name </th>
+                     <th class="entry" id="cmpcwbpostperson-28412__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__1">
+                        <p class="p">CMP_CWB_POST_PERSON_PK</p>
+                     </td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__2">
+                        <p class="p">PERSON_RUN_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpcwbpostperson-28412__entry__5">Name</th>
+                     <th class="entry" id="cmpcwbpostperson-28412__entry__6">Datatype</th>
+                     <th class="entry" id="cmpcwbpostperson-28412__entry__7">Length</th>
+                     <th class="entry" id="cmpcwbpostperson-28412__entry__8">Precision</th>
+                     <th class="entry" id="cmpcwbpostperson-28412__entry__9">Not-null</th>
+                     <th class="entry" id="cmpcwbpostperson-28412__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PERSON_RUN_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PERSON_RUN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">RUN_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">RUN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PERSON_EVENT_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PERSON_EVENT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PLAN_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PLAN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PERIOD_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PERIOD_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PERSON_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ASSIGNMENT_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ASSIGNMENT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">WORKER_NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">WORKER_NUMBER</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">THREAD_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">THREAD_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">BUSINESS_GROUP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">BUSINESS_UNIT_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">BUSINESS_UNIT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">LEGAL_ENTITY_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">LEGAL_ENTITY_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ORGANIZATION_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ORGANIZATION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">LOCATION_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">LOCATION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">JOB_SET_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">JOB_SET_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">POSITION_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">POSITION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">GRADE_SET_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">GRADE_SET_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">DUE_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">DUE_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ACCESS_CODE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ACCESS_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">EMP_STATUS_CODE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">EMP_STATUS_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">MGR_STATUS_CODE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">MGR_STATUS_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">EFFECTIVE_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">EFFECTIVE_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ASSIGNMENT_STATUS_TYPE_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ASSIGNMENT_STATUS_TYPE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PRIMARY_FLAG</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PRIMARY_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">START_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">START_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ORIGINAL_START_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ORIGINAL_START_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ADJUSTED_SVC_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ADJUSTED_SVC_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">EMPLOYMENT_CATEGORY</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">EMPLOYMENT_CATEGORY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">YEARS_EMPLOYED</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">YEARS_EMPLOYED</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">YEARS_IN_JOB</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">YEARS_IN_JOB</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">YEARS_IN_POSITION</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">YEARS_IN_POSITION</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">YEARS_IN_GRADE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">YEARS_IN_GRADE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">JOB_CHANGE_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">JOB_CHANGE_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">FUTURE_PROMOTION_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">FUTURE_PROMOTION_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">POSITION_CHANGE_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">POSITION_CHANGE_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">GRADE_CHANGE_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">GRADE_CHANGE_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">NORMAL_HOURS</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">NORMAL_HOURS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">FTE_FACTOR</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">FTE_FACTOR</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">BASE_SALARY</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">BASE_SALARY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">BASE_SALARY_CURRENCY</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">BASE_SALARY_CURRENCY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">BASE_SALARY_CHANGE_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">BASE_SALARY_CHANGE_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">BASE_SALARY_FREQUENCY</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">BASE_SALARY_FREQUENCY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">CURRENT_SALARY_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">CURRENT_SALARY_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">SALARY_BASIS_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">SALARY_BASIS_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PAYROLL_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PAYROLL_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">FREQUENCY</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">FREQUENCY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PAY_ANNUALIZATION_FACTOR</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PAY_ANNUALIZATION_FACTOR</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PERFORMANCE_RATING</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PERFORMANCE_RATING</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PERFORMANCE_RATING_TYPE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PERFORMANCE_RATING_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PERFORMANCE_RATING_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PERFORMANCE_RATING_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">NEW_BASE_SALARY</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">NEW_BASE_SALARY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">BASE_SALARY_CHANGE_VAL</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">BASE_SALARY_CHANGE_VAL</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">RATE_FOUND_FLAG</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">1</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">RATE_FOUND_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">EMP_RECV_COUNT</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">EMP_RECV_COUNT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ELIG_FLAG</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">1</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ELIG_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PROMOTION_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PROMOTION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ASG_CHANGE_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ASG_CHANGE_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">JOB_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">Job Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">GRADE_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">GRADE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PRM_STATIC_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PRM_STATIC_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PRM_POSTED_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PRM_POSTED_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">POSITION_ID_POSTED</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">POSITION_ID_POSTED</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">POSITION_ID_NEW</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">POSITION_ID_NEW</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ASSIGNMENT_ID_NEW</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ASSIGNMENT_ID_NEW</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">JOB_ID_NEW</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">JOB_ID_NEW</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">GRADE_ID_NEW</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">GRADE_ID_NEW</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PERSON_OK_FLAG</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">1</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PERSON_OK_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ACTUAL_TERMINATION_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ACTUAL_TERMINATION_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ANNUALIZATION_FACTOR_PLAN</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ANNUALIZATION_FACTOR_PLAN</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PREV_PAY_PROPOSAL</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PREV_PAY_PROPOSAL</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">FUTURE_PAY_PROPOSAL</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">FUTURE_PAY_PROPOSAL</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">TOTAL_SALARY_POSTED</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">TOTAL_SALARY_POSTED</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">TOTAL_SALARY_PREV</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">TOTAL_SALARY_PREV</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">TOTAL_SALARY_NEW</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">TOTAL_SALARY_NEW</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ACTION_ID_SALARY_POSTED</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ACTION_ID_SALARY_POSTED</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ACTION_OCCURRENCE_ID_POSTED</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ACTION_OCCURRENCE_ID_POSTED</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ACTION_REASON_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ACTION_REASON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ACTION_REASON_ID_POSTED</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ACTION_REASON_ID_POSTED</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">OPTION_PCT_VESTED_INIT</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">OPTION_PCT_VESTED_INIT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">OPTION_VESTING_ROUNDING</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">OPTION_VESTING_ROUNDING</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">STOCK_GRANT_SHARES_WS</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">STOCK_GRANT_SHARES_WS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">POSTED_GRANT_SHARES</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">POSTED_GRANT_SHARES</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">POSTED_VESTED_SHARES</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">POSTED_VESTED_SHARES</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">POSTED_UNVESTED_SHARES</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">POSTED_UNVESTED_SHARES</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">POSTED_NEW_ASSIGNMENT_OVN</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">9</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">POSTED_NEW_ASSIGNMENT_OVN</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">STATUS_PERSON</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">STATUS_PERSON</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">STATUS_POST_SALARY</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">STATUS_POST_SALARY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">STATUS_POST_ELEMENT</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">STATUS_POST_ELEMENT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">STATUS_POST_PROMOTIONS</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">STATUS_POST_PROMOTIONS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">STATUS_POST_RANKS</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">STATUS_POST_RANKS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">STATUS_POST_STOCKS</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">STATUS_POST_STOCKS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">STATUS_POST_ACCESS_UPDATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">STATUS_POST_ACCESS_UPDATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">TOT_ROWS_POSTED_SALARY</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">TOT_ROWS_POSTED_SALARY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">TOT_ROWS_POSTED_ELEMENT</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">TOT_ROWS_POSTED_ELEMENT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">TOT_ROWS_POSTED_RANKS</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">TOT_ROWS_POSTED_RANKS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">TOT_ROWS_TOPOST_RANKS</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">TOT_ROWS_TOPOST_RANKS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">SALARY_BASIS_TYPE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">30</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">SALARY_BASIS_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">9</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">64</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">64</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">32</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ASSIGNMENT_NAME</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">80</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ASSIGNMENT_NAME</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ASSIGNMENT_NAME_NEW</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7">80</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ASSIGNMENT_NAME_NEW</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PERSON_ACTION_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PERSON_ACTION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">SALARY_RUN_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">SALARY_RUN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">STOCK_RUN_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">STOCK_RUN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">PROMOTION_RUN_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">PROMOTION_RUN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">BACKOUT_REQUEST_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">BACKOUT_REQUEST_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">BACKOUT_PERSON_ACTION_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">BACKOUT_PERSON_ACTION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">ATTR_SALARY_BASIS_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">ATTR_SALARY_BASIS_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">GRADE_LADDER_PGM_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">GRADE_LADDER_PGM_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">GRADE_STEP_ID</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">GRADE_STEP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__5">GRADE_STEP_ID_NEW</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__7"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__9"></td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__10">GRADE_STEP_ID_NEW</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpcwbpostperson-28412__entry__701">Index</th>
+                     <th class="entry" id="cmpcwbpostperson-28412__entry__702">Uniqueness</th>
+                     <th class="entry" id="cmpcwbpostperson-28412__entry__703">Tablespace</th>
+                     <th class="entry" id="cmpcwbpostperson-28412__entry__704">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__701">CMP_CWB_POST_PERSON_N1</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__702">Non Unique</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__703">Default</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__704">ASSIGNMENT_ID, RUN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__701">CMP_CWB_POST_PERSON_PK</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__702">Unique</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__703">Default</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__704">PERSON_RUN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__701">CMP_CWB_POST_PERSON_U1</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__702">Unique</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__703">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="cmpcwbpostperson-28412__entry__704">RUN_ID, PERSON_EVENT_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

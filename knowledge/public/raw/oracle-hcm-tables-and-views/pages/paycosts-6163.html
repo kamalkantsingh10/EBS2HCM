@@ -1,0 +1,425 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="paycontribpayments-21530.html" title="Previous" type="text/html"><link rel="next" href="paycostadjustments-8308.html" title="Next" type="text/html"><meta name="description" content="This table contains cost details and values for payroll run results."><meta property="og:description" content="This table contains cost details and values for payroll run results."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:01:35 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>PAY_COSTS</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PAY_COSTS","description":"This table contains cost details and values for payroll run results.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="paycontribpayments-21530.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="paycostadjustments-8308.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">PAY_COSTS<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="paycosts-6163"></span><span id="OEDMHpaycosts-6163" data-help-type="cloud-saas-docid"></span><span id="PAY_COSTS" data-help-type="cloud-saas"></span><span class="chapterstart" id="paycosts-6163">PAY_COSTS</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">This table contains cost details and values for payroll run results.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: PAY</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: APPS_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="paycosts-6163__entry__1">Name </th>
+                     <th class="entry" id="paycosts-6163__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__1">
+                        <p class="p">PAY_COSTS_PK</p>
+                     </td>
+                     <td class="entry" headers="paycosts-6163__entry__2">
+                        <p class="p">COST_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="paycosts-6163__entry__5">Name</th>
+                     <th class="entry" id="paycosts-6163__entry__6">Datatype</th>
+                     <th class="entry" id="paycosts-6163__entry__7">Length</th>
+                     <th class="entry" id="paycosts-6163__entry__8">Precision</th>
+                     <th class="entry" id="paycosts-6163__entry__9">Not-null</th>
+                     <th class="entry" id="paycosts-6163__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">COST_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9">Yes</td>
+                     <td class="entry" headers="paycosts-6163__entry__10">Surrogate primary key.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">PAYROLL_REL_ACTION_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9">Yes</td>
+                     <td class="entry" headers="paycosts-6163__entry__10">PAYROLL_REL_ACTION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">START_DATE</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">DATE</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8"></td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">START_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">INPUT_VALUE_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9">Yes</td>
+                     <td class="entry" headers="paycosts-6163__entry__10">Foreign key to PAY_INPUT_VALUES.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">END_DATE</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">DATE</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8"></td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">END_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">RUN_RESULT_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">Foreign key to PAY_RUN_RESULTS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">COST_ALLOCATION_KEYFLEX_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9">Yes</td>
+                     <td class="entry" headers="paycosts-6163__entry__10">Foreign key to PAY_COST_ALLOCATION_KEYFLEX.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">ID_FLEX_NUM</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8"></td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">ID_FLEX_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">BALANCE_OR_COST</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="paycosts-6163__entry__7">30</td>
+                     <td class="entry" headers="paycosts-6163__entry__8"></td>
+                     <td class="entry" headers="paycosts-6163__entry__9">Yes</td>
+                     <td class="entry" headers="paycosts-6163__entry__10">Indicates if the record is from the cost or balancing flexfield structures.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">COSTED_VALUE</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8"></td>
+                     <td class="entry" headers="paycosts-6163__entry__9">Yes</td>
+                     <td class="entry" headers="paycosts-6163__entry__10">Actual value to be costed.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">DEBIT_OR_CREDIT</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="paycosts-6163__entry__7">30</td>
+                     <td class="entry" headers="paycosts-6163__entry__8"></td>
+                     <td class="entry" headers="paycosts-6163__entry__9">Yes</td>
+                     <td class="entry" headers="paycosts-6163__entry__10">Indicates whether the value is a debit (D) or credit (C).</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">TRANSFER_TO_GL_FLAG</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="paycosts-6163__entry__7">30</td>
+                     <td class="entry" headers="paycosts-6163__entry__8"></td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">Indicates whether Cost should be Transferred to the General Ledger</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">TRANSFER_TO_PROJ_FLAG</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="paycosts-6163__entry__7">30</td>
+                     <td class="entry" headers="paycosts-6163__entry__8"></td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">Indicates whether Cost should be Transferred to Projects</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">IMPORTED_TO_PROJ_FLAG</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="paycosts-6163__entry__7">30</td>
+                     <td class="entry" headers="paycosts-6163__entry__8"></td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">Indicates whether Cost has been Imported to Projects</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">DISTRIBUTED_INPUT_VALUE_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">Component of foreign key to Run Result Value whose costing is distributed.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">DISTRIBUTED_RUN_RESULT_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">Component of foreign key to Run Result Value whose costing is distributed.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">SOURCE_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">Points to Parent COST_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">COST_TYPE</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="paycosts-6163__entry__7">30</td>
+                     <td class="entry" headers="paycosts-6163__entry__8"></td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">COST_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">STATUS</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="paycosts-6163__entry__7">30</td>
+                     <td class="entry" headers="paycosts-6163__entry__8"></td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">SEQUENCE</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">SEQUENCE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">SECONDARY_STATUS</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="paycosts-6163__entry__7">30</td>
+                     <td class="entry" headers="paycosts-6163__entry__8"></td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">SECONDARY_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">ENTERPRISE_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9">Yes</td>
+                     <td class="entry" headers="paycosts-6163__entry__10">Foreign key to PER_ENTERPRISES.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">PAYROLL_ASSIGNMENT_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">PAYROLL_ASSIGNMENT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">RETRO_ELEMENT_ENTRY_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">RETRO_ELEMENT_ENTRY_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">REVERSED_COST_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">REVERSED_COST_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">TAX_UNIT_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">TAX_UNIT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">CALC_BREAKDOWN_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">CALC_BREAKDOWN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">EARN_TIME_PERIOD_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">EARN_TIME_PERIOD_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">DEDN_TIME_PERIOD_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">DEDN_TIME_PERIOD_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">BASE_EARN_TIME_PERIOD_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">BASE_EARN_TIME_PERIOD_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">BASE_DEDN_TIME_PERIOD_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">BASE_DEDN_TIME_PERIOD_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">SOURCE_ELEMENT_TYPE_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">SOURCE_ELEMENT_TYPE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">RUN_TYPE_ID</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8">18</td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">RUN_TYPE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">HOURS</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">NUMBER</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8"></td>
+                     <td class="entry" headers="paycosts-6163__entry__9"></td>
+                     <td class="entry" headers="paycosts-6163__entry__10">HOURS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__5">ORA_PART_KEY</td>
+                     <td class="entry" headers="paycosts-6163__entry__6">DATE</td>
+                     <td class="entry" headers="paycosts-6163__entry__7"></td>
+                     <td class="entry" headers="paycosts-6163__entry__8"></td>
+                     <td class="entry" headers="paycosts-6163__entry__9">Yes</td>
+                     <td class="entry" headers="paycosts-6163__entry__10">The partition key used to determine the range interval.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="paycosts-6163__entry__221">Table</th>
+                     <th class="entry" id="paycosts-6163__entry__222">Foreign Table</th>
+                     <th class="entry" id="paycosts-6163__entry__223">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__221">PAY_COSTS</td>
+                     <td class="entry" headers="paycosts-6163__entry__222">pay_run_result_values</td>
+                     <td class="entry" headers="paycosts-6163__entry__223">INPUT_VALUE_ID, RUN_RESULT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__221">PAY_COSTS</td>
+                     <td class="entry" headers="paycosts-6163__entry__222">pay_cost_alloc_keyflex</td>
+                     <td class="entry" headers="paycosts-6163__entry__223">COST_ALLOCATION_KEYFLEX_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="paycosts-6163__entry__230">Index</th>
+                     <th class="entry" id="paycosts-6163__entry__231">Uniqueness</th>
+                     <th class="entry" id="paycosts-6163__entry__232">Tablespace</th>
+                     <th class="entry" id="paycosts-6163__entry__233">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__230">PAY_COSTS_FK1</td>
+                     <td class="entry" headers="paycosts-6163__entry__231">Non Unique</td>
+                     <td class="entry" headers="paycosts-6163__entry__232">Default</td>
+                     <td class="entry" headers="paycosts-6163__entry__233">PAYROLL_REL_ACTION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__230">PAY_COSTS_N2</td>
+                     <td class="entry" headers="paycosts-6163__entry__231">Non Unique</td>
+                     <td class="entry" headers="paycosts-6163__entry__232">Default</td>
+                     <td class="entry" headers="paycosts-6163__entry__233">RUN_RESULT_ID, INPUT_VALUE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__230">PAY_COSTS_N3</td>
+                     <td class="entry" headers="paycosts-6163__entry__231">Non Unique</td>
+                     <td class="entry" headers="paycosts-6163__entry__232">Default</td>
+                     <td class="entry" headers="paycosts-6163__entry__233">COST_ALLOCATION_KEYFLEX_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="paycosts-6163__entry__230">PAY_COSTS_PK</td>
+                     <td class="entry" headers="paycosts-6163__entry__231">Unique</td>
+                     <td class="entry" headers="paycosts-6163__entry__232">Default</td>
+                     <td class="entry" headers="paycosts-6163__entry__233">COST_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

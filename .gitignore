@@ -1,0 +1,7 @@
+# Everything is committed, internal test data included (PRD INV-4)
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Parked public sources: kept locally, not committed, not built
+knowledge/public/parked/

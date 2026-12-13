@@ -1,0 +1,462 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+            <HTML xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:doc="http://nwalsh.com/xsl/documentation/1.0" xmlns:stbl="http://nwalsh.com/xslt/ext/com.nwalsh.saxon.Table" xmlns:dbg="http://www.ora.com/XSLTCookbook/ns/debug" lang="en-US" DIR="LTR"><HEAD><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><title>Oracle Fusion Applications Coexistence for HCM Implementation Guide</title><meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+        <link href="../../dcommon/css/Fusiondoc.css" rel="stylesheet" type="text/css"><noscript lang="en-US">Browser version script</noscript><script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></HEAD><BODY><A HREF="#zzbegin">Skip Headers</A><BR><BR>
+                    <table border="0" width="97%" summary="">
+                    <tr><td class="zz-nav-header-cell" width="97%">
+                    <a name="zztopzz"></a><strong> 
+                    Oracle® Fusion Applications Coexistence for HCM Implementation Guide</strong><br><b>
+                            
+						
+						11<i>g</i> Release 7 (11.1.7)</b><br> Part Number E20378-05
+                    </td>
+                    
+</td>
+
+<td class="zz-nav-button-cell">
+<a class="zz-nav-button-link" href="../../index.htm"><img src="../../dcommon/gifs/doclib.gif" width="24" height="24" alt="Go to Documentation Home" border="0"><br>Home</a>
+</td>
+
+<td class="zz-nav-button-cell">
+<a class="zz-nav-button-link" href="toc.htm"><img src="../../dcommon/gifs/toc.gif" width="24" height="24" alt="Go to contents  page" border="0"><br>Contents</a>
+</td>
+
+<td class="zz-nav-button-cell">
+<a class="zz-nav-button-link" href="../../nav/portal_booklist.htm"><img src="../../dcommon/gifs/booklist.gif" width="24" height="24" alt="Book<br />List" border="0"><br>Book<br />List</a>
+</td>
+
+<td class="zz-nav-button-cell" align="center" style="font-size: 95%" valign="top" >
+<a href="preface.htm"> <img width="24" height="24" src="../../dcommon/gifs/feedbck2.gif" alt="Go to Feedback page" /><br /><span class="icon">Contact<br />Us</span></a>
+</td>
+</tr>
+</table>
+<hr>
+
+<table border="0" width="97%" summary=""><tr>
+			<td class="zz-nav-button-cell" align="center" style="font-size: 95%" valign="top"><a class="zz-nav-footer-menu" href="F462996AN1472E.htm">
+									<img width="24" height="24" src="../../dcommon/gifs/leftnav.gif" alt="Go to previous page" /><br>
+									<span class="icon">Previous</span>
+									</a></td><td class="zz-nav-button-cell" align="center" style="font-size: 95%" valign="top"><a class="zz-nav-footer-menu" href="F462998AN16312.htm">
+							  <img width="24" height="24" src="../../dcommon/gifs/rightnav.gif" alt="Go to previous page" /><br>
+									<span class="icon">Next</span></a></td>
+<td class="zz-nav-header-cell" width="97%">
+<td class="zz-nav-button-cell">
+<a class="zz-nav-button-link" href="../e20378.pdf">PDF</a></td>
+</tr>
+</table>
+
+
+					
+                    <a name="zzbegin"></a>
+                    <h1 class="chapter title">10 Define Data Mapping for Coexistence</h1><p>This chapter contains the following:</p><p class="guidemap_sub_chapter"><a href="#F490055AN15CC1">Generating
+Mapping Identifiers for HCM Business Objects: Explained</a></p><p class="guidemap_sub_chapter"><a href="#F587138AN15DCF">Mapping PeopleSoft
+HRMS Data for HCM Coexistence: Explained</a></p><p class="guidemap_sub_chapter"><a href="#F598635AN16064">Mapping Oracle
+E-Business Suite HRMS Data for HCM Coexistence: Explained</a></p>
+
+<a name="F490055AN15CC1"></a><h2 class="meaning title" id="F490055AN15CC1">Generating
+Mapping Identifiers for HCM Business Objects: Explained</h2>
+
+
+<p>After you define all required business objects
+in Oracle Fusion, you must generate and export mapping identifiers
+for these objects. The mapping identifiers are an essential input
+to the data-mapping process.</p>
+
+<p>To generate and export the business-object mapping
+identifiers, you run the Generate Mapping File for HCM Business Objects
+process from the Manage HCM Configuration for Coexistence page. This
+process creates .dat files containing Global Unique Identifiers (GUIDs)
+for each business object. The .dat files are packaged automatically
+in a zipped data file that is written to the file server. The system
+administrator for your source application retrieves and imports the
+zipped data file so that you can create data mappings in the source
+application.</p>
+<div class="infoboxnote"><p class="notep1_note">Note</p>
+<p>If you create additional records in Oracle Fusion
+for the mapped business objects, you must rerun the Generate Mapping
+File for HCM Business Objects process to generate additional GUIDs.
+The system administrator for your source application can then update
+the mappings with the new values.</p>
+</div>
+
+
+
+
+
+
+<a name="F587138AN15DCF"></a><h2 class="meaning title" id="F587138AN15DCF">Mapping PeopleSoft
+HRMS Data for HCM Coexistence: Explained</h2>
+
+
+<p>You use Domain Value Maps (DVMs) to map Oracle
+PeopleSoft HRMS objects to Oracle Fusion objects. Only when this mapping
+is complete can you import PeopleSoft HRMS data into Oracle Fusion.
+This topic provides a summary of the DVM review and completion tasks.
+You can find complete instructions in the following documents on My
+Oracle Support:</p>
+
+<ul>
+<li><p>Integrating PeopleSoft
+HRMS 8.9 with Fusion Talent Management and Fusion Workforce Compensation
+(Document ID 1480967.1)</p></li>
+<li><p>Integrating PeopleSoft
+HRMS 9.0 with Fusion Talent Management and Fusion Workforce Compensation
+(Document ID 1480995.1)</p></li>
+<li><p>Integrating PeopleSoft
+HCM 9.1 with Fusion Talent Management and Fusion Workforce Compensation
+(Document ID 1480996.1)</p></li>
+</ul>
+
+
+<h3 class="oracleName">Understanding System Data Codes in DVMs</h3>
+<p>PeopleSoft HRMS (and HCM) supply multiple DVMs. Each
+of the supplied DVMs has a system data code that identifies whether
+the DVM contains system data values (equivalent to predefined values
+in Oracle Fusion). The system data code also specifies how to complete
+the DVM definition such that:</p>
+
+<ul>
+<li><p>Every PeopleSoft HRMS data value
+has a corresponding Oracle Fusion data value.</p></li>
+<li><p>Every Oracle Fusion data value is
+accounted for in the mapping.</p></li>
+</ul>
+<p>Unless you review and complete the DVMs, data cannot
+be imported successfully to Oracle Fusion.</p>
+
+
+
+<h3 class="oracleName">Completing the DVM Definitions</h3>
+<p>For this activity you work in both PeopleSoft HRMS
+and Oracle Fusion. You also need the .dat files from the Generate
+Mapping File for HCM Business Objects process in Oracle Fusion.</p>
+
+<p>The following table summarizes how to complete the
+DVM for each system data code.</p>
+<br><table summary="This two-column table with five data rows shows the&#xA;PeopleSoft HRMS system data code (left column) and its meaning (right&#xA;column)." cellspacing="0" cellpadding="4" border="1" width="100%">
+<tbody>
+<tr>
+<th scope="col">
+<p>System Data Code</p>
+</th>
+<th scope="col">
+<p>Meaning</p>
+</th>
+</tr>
+<tr align="left" valign="top">
+<td>
+<p>PF</p>
+</td>
+<td>
+<p>The DVM contains both PeopleSoft HRMS system data
+values and their corresponding Oracle Fusion values. No action is
+required unless you need to modify any of the delivered values.</p>
+</td>
+</tr>
+<tr align="left" valign="top">
+<td>
+<p>P</p>
+</td>
+<td>
+<p>The DVM contains PeopleSoft HRMS system data values
+only. You must:</p>
+<ol>
+<li><p>Verify the delivered values.</p></li>
+<li><p>Review the equivalent Oracle Fusion
+values in Oracle Fusion.</p></li>
+<li><p>Add PeopleSoft HRMS values that have
+no existing Oracle Fusion equivalents to the Oracle Fusion lookup
+type.</p></li>
+</ol>
+<p>For example, for the DVM PERSON_HIGHEST_EDU_LEVEL_CODE,
+review the PeopleSoft HRMS values in the DVM and compare them with
+the values in the Oracle Fusion lookup type HIGHEST_EDUCATION_LEVEL.
+You add PeopleSoft HRMS values that have no existing Oracle Fusion
+equivalents to the Oracle Fusion HIGHEST_EDUCATION_LEVEL lookup.</p>
+<p>To complete the mapping you add all of the Oracle
+Fusion values to the DVM, including any that you added to the lookup
+type, using the PeopleSoft HRMS Populate Domain Value Maps page.</p>
+</td>
+</tr>
+<tr align="left" valign="top">
+<td>
+<p>M</p>
+</td>
+<td>
+<p>The DVM contains neither PeopleSoft HRMS nor Oracle
+Fusion system data values. This system data code identifies values
+such as action and action reason codes
+that exist in Oracle Fusion only. To populate this DVM, you need to
+import the Oracle Fusion values. You:</p>
+<ol>
+<li><p>Review and manually modify the file
+of mapping identifiers (the .dat file) that was created by running
+the Oracle Fusion Generate Mapping File for HCM Business Objects process.</p>
+</li>
+<li><p>Save the modified .dat file as a
+.csv file, and import the values into the DVM using the PeopleSoft
+HRMS Import Value Maps page.</p></li>
+</ol>
+</td>
+</tr>
+<tr align="left" valign="top">
+<td>
+<p>N</p>
+</td>
+<td>
+<p>The DVM contains neither PeopleSoft HRMS nor Oracle
+Fusion system data values. The PeopleSoft HRMS values exist, but not
+as system data values. To populate the DVM, you:</p>
+<ol>
+<li><p>Retrieve the PeopleSoft HRMS values
+using the SQL script supplied in the DVM.</p></li>
+<li><p>Compare the PeopleSoft HRMS values
+to those in the corresponding Oracle Fusion lookup.</p></li>
+<li><p>Add PeopleSoft HRMS values that have
+no existing Oracle Fusion equivalents to the Oracle Fusion lookup.</p>
+</li>
+</ol>
+<p>For example, for the DVM PERSON_ETHNICITY_CODE, you
+retrieve the PeopleSoft HRMS values using the supplied SQL script
+and compare them to the values in the Oracle Fusion lookup type PER_ETHNICITY.
+You add PeopleSoft HRMS values that have no existing Oracle Fusion
+equivalents to the PER_ETHNICITY lookup.</p>
+<p>To complete the mapping, you add both sets of values
+to the DVM using the PeopleSoft Populate Domain Value Maps page.</p>
+</td>
+</tr>
+<tr align="left" valign="top">
+<td>
+<p>X</p>
+</td>
+<td>
+<p>The DVM contains neither PeopleSoft HRMS nor Oracle
+Fusion data. Steps for completing this DVM are identical to those
+for completing DVMs with the system data code M, except that you must
+add specific values to these DVMs.</p>
+</td>
+</tr>
+</tbody>
+
+</table><p></p>
+<div class="infoboxnote"><p class="notep1_note">Note</p>
+<p>Job codes imported to Oracle Fusion HCM must not be
+more than 25 characters.</p>
+</div>
+
+
+
+
+
+
+<a name="F598635AN16064"></a><h2 class="meaning title" id="F598635AN16064">Mapping Oracle
+E-Business Suite HRMS Data for HCM Coexistence: Explained</h2>
+
+
+<p>You use Web Applications Desktop Integrator
+(Web ADI) spreadsheets to map Oracle E-Business Suite Human Resources
+Management Systems (HRMS) objects to Oracle Fusion objects. Only when
+this mapping is complete can you import E-Business Suite HRMS data
+into Oracle Fusion. This topic provides a summary of the Web ADI spreadsheet
+review and completion tasks, for which you use the E-Business Suite
+HRMS responsibility HCM Coexistence Manager. You can find complete
+instructions in the following documents on My Oracle Support:</p>
+
+<ul>
+<li><p>HCM Coexistence - Integrating
+EBS HCM 11i and Fusion Talent Management and Workforce Compensation
+(Document ID 1460869.1)</p></li>
+<li><p>HCM Coexistence - Integrating
+EBS HCM R12.1 and Fusion Talent Management and Workforce Compensation
+(Document ID 1460868.1)</p></li>
+</ul>
+
+
+<h3 class="oracleName">Identifying Business Groups for Integration</h3>
+<p>You perform the task Identify Business Groups for
+Integration. In the Web ADI spreadsheet invoked by this task, you
+indicate, for each business group in the E-Business Suite HRMS instance,
+whether its data is to be integrated with Oracle Fusion.</p>
+
+<p>Once this task is complete, you can import cross-reference
+data from Oracle Fusion and complete the mapping task.</p>
+
+
+
+<h3 class="oracleName">Mapping E-Business Suite HRMS Data to Oracle Fusion</h3>
+<p>You perform the Define Mapping task (Release 12.1)
+or the Setup: Mapping function (Release 11i).</p>
+
+<p>The purpose of the mapping task is to ensure that:</p>
+<ul>
+<li><p>Every E-Business Suite HRMS data
+value has a corresponding Oracle Fusion data value.</p></li>
+<li><p>Every Oracle Fusion data value is
+accounted for in the mapping.</p></li>
+</ul>
+<p>The mapping activity comprises several mapping subtasks,
+for each of which you complete a Web ADI spreadsheet. The following
+table summarizes the mapping substasks.</p>
+<br><table summary="This two-column table with eight data rows shows the&#xA;mapping subtask (left column) and its description (right column)." cellspacing="0" cellpadding="4" border="1" width="100%">
+<tbody>
+<tr>
+<th scope="col">
+<p>Mapping Subtask</p>
+</th>
+<th scope="col">
+<p>Description</p>
+</th>
+</tr>
+<tr align="left" valign="top">
+<td>
+<p>Map business group defaults</p>
+</td>
+<td>
+<p>For a specified business group, you select the name
+of a default reference data set and a default legal employer. You also enter
+the name of the business
+unit to be created for the business group, and optionally select
+an eligibility
+profile to filter person data. You perform this task for every
+business group identified for integration.</p>
+</td>
+</tr>
+<tr align="left" valign="top">
+<td>
+<p>Map HR organizations to legal employers</p>
+</td>
+<td>
+<p>For each HR organization in a specified business group,
+you can select the name of the legal employer in Oracle Fusion to
+which the HR organization maps. You perform this subtask only if you
+want to map HR organizations to legal employers.</p>
+</td>
+</tr>
+<tr align="left" valign="top">
+<td>
+<p>Map key flexfield segments for job, position, grade,
+and competency flexfields</p>
+</td>
+<td>
+<p>In E-Business Suite HRMS, key flexfields are used to hold job, position, grade, and competency definitions. In Oracle
+Fusion, the code and name attributes for job, position, grade, and
+competency are stored in the base tables rather than in key flexfields.
+Therefore, the data captured in segments for these entities in E-Business
+Suite HRMS must be mapped to the code and name values in Oracle Fusion.</p>
+<div class="infoboxnote"><p class="notep1_note">Note</p>
+<p>Job codes imported to Oracle Fusion HCM must not be
+more than 25 characters.</p>
+</div>
+</td>
+</tr>
+<tr align="left" valign="top">
+<td>
+<p>Map user defined lookups</p>
+</td>
+<td>
+<p>For each lookup type in E-Business Suite HRMS, the Oracle Fusion equivalent
+lookup type is preselected. For each lookup code, you enter the Oracle
+Fusion equivalent value. </p>
+</td>
+</tr>
+<tr align="left" valign="top">
+<td>
+<p>Map EBS person types to Fusion person types</p>
+</td>
+<td>
+<p>For each person type in a specified business group,
+you select an equivalent in Oracle Fusion.</p>
+</td>
+</tr>
+<tr align="left" valign="top">
+<td>
+<p>Map actions and action reasons</p>
+</td>
+<td>
+<p>For E-Business Suite HRMS entities such as employee
+leaving reasons and salary components, you select equivalent actions
+and action reasons in Oracle Fusion.</p>
+</td>
+</tr>
+<tr align="left" valign="top">
+<td>
+<p>Map qualification type category to content type (for
+Oracle Fusion Talent Management)</p>
+</td>
+<td>
+<p>For each qualification type category in E-Business
+Suite HRMS, you select a content type in Oracle Fusion from the imported list of values.</p>
+</td>
+</tr>
+<tr align="left" valign="top">
+<td>
+<p>Map elements (for Oracle Fusion Workforce Compensation)</p>
+</td>
+<td>
+<p>For each element and associated element input value in a specified
+business group, you select an equivalent in Oracle Fusion.</p>
+</td>
+</tr>
+</tbody>
+
+</table><p></p>
+<p>Once the mapping subtasks are complete, you perform
+the task Process and Validate to ensure that the mapping selections
+made for specific subtasks are valid.</p>
+<p>Once the mapping is successfully validated, you can
+extract E-Business Suite HRMS data for delivery to Oracle Fusion.
+For this task, you use the E-Business Suite HRMS responsibility HCM
+Coexistence Integrator.</p>
+
+
+
+
+<p class="horizontal-rule"></p><div class="zz-nav-footer-menu">
+		
+<table class="icons oac_no_warn" summary=" " cellspacing="0" cellpadding="0" > <tr>
+
+			<td class="zz-nav-button-cell" align="center" style="font-size: 95%" valign="top"><a class="zz-nav-footer-menu" href="F462996AN1472E.htm">
+									<img width="24" height="24" src="../../dcommon/gifs/leftnav.gif" alt="Go to previous page" /><br>
+									<span class="icon">Previous</span>
+									</a></td><td class="zz-nav-button-cell" align="center" style="font-size: 95%" valign="top"><a class="zz-nav-footer-menu" href="F462998AN16312.htm">
+							  <img width="24" height="24" src="../../dcommon/gifs/rightnav.gif" alt="Go to previous page" /><br>
+									<span class="icon">Next</span></a></td>
+<td>
+			</td>
+			<td style="font-size: 80%" align="center" class="copyrightlogo"><img width="144" 
+			height="18" src="../../dcommon/gifs/oracle.gif" alt="Oracle" /><br/><br/>
+Copyright&nbsp;&copy;&nbsp; 2011-2013, Oracle&nbsp;and/or&nbsp;its&nbsp;affiliates.&nbsp;All&nbsp;rights&nbsp;reserved.<br />
+<a href="../../dcommon/html/cpyr.htm">Legal Notices</a>
+</td>
+</td>
+
+<td class="zz-nav-button-cell">
+<a class="zz-nav-button-link" href="../../index.htm"><img src="../../dcommon/gifs/doclib.gif" width="24" height="24" alt="Go to Documentation Home" border="0"><br>Home</a>
+</td>
+
+<td class="zz-nav-button-cell">
+<a class="zz-nav-button-link" href="toc.htm"><img src="../../dcommon/gifs/toc.gif" width="24" height="24" alt="Go to contents  page" border="0"><br>Contents</a>
+</td>
+
+<td class="zz-nav-button-cell">
+<a class="zz-nav-button-link" href="../../nav/portal_booklist.htm"><img src="../../dcommon/gifs/booklist.gif" width="24" height="24" alt="Book<br />List" border="0"><br>Book<br />List</a>
+</td>
+
+<td class="zz-nav-button-cell" align="center" style="font-size: 95%" valign="top" >
+<a href="preface.htm"> <img width="24" height="24" src="../../dcommon/gifs/feedbck2.gif" alt="Go to Feedback page" /><br /><span class="icon">Contact<br />Us</span></a>
+</td>
+</tr>
+</table>
+		
+
+
+			</div>
+<!-- Start SiteCatalyst code -->
+<script type="text/javascript" language="JavaScript" src="http://www.oracle.com/ocom/groups/systemobject/@mktg_admin/documents/systemobject/s_code_download.js"></script>
+<script type="text/javascript" language="JavaScript" src="http://www.oracle.com/ocom/groups/systemobject/@mktg_admin/documents/systemobject/s_code.js"></script>
+
+<!-- ********** DO NOT ALTER ANYTHING BELOW THIS LINE ! *********** -->
+<!--  Below code will send the info to Omniture server -->
+<script type="text/javascript" language="javascript">var s_code=s.t();if(s_code)document.write(s_code)</script>
+
+<!-- End SiteCatalyst code -->
+</body></HTML>

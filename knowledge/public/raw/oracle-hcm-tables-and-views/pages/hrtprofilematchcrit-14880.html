@@ -1,0 +1,920 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="hrtprofilemaprequests-21160.html" title="Previous" type="text/html"><link rel="next" href="hrtprofilepreferences-4006.html" title="Next" type="text/html"><meta name="description" content="This table stores the Profile Items of the Source Profile that form the Match Criteria in the Profile Best Fit. This table will act as a kind of temporary table storing the Matching Criteria so that the final query to match the Source Profile with the Target profiles is efficient and simpler. This table will have a structure similar to the HRT_PROFILE_ITEMS table with certain additional columns needed for Match."><meta property="og:description" content="This table stores the Profile Items of the Source Profile that form the Match Criteria in the Profile Best Fit. This table will act as a kind of temporary table storing the Matching Criteria so that the final query to match the Source Profile with the Target profiles is efficient and simpler. This table will have a structure similar to the HRT_PROFILE_ITEMS table with certain additional columns needed for Match."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 02:53:41 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>HRT_PROFILE_MATCH_CRIT</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"HRT_PROFILE_MATCH_CRIT","description":"This table stores the Profile Items of the Source Profile that form the Match Criteria in the Profile Best Fit. This table will act as a kind of temporary table storing the Matching Criteria so that the final query to match the Source Profile with the Target profiles is efficient and simpler. This table will have a structure similar to the HRT_PROFILE_ITEMS table with certain additional columns needed for Match.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="hrtprofilemaprequests-21160.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="hrtprofilepreferences-4006.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">HRT_PROFILE_MATCH_CRIT<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="hrtprofilematchcrit-14880"></span><span id="OEDMHhrtprofilematchcrit-14880" data-help-type="cloud-saas-docid"></span><span id="HRT_PROFILE_MATCH_CRIT" data-help-type="cloud-saas"></span><span class="chapterstart" id="hrtprofilematchcrit-14880">HRT_PROFILE_MATCH_CRIT</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">This table stores the Profile Items of the Source Profile that form the Match Criteria in the Profile Best Fit.
+
+This table will act as a kind of temporary table storing the Matching Criteria so that the final query to match the Source Profile with the Target profiles is efficient and simpler. This table will have a structure similar to the HRT_PROFILE_ITEMS table with certain additional columns needed for Match.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: HRT</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: FUSION_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrtprofilematchcrit-14880__entry__1">Name </th>
+                     <th class="entry" id="hrtprofilematchcrit-14880__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__1">
+                        <p class="p">HRT_PROFILE_MATCH_CRIT_PK</p>
+                     </td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__2">
+                        <p class="p">PROFILE_MATCH_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrtprofilematchcrit-14880__entry__5">Name</th>
+                     <th class="entry" id="hrtprofilematchcrit-14880__entry__6">Datatype</th>
+                     <th class="entry" id="hrtprofilematchcrit-14880__entry__7">Length</th>
+                     <th class="entry" id="hrtprofilematchcrit-14880__entry__8">Precision</th>
+                     <th class="entry" id="hrtprofilematchcrit-14880__entry__9">Not-null</th>
+                     <th class="entry" id="hrtprofilematchcrit-14880__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">PROFILE_MATCH_ID</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9">Yes</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">System generated primary key</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">SEARCH_INSTANCE_ID</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9">Yes</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Unique ID to identify the Source criteria Profile items for a particular instance of Match</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">SEARCH_ATTRIBUTE_COUNT</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Column to identify the number of not-null columns that are to be matched between the Source Profile and the Target profiles</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">SEARCH_IMPORTANCE_PERCENT</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">5</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Column to store the particular Profile Item Row Importance Percent value, derived by dividing the Item Importance Value with the Total Importance for the Profile</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">SEARCH_RATING_USAGE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Column to store if the particular Profile Item Row uses any Rating Model</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">SEARCH_NUMERIC_RATING1</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">5</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Numeric Tating Level value for the corresponding Rating Level</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">SEARCH_NUMERIC_RATING2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">5</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Numeric Tating Level value for the corresponding Rating Level</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">SEARCH_NUMERIC_RATING3</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">5</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Numeric Tating Level value for the corresponding Rating Level</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">PROFILE_ITEM_ID</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9">Yes</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Foreign Key to HRT_PROFILE_ITEMS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">PERSON_ID</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">MANAGER_ID</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">MANAGER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9">Yes</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Foreign Key to PER_BUSINESS_GROUPS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">PARENT_PROFILE_ITEM_ID</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Parent Profile Item Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">PROFILE_ID</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9">Yes</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Foreign Key to HRT_PROFILES_B</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">CONTENT_TYPE_ID</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9">Yes</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Foreign Key to HRT_CONTENT_TYPES_B</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">CONTENT_ITEM_ID</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Foriegn Key to HRT_CONTENT_ITEMS_B</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">SOURCE_ID</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Syndication source profile ID. Use this property to display the source profile of a syndicated item</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">SOURCE_TYPE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Source Type. For example, IRC, OTA</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">SOURCE_KEY1</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Alternative Source Key</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">SOURCE_KEY2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Alternative Source Key</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">SOURCE_KEY3</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Alternative Source Key</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">DATE_FROM</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">DATE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9">Yes</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Date From</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">DATE_TO</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">DATE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Date To</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">QUALIFIER_ID1</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">The instance qualifier to use for the item</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">QUALIFIER_ID2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">The instance qualifier to use for the item</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">RATING_MODEL_ID1</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">The rating model</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">RATING_MODEL_ID2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">The rating model</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">RATING_MODEL_ID3</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">The rating model</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">RATING_LEVEL_ID1</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">The rating value. The values depend on the rating model selected.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">RATING_LEVEL_ID2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">The rating value. The values depend on the rating model selected.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">RATING_LEVEL_ID3</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">The rating value. The values depend on the rating model selected.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">INTEREST_LEVEL</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Interest level</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">MANDATORY</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic mandatory check box</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">IMPORTANCE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Relative importance. This field is used in Search and Compare Profiles</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_1</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_3</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_4</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_5</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_6</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_7</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_8</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_9</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_10</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_11</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_12</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_13</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_14</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT240_15</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">240</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 240 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT2000_1</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">2000</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 2000 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT2000_2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">2000</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 2000 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT2000_3</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">2000</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 2000 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT2000_4</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">2000</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 2000 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT2000_5</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">2000</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 2000 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_1</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_3</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_4</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_5</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_6</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_7</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_8</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_9</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_10</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_11</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_12</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_13</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_14</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_TEXT30_15</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">30</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A comments field of up to 30 characters</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DATE_1</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">DATE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic date field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DATE_2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">DATE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic date field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DATE_3</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">DATE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic date field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DATE_4</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">DATE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic date field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DATE_5</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">DATE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic date field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DATE_6</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">DATE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic date field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DATE_7</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">DATE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic date field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DATE_8</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">DATE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic date field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DATE_9</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">DATE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic date field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DATE_10</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">DATE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic date field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_NUMBER_1</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic number field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_NUMBER_2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic number field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_NUMBER_3</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic number field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_NUMBER_4</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic number field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_NUMBER_5</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic number field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_NUMBER_6</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic number field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_NUMBER_7</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic number field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_NUMBER_8</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic number field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_NUMBER_9</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic number field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_NUMBER_10</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">18</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic number field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DECIMAL_1</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">15</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic decimal field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DECIMAL_2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">15</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic decimal field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DECIMAL_3</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">15</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic decimal field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DECIMAL_4</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">15</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic decimal field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">ITEM_DECIMAL_5</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">15</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">A generic decimal field</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8">9</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9">Yes</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">64</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9">Yes</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9">Yes</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">64</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9">Yes</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9">Yes</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__7">32</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__8"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__9"></td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrtprofilematchcrit-14880__entry__611">Index</th>
+                     <th class="entry" id="hrtprofilematchcrit-14880__entry__612">Uniqueness</th>
+                     <th class="entry" id="hrtprofilematchcrit-14880__entry__613">Tablespace</th>
+                     <th class="entry" id="hrtprofilematchcrit-14880__entry__614">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__611">HRT_PROFILE_MATCH_CRIT_N1</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__612">Non Unique</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__613">Default</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__614">SEARCH_INSTANCE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__611">HRT_PROFILE_MATCH_CRIT_N3</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__612">Non Unique</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__613">Default</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__614">CONTENT_TYPE_ID, BUSINESS_GROUP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__611">HRT_PROFILE_MATCH_CRIT_PK</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__612">Unique</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__613">Default</td>
+                     <td class="entry" headers="hrtprofilematchcrit-14880__entry__614">PROFILE_MATCH_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

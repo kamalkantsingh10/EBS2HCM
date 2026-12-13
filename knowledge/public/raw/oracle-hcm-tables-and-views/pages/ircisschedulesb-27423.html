@@ -1,0 +1,679 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="ircisreqautoschedule-9972.html" title="Previous" type="text/html"><link rel="next" href="ircisschedulestl-20163.html" title="Next" type="text/html"><meta name="description" content="IRC_IS_SCHEDULES_B table stores the interview scheduling related information."><meta property="og:description" content="IRC_IS_SCHEDULES_B table stores the interview scheduling related information."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 02:55:57 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>IRC_IS_SCHEDULES_B</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"IRC_IS_SCHEDULES_B","description":"IRC_IS_SCHEDULES_B table stores the interview scheduling related information.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="ircisreqautoschedule-9972.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="ircisschedulestl-20163.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">IRC_IS_SCHEDULES_B<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="ircisschedulesb-27423"></span><span id="OEDMHircisschedulesb-27423" data-help-type="cloud-saas-docid"></span><span id="IRC_IS_SCHEDULES_B" data-help-type="cloud-saas"></span><span class="chapterstart" id="ircisschedulesb-27423">IRC_IS_SCHEDULES_B</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">IRC_IS_SCHEDULES_B table stores the interview scheduling related information.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: IRC</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: Default</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircisschedulesb-27423__entry__1">Name </th>
+                     <th class="entry" id="ircisschedulesb-27423__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__1">
+                        <p class="p">IRC_IS_SCHEDULES_B_PK</p>
+                     </td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__2">
+                        <p class="p">SCHEDULE_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircisschedulesb-27423__entry__5">Name</th>
+                     <th class="entry" id="ircisschedulesb-27423__entry__6">Datatype</th>
+                     <th class="entry" id="ircisschedulesb-27423__entry__7">Length</th>
+                     <th class="entry" id="ircisschedulesb-27423__entry__8">Precision</th>
+                     <th class="entry" id="ircisschedulesb-27423__entry__9">Not-null</th>
+                     <th class="entry" id="ircisschedulesb-27423__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">SCHEDULE_ID</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8">18</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9">Yes</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">The primary key for this table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">DEFAULT_TEMPLATE_FLAG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Identifies the default template for schedule creation. Possible values Y/N/null</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">SCHEDULE_CODE</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">240</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9">Yes</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Code associated with the schedule.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">REQUISITION_ID</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8">18</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Foreign key to the associated requisition(IRC_REQUISITIONS_B) for this schedule.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">SCHEDULE_TYPE</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">32</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9">Yes</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Lookup defined by ORA_IRC_IS_SCHEDULE_TYPE which can be a template or a normal schedule.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INTERVIEW_TYPE</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">32</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Lookup defined by ORA_IRC_IS_INTERVIEW_TYPE which can be a Candidate or Hiring team manage.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">SCHEDULE_TEMPLATE_ID</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8">18</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Foreign key to the schedule template(IRC_IS_SCHEDULES_B) that was used to create this schedule.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">SCHEDULE_LOCATION_ID</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8">18</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Foreign key to the schedule location. (IRC_IS_LOCATIONS)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">SCHEDULE_LAST_MODIFIED_DATE</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Indicates the date and time of the last modified schedule.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">STATUS</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">32</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9">Yes</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">The status of the current schedule.
+
+Lookup defined by ORA_IRC_SCHEDULE_STATUS_TYPE which can be a DRAFT, PUBLISHED, UNPUBLISHED.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INCLUDE_ICS</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Include the Interviewer Documents for the ICS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INCLUDE_JOB_POSTING_LINK</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Include the Interviewer Documents for the Job Posting Link.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INCLUDE_RESUME</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Include the Interviewer Documents for the Candidate Resume.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INTR_INVITED_MSG_ID</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8">18</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Foreign key to the associated content library (IRC_DESCRIPTIONS_B) Ad Hoc Email message for the candidate to schedule an interview.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INTR_SCHEDULED_MSG_ID</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8">18</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Foreign key to the associated content library (IRC_DESCRIPTIONS_B) Ad Hoc Email message for the candidate that an interview has been scheduled.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INTR_CANCELLED_MSG_ID</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8">18</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Foreign key to the associated content library (IRC_DESCRIPTIONS_B) Ad Hoc Email message for the candidate that an interview has been cancelled.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INTR_UPDATED_MSG_ID</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8">18</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Foreign key to the associated content library (IRC_DESCRIPTIONS_B) Ad Hoc Email message for the candidate that an interview has been updated or rescheduled.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INTR_REMINDED_MSG_ID</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8">18</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Foreign key to the associated content library (IRC_DESCRIPTIONS_B) Ad Hoc Email message for the candidate for the interview reminder.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INTR_RESCHEDULED_MSG_ID</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8">18</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Foreign key to the associated content library (IRC_DESCRIPTIONS_B) Ad Hoc Email message for the candidate that reschedule interview has been requested.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">IS_CANCELLABLE_FLAG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Y or N that is set to Y when the candidate can cancel the interview (Default value 'N')</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">IS_RESCHEDULABLE_FLAG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Y or N that is set to Y when the candidate can reschedule the interview (Default value 'N')</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">ALLOW_SAME_DAY_SCHDLNG_FLAG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Y or N that is set to Y when candidate can schedule/reschedule on the same day. It can be, nowp lus 1 hour or 2 hours later. (Default value 'N')</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">HAS_VISIBILITY_RANGE_FLAG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Y or N that is set to Y when a visibility on the interviews range should be applied. (Default value 'N')</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INTERVWS_VISIBILITY_RANGE_CODE</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">30</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Values from lookup ORA_IRC_IS_INTERVWS_VISIBILITY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">HAS_RESCHDLE_LIMIT_FLAG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Y or N that is set to Y when a reschedule limit should be applied. (Default value 'N')</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INTERVW_RESCHDLE_LIMIT_CODE</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">30</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Values from lookup ORA_IRC_IS_RESCHDLE_LIMIT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">HAS_CHANGE_LOCK_FLAG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Y or N that is set to Y when reschedule/cancel should be controlled (Default value 'N')</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INTERVW_CHANGE_LOCK_CODE</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">30</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Values from lookup ORA_IRC_IS_INTRVW_CHANG_LOCK</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">SCHEDULE_ALMOST_FULL_NOTIF</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">32</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Lookup defined by ORA_IRC_IS_SCH_ALMOST_FULL which can be no reminder or when number of openings are less than the given value</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">SCHEDULE_ALMOST_FULL_THRESHOLD</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8">18</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Value of the number of openings at which the schedule almost full reminder must be sent</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">SCHEDULE_FULL_NOTIF</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">32</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Lookup defined by ORA_IRC_IS_SCH_FULL which can be no reminder or when schedule is full</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">SCHEDULE_REMINDER_SENT</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">30</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Stores the value of whether the schedule almost full or schedule full notifications has been sent since the last time openings were added to slot</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8">9</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9">Yes</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">64</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9">Yes</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9">Yes</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">64</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9">Yes</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9">Yes</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">32</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">AUTO_O365_CALENDAR_SLOT_FLAG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Determine if the O365 automatic slots creation is enabled for this shedule.Y or N or null value</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">AUTO_SLOT_INTERVIEW_DURATION</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">32</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Determine the interview meeting slot duration.Lookup to use ORA_IRC_IS_MEETING_DURATION</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">AUTO_COLLAB_RESP_TYPE_LIST</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1000</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">The collaborator's type associated with this schedule will be used to determine the O365 available slots for the associated interviewers.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">AUTO_MEETING_PROVIDER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">64</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Stores the value of the meeting provider for the interview.Value from Lookup type ORA_IRC_IS_ONLINE_MEETG_PROVIDER,ORA_IS_TEAMS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">AUTO_MEETING_HOST</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">240</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Stores the value of meeting host for the interview. Selected named person or team member type as meeting host. Lookup to use ORA_HIRINGMANAGER or ORA_HIRING_TEAM_COLLABORATOR or ORA_RECRUITER or ORA_HOST</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">SCHEDULE_OWNER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8">18</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Person Id of the user who created the interview schedule</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">SEND_AVAILABILITY_REQUEST_FLAG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Setting to request availability for defined users when the interview schedule is saved.Y or N or null value</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">IS_FEEDBK_INFO_FLAG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Include the feedback information in interview schedule.Y or N</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INCLUDE_INTERVIEWER_ICS_FLAG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Include .isc file for interviewer</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">NB_DAYS_BEFORE_SCHDLNG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8">9</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Number of days before candidate can schedule</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INCLUDE_COVER_LETTER_FLAG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Include the Interviewer Documents for the Candidate Cover Letter</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INCLUDE_MISC_ATTACHMENTS_FLAG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Include the Interviewer Documents for the Candidate Miscellaneous Attachments</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__5">INCLUDE_INTERNAL_DOCS_FLAG</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__7">1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__8"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__9"></td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__10">Include the Interviewer Documents for the Candidate Internal Documents</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircisschedulesb-27423__entry__317">Table</th>
+                     <th class="entry" id="ircisschedulesb-27423__entry__318">Foreign Table</th>
+                     <th class="entry" id="ircisschedulesb-27423__entry__319">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">IRC_IS_SCHEDULES_B</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_requisitions_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">REQUISITION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">IRC_IS_SCHEDULES_B</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">per_persons</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">SCHEDULE_OWNER</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">IRC_IS_SCHEDULES_B</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_is_schedules_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">SCHEDULE_TEMPLATE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">IRC_IS_SCHEDULES_B</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_descriptions_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">INTR_INVITED_MSG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">IRC_IS_SCHEDULES_B</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_descriptions_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">INTR_SCHEDULED_MSG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">IRC_IS_SCHEDULES_B</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_descriptions_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">INTR_CANCELLED_MSG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">IRC_IS_SCHEDULES_B</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_descriptions_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">INTR_UPDATED_MSG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">IRC_IS_SCHEDULES_B</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_descriptions_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">INTR_REMINDED_MSG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">IRC_IS_SCHEDULES_B</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_is_locations</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">SCHEDULE_LOCATION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">IRC_IS_SCHEDULES_B</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_descriptions_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">INTR_RESCHEDULED_MSG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">irc_is_req_auto_schedule</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_is_schedules_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">SCHEDULE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">irc_is_intrvw_requests</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_is_schedules_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">SCHEDULE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">irc_is_schedules_tl</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_is_schedules_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">SCHEDULE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">irc_is_interviews</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_is_schedules_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">SCHEDULE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">irc_is_schedules_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_is_schedules_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">SCHEDULE_TEMPLATE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__317">irc_is_schedule_mapping</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__318">irc_is_schedules_b</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__319">SCHEDULE_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircisschedulesb-27423__entry__368">Index</th>
+                     <th class="entry" id="ircisschedulesb-27423__entry__369">Uniqueness</th>
+                     <th class="entry" id="ircisschedulesb-27423__entry__370">Tablespace</th>
+                     <th class="entry" id="ircisschedulesb-27423__entry__371">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__368">IRC_IS_SCHEDULES_B_FK1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__369">Non Unique</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__370">Default</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__371">REQUISITION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__368">IRC_IS_SCHEDULES_B_FK10</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__369">Non Unique</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__370">Default</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__371">SCHEDULE_OWNER</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__368">IRC_IS_SCHEDULES_B_FK2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__369">Non Unique</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__370">Default</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__371">SCHEDULE_TEMPLATE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__368">IRC_IS_SCHEDULES_B_FK3</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__369">Non Unique</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__370">Default</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__371">SCHEDULE_LOCATION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__368">IRC_IS_SCHEDULES_B_FK4</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__369">Non Unique</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__370">Default</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__371">INTR_INVITED_MSG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__368">IRC_IS_SCHEDULES_B_FK5</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__369">Non Unique</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__370">Default</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__371">INTR_SCHEDULED_MSG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__368">IRC_IS_SCHEDULES_B_FK6</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__369">Non Unique</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__370">Default</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__371">INTR_CANCELLED_MSG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__368">IRC_IS_SCHEDULES_B_FK7</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__369">Non Unique</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__370">Default</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__371">INTR_UPDATED_MSG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__368">IRC_IS_SCHEDULES_B_FK8</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__369">Non Unique</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__370">Default</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__371">INTR_REMINDED_MSG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__368">IRC_IS_SCHEDULES_B_FK9</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__369">Non Unique</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__370">Default</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__371">INTR_RESCHEDULED_MSG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__368">IRC_IS_SCHEDULES_B_N1</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__369">Non Unique</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__370">Default</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__371">SCHEDULE_TYPE, STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__368">IRC_IS_SCHEDULES_B_N2</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__369">Non Unique</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__370">Default</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__371">DEFAULT_TEMPLATE_FLAG, INTERVIEW_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircisschedulesb-27423__entry__368">IRC_IS_SCHEDULES_B_PK</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__369">Unique</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__370">Default</td>
+                     <td class="entry" headers="ircisschedulesb-27423__entry__371">SCHEDULE_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

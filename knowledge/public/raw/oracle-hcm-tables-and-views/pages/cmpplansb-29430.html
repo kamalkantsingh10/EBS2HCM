@@ -1,0 +1,1105 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="cmpplansaudit-17823.html" title="Previous" type="text/html"><link rel="next" href="cmpplanstl-9831.html" title="Next" type="text/html"><meta name="description" content="Stores compensation plan information."><meta property="og:description" content="Stores compensation plan information."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:45:51 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>CMP_PLANS_B</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"CMP_PLANS_B","description":"Stores compensation plan information.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="cmpplansaudit-17823.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="cmpplanstl-9831.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">CMP_PLANS_B<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="cmpplansb-29430"></span><span id="OEDMHcmpplansb-29430" data-help-type="cloud-saas-docid"></span><span id="CMP_PLANS_B" data-help-type="cloud-saas"></span><span class="chapterstart" id="cmpplansb-29430">CMP_PLANS_B</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Stores compensation plan information.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: CMP</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: FUSION_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpplansb-29430__entry__1">Name </th>
+                     <th class="entry" id="cmpplansb-29430__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__1">
+                        <p class="p">CMP_PLANS_B_PK</p>
+                     </td>
+                     <td class="entry" headers="cmpplansb-29430__entry__2">
+                        <p class="p">PLAN_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpplansb-29430__entry__5">Name</th>
+                     <th class="entry" id="cmpplansb-29430__entry__6">Datatype</th>
+                     <th class="entry" id="cmpplansb-29430__entry__7">Length</th>
+                     <th class="entry" id="cmpplansb-29430__entry__8">Precision</th>
+                     <th class="entry" id="cmpplansb-29430__entry__9">Not-null</th>
+                     <th class="entry" id="cmpplansb-29430__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PLAN_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9">Yes</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PLAN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">SECONDARY_POSITION_TREE_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">SECONDARY_POSITION_TREE_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">REVIEWER_POSITION_TREE_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">REVIEWER_POSITION_TREE_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PRIMARY_DEPARTMENT_TREE_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PRIMARY_DEPARTMENT_TREE_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">SECONDARY_DEPARTMENT_TREE_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">SECONDARY_DEPARTMENT_TREE_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">REVIEWER_DEPARTMENT_TREE_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">REVIEWER_DEPARTMENT_TREE_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PRIMARY_POSITION_TREE_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PRIMARY_POSITION_TREE_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">LOG_PRIMARY_MISSING_RLTN</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">LOG_PRIMARY_MISSING_RLTN</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PRIMARY_ACCESS_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PRIMARY_ACCESS_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PRIMARY_ACCESS_RULE_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PRIMARY_ACCESS_RULE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PRIMARY_MANAGER_TYPE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PRIMARY_MANAGER_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">SECONDARY_HIERARCHY_TYPE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">SECONDARY_HIERARCHY_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">SECOND_HIERARCHY_GAP_HANDLING</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">SECOND_HIERARCHY_GAP_HANDLING</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">SECONDARY_HIERARCHY_RULE_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">SECONDARY_HIERARCHY_RULE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">LOG_SECONDARY_MISSING_RLTN</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">LOG_SECONDARY_MISSING_RLTN</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">SECONDARY_ACCESS_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">SECONDARY_ACCESS_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">SECONDARY_ACCESS_RULE_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">SECONDARY_ACCESS_RULE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">SECONDARY_MANAGER_TYPE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">SECONDARY_MANAGER_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">REVIEWER_MANAGER_TYPE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">REVIEWER_MANAGER_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">REVIEW_HIERARCHY_GAP_HANDLING</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">REVIEW_HIERARCHY_GAP_HANDLING</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">REVIEWER_HIERARCHY_RULE_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">REVIEWER_HIERARCHY_RULE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">LOG_REVIEWER_MISSING_RLTN</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">LOG_REVIEWER_MISSING_RLTN</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">REVIEWER_ACCESS_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">REVIEWER_ACCESS_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">REVIEWER_ACCESS_RULE_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">REVIEWER_ACCESS_RULE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">REVIEWER_HIERARCHY_TYPE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">REVIEWER_HIERARCHY_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">DEFAULT_CURR_TYPE_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">DEFAULT_CURR_TYPE_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">RATING_MODEL_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">RATING_MODEL_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">STMT_VIEW_STATUS</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">STMT_VIEW_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">STMT_TRANSLATION_PREF</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">STMT_TRANSLATION_PREF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">STMT_OUTPUT_FORMAT</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">STMT_OUTPUT_FORMAT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">STATUS_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9">Yes</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">STATUS_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">ORDER_NUM</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">ORDER_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">HIERARCHY_TYPE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">HIERARCHY_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">ANNUALIZATION_FACTOR</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">ANNUALIZATION_FACTOR</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">CORPORATE_CURRENCY</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">5</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">CORPORATE_CURRENCY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9">Yes</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">BUSINESS_GROUP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">APPROVAL_MODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">APPROVAL_MODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">SUBMIT_MODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">SUBMIT_MODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">START_DATE_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">START_DATE_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">END_DATE_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">END_DATE_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">START_DATE_RULE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">START_DATE_RULE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">END_DATE_RULE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">END_DATE_RULE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">MAX_ALLOWED</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">3</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">MAX_ALLOWED</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">COMP_TYPE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">COMP_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PLAN_SECURITY_ENABLED_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PLAN_SECURITY_ENABLED_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">FREQUENCY</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">FREQUENCY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">START_DATE_TEXT</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">START_DATE_TEXT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">END_DATE_TEXT</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">END_DATE_TEXT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">START_DATE_EXTRA_INFO</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">DATE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">START_DATE_EXTRA_INFO</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">END_DATE_EXTRA_INFO</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">DATE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">END_DATE_EXTRA_INFO</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">ASSIGNMENTS_TO_USE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">ASSIGNMENTS_TO_USE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">HIERARCHY_GAP_HANDLING</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">HIERARCHY_GAP_HANDLING</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">TRACK_INELIGIBLE_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">TRACK_INELIGIBLE_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">HIDE_INELIGIBLE_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">HIDE_INELIGIBLE_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">CURR_SWITCH_ENABLED_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">CURR_SWITCH_ENABLED_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">EXCHANGE_RATE_TYPE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">EXCHANGE_RATE_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">FEEDBACK_ENABLED_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">FEEDBACK_ENABLED_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">BUDGET_ENABLED_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">BUDGET_ENABLED_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">COMPENSATION_ENABLED_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">COMPENSATION_ENABLED_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PERFORMANCE_SYSTEM</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PERFORMANCE_SYSTEM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PERF_LAYOUT_OPTION</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PERF_LAYOUT_OPTION</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PERF_DIST_TARGET_THRESHOLD</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PERF_DIST_TARGET_THRESHOLD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PERF_DOCUMENT_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PERF_DOCUMENT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PERF_TEMPLATE_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PERF_TEMPLATE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PERF_TEMPLATE_PERIOD_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PERF_TEMPLATE_PERIOD_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PERF_RATING_STATUS_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PERF_RATING_STATUS_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">INTERCEPT_GROUP_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">INTERCEPT_GROUP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">CLEAR_RANKING_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">CLEAR_RANKING_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">EMP_STATEMENT_ENABLED_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">EMP_STATEMENT_ENABLED_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">STATEMENT_GROUP_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">STATEMENT_GROUP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">WHEN_GENERATE_STATEMENT</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">WHEN_GENERATE_STATEMENT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">MODEL_ENABLED_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">MODEL_ENABLED_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">CREATE_MODEL_ENABLED_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">CREATE_MODEL_ENABLED_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">COMPARATIO_INCREMENT</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">COMPARATIO_INCREMENT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">YEARS_INCREMENT</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">YEARS_INCREMENT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">RANGE_INCREMENT</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">RANGE_INCREMENT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">HIERARCHY_RULE_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">HIERARCHY_RULE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">ACTION_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">ACTION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">ACTION_REASON_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">ACTION_REASON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">COMPETENCY_RATING_INCREMENT</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">COMPETENCY_RATING_INCREMENT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">GOAL_RATING_INCREMENT</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">GOAL_RATING_INCREMENT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">OVERALL_RATING_INCREMENT</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">OVERALL_RATING_INCREMENT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">9</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9">Yes</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">64</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9">Yes</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9">Yes</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">64</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9">Yes</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9">Yes</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">32</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">DISPLAY_ROWS</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">3</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">DISPLAY ROWS FOR WORKSHEET DEFAULT LAYOUT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">FREEZE_COLS</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">FREEZE COLS FOR WORKSHEET DEFAULT LAYOUT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">TABLE_VIEW</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">TABLE VIEW FOR WORKSHEET DEFAULT LAYOUT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">FILTER_REPORTS</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">FILTER REPORTS FOR WORKSHEET DEFAULT LAYOUT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">STMT_DELIVERY_TYPE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">STMT_DELIVERY_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">MULTIPLE_STMT_ENABLED_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">MULTIPLE_STMT_ENABLED_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">STMT_DAYS_UNTIL_EXPIRATION</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">STMT_DAYS_UNTIL_EXPIRATION</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">FILTERS_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">FILTERS_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">INSTRUCTIONS_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">INSTRUCTIONS_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">SUMMARY_SECTION_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">SUMMARY_SECTION_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">TABLE_DENSITY</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">TABLE_DENSITY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PLAN_INFO_ENABLED_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PLAN_INFO_ENABLED_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">INDVDL_PG_ENABLED_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">INDVDL_PG_ENABLED_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">INDVDL_PAGE_STYLE_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">INDVDL_PAGE_STYLE_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PRIMARY_ACCESS_REFRESH_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PRIMARY_ACCESS_REFRESH_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">SECONDARY_ACCESS_REFRESH_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">SECONDARY_ACCESS_REFRESH_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">REVIEWER_ACCESS_REFRESH_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">REVIEWER_ACCESS_REFRESH_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">MANAGE_MODEL_DI_ENABLED_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">MANAGE_MODEL_DI_ENABLED_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">MODEL_BATCH_LIMIT</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">10</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">MODEL_BATCH_LIMIT</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">ASG_NAME_PROMOTE_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">ASG_NAME_PROMOTE_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">ASG_NAME_POST_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">ASG_NAME_POST_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PERF_REVIEW_PERIOD_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8">18</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PERF_REVIEW_PERIOD_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">ALLOW_STAGGERED_STMT_RELEASE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">ALLOW_STAGGERED_STMT_RELEASE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">ENABLE_ASSIGNMENT_SEGMENTS</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">ENABLE_ASSIGNMENT_SEGMENTS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">ASG_SEG_RECORD_TYPE_CODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">ASG_SEG_RECORD_TYPE_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">ASG_SEG_SHOW_INELIG_ROWS_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">ASG_SEG_SHOW_INELIG_ROWS_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">ASG_SEG_SHOW_DETACH_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">ASG_SEG_SHOW_DETACH_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PERF_RATING_ORDER</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PERF_RATING_ORDER</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">ANALYTIC_REGION_COLLAPSE_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">ANALYTIC_REGION_COLLAPSE_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">WITHDRAW_MODE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">WITHDRAW_MODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">LD_PG_APPR_CHAIN_HIDE_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">LD_PG_APPR_CHAIN_HIDE_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">WRKSHT_COLS_SORT_FLAG</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">WRKSHT_COLS_SORT_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">CURRENCY_DISP_TYPE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7">30</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">CURRENCY_DISP_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__5">PLAN_VALIDATION_DATE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__7"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__8"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__9"></td>
+                     <td class="entry" headers="cmpplansb-29430__entry__10">PLAN_VALIDATION_DATE</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpplansb-29430__entry__743">Index</th>
+                     <th class="entry" id="cmpplansb-29430__entry__744">Uniqueness</th>
+                     <th class="entry" id="cmpplansb-29430__entry__745">Tablespace</th>
+                     <th class="entry" id="cmpplansb-29430__entry__746">Columns</th>
+                     <th class="entry" id="cmpplansb-29430__entry__747">Status</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__743">CMP_PLANS_B_N1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__744">Non Unique</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__745">Default</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__746">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__747">Obsolete</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__743">CMP_PLANS_B_N2</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__744">Non Unique</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__745">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__746">PLAN_ID, STATEMENT_GROUP_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__747"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__743">CMP_PLANS_B_N3</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__744">Non Unique</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__745">Default</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__746">COMP_TYPE</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__747"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpplansb-29430__entry__743">CMP_PLANS_B_UK1</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__744">Unique</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__745">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__746">PLAN_ID</td>
+                     <td class="entry" headers="cmpplansb-29430__entry__747"></td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

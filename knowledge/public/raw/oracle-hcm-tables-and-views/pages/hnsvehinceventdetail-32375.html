@@ -1,0 +1,1637 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="hnsvehinceventdetail-26151.html" title="Previous" type="text/html"><link rel="next" href="hnsvehinceventpassengers-5552.html" title="Next" type="text/html"><meta name="description" content="HNS_VEH_INC_EVENT_DETAIL. This table stores vehicle incident event (Driver and Vehicle/ Pedestrian or Bicyclist/Animal or Fixed Object) related data."><meta property="og:description" content="HNS_VEH_INC_EVENT_DETAIL. This table stores vehicle incident event (Driver and Vehicle/ Pedestrian or Bicyclist/Animal or Fixed Object) related data."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 04:14:47 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>HNS_VEH_INC_EVENT_DETAIL_</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"HNS_VEH_INC_EVENT_DETAIL_","description":"HNS_VEH_INC_EVENT_DETAIL. This table stores vehicle incident event (Driver and Vehicle/ Pedestrian or Bicyclist/Animal or Fixed Object) related data.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="hnsvehinceventdetail-26151.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="hnsvehinceventpassengers-5552.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">HNS_VEH_INC_EVENT_DETAIL_<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="hnsvehinceventdetail-32375"></span><span id="OEDMHhnsvehinceventdetail-32375" data-help-type="cloud-saas-docid"></span><span id="HNS_VEH_INC_EVENT_DETAIL_" data-help-type="cloud-saas"></span><span class="chapterstart" id="hnsvehinceventdetail-32375">HNS_VEH_INC_EVENT_DETAIL_</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">HNS_VEH_INC_EVENT_DETAIL. This table stores vehicle incident event (Driver and Vehicle/ Pedestrian or Bicyclist/Animal or Fixed Object) related data.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: HNS</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: TRANSACTION_TABLES</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hnsvehinceventdetail-32375__entry__1">Name </th>
+                     <th class="entry" id="hnsvehinceventdetail-32375__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__1">
+                        <p class="p">HNS_VEH_INC_EVENT_DETAIL_PK_</p>
+                     </td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__2">
+                        <p class="p">LAST_UPDATE_DATE, LAST_UPDATED_BY, VEH_INC_EVT_DETAIL_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hnsvehinceventdetail-32375__entry__5">Name</th>
+                     <th class="entry" id="hnsvehinceventdetail-32375__entry__6">Datatype</th>
+                     <th class="entry" id="hnsvehinceventdetail-32375__entry__7">Length</th>
+                     <th class="entry" id="hnsvehinceventdetail-32375__entry__8">Precision</th>
+                     <th class="entry" id="hnsvehinceventdetail-32375__entry__9">Not-null</th>
+                     <th class="entry" id="hnsvehinceventdetail-32375__entry__10">Comments</th>
+                     <th class="entry" id="hnsvehinceventdetail-32375__entry__11">Status</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEH_INC_EVT_DETAIL_ID</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8">18</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9">Yes</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">VEH_INC_EVT_DETAIL_ID unique identifier. Primary key for HNS_VEH_INC_EVENT_DETAIL table.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">INCIDENT_DETAIL_ID</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8">18</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Incident Detail identifier. Foreign key for HNS_INCIDENTS_DETAIL table.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEH_INC_EVT_SUMMARY_ID</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8">18</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">VEH_INC_EVT_SUMMARY_ID. Foreign key for HNS_VEH_INC_EVENT_SUMMARY table.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_CLASSIFICATION_CODE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">30</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Classification of Vehicle Incident Event.Lookup from FND_LOOKUP.ORA_HNS_VEH_EVT_CLASS_CODE.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">COMPANY_VEHICLE_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Is this a Company Vehicle. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_VIN_NUM</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">17</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">VEHICLE_VIN_NUM column : Vehicle Identification Number.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_LICENSE_PLATE_NUM</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">17</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">VEHICLE_LICENSE_PLATE_NUM column : Vehicle License Plate Number.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_COMPANY_ID_NUM</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">VEHICLE_COMPANY_ID_NUM column : Company ID Number If the Company Vehicle flag is Yes.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_REGISTRATION_COUNTRY</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Registration country of the vehicle.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_REGISTRATION_STATE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Registration state of the vehicle.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_MAKE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Manufacturer of the vehicle.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_MODEL</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Model of the vehicle.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_MODEL_YEAR</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Model year of the vehicle.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_BODY_TYPE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">VEHICLE_BODY_TYPE: vehicle body type (eg VAN).Lookup from FND_LOOKUP.ORA_HNS_VEHICLE_BODY_TYPE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_GROSS_WEIGHT</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">VEHICLE_GROSS_WEIGHT: Gross Vehicle Weight.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_WEIGHT_UNIT_CD</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">30</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Unit of measurement for Gross Vehicle Weight.Lookup from FND_LOOKUP.ORA_HNS_GVW_UOM</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_REGISTERED_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">VEHICLE_REGISTERED_FLAG: Registered Vehicle (eg USDOT).Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_REGISTRATION_NUM</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Registration Number of the Vehicle.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_POSITION_CODE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">30</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Position code of Vehicle at Time of Accident. Lookup from FND_LOOKUP.ORA_HNS_VEH_POS.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_MOVEMENT_CODE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">30</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Vehicle Movement code. Lookup from FND_LOOKUP.ORA_HNS_VEH_MOV.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_AREA_IMPACT_CODE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">30</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Area of Vehicle Receiving First Impact. Lookup from FND_LOOKUP.ORA_HNS_IMPACT_LOC.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_TOWED_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Is Vehicle Towed from Scene. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">TOWING_COMPANY_CONTACT_DETAIL</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">4000</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Towing Company Contact Details.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">DAMAGE_DESCR</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">4000</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Description of the Damage(Vehicle/Animal or fixed object).</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_HAS_AIRBAG_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Airbag in vehicle. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">AIRBAG_DEPLOYED_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Airbag deployed Flag. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_SPEED</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Vehicle Speed.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_SPEED_UNIT_CD</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">30</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Unit of measurement for Vehicle Speed. Lookup from FND_LOOKUP.ORA_HNS_SPEED_UOM.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">PERSON_TYPE_CODE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">30</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Person type. Lookup from FND_LOOKUP.ORA_HNS_PERSON.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">EMPLOYEE_ID</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8">18</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Employee ID of the Employee. This column will be blank if the person type is non employee.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">EMPLOYEE_ASSIGN_ID</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8">18</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Employee Assign ID of the Employee. This column will be blank if the person type is non employee.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_EMP_NAME</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">200</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Non employee name (Vehicle Driver/Pedestrian or Bicyclist/Animal or Fixed object Owner).</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_EMP_EMAIL</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">250</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">The email ID of the person (Non employee: Vehicle Driver/Pedestrian or Bicyclist/Animal or Fixed object Owner).</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">PHONE_COUNTRY_CODE_NUM</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">30</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Country code of the non employee(Vehicle Driver/Pedestrian or Bicyclist/Animal or Fixed object Owner) phone number.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">PHONE_AREA_CODE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">30</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Area code of the non employee (Vehicle Driver/Pedestrian or Bicyclist/Animal or Fixed object Owner) phone number.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">PHONE_NUM</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">18</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">The phone number of the non employee (Vehicle Driver/Pedestrian or Bicyclist/Animal or Fixed object Owner).</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_EMP_ADDR_LINE1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">255</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address Line1 of the non employee (Vehicle Driver/Pedestrian or Bicyclist/Animal or Fixed object Owner).</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_EMP_ADDR_LINE2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">255</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address Line2 of the non employee (Vehicle Driver/Pedestrian or Bicyclist/Animal or Fixed object Owner).</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_EMP_ADDR_CITY</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address city of the non employee (Vehicle Driver/Pedestrian or Bicyclist/Animal or Fixed object Owner).</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_EMP_ADDR_STATE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address State of the non employee (Vehicle Driver/Pedestrian or Bicyclist/Animal or Fixed object Owner).</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_EMP_ADDR_ZIP_CODE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address Zip code of the non employee (Vehicle Driver/Pedestrian or Bicyclist/Animal or Fixed object Owner).</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_EMP_ADDR_COUNTRY</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address Country of the non employee (Vehicle Driver/Pedestrian or Bicyclist/Animal or Fixed object Owner).</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_DRIVERS_LICENSE_NUM</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">VEHICLE_DRIVERS_LICENSE_NUM column : Drivers License Number.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">DRIVERS_LICENSE_EXP_DATE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">DRIVERS_LICENSE_EXP_DATE column : Drivers License Date of Expiration.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">STATE_ISSUED_DRIVERS_LICENSE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">State Issued Drivers License.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_DRIVER_LOCATION_CODE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">30</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">VEHICLE_DRIVER_LOCATION_CODE column : Driver Location at Time of Accident. Lookup from FND_LOOKUP.ORA_HNS_DRIVER_LOC.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">INJURED_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Injured Flag. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">TAKEN_TO_HOSPITAL_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Taken to Hospital Flag. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">FATALITY_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Fatality Flag. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">CELL_PHONE_IN_USE_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Cell Phone In Use Flag. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">COMPUTER_IN_USE_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Computer In Use Flag. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">SEAT_BELT_IN_USE_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Seat Belt in Use by Driver Flag. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ALCOHOL_TEST_PERFORM_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Alcohol Test Performed Flag. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">DRUG_TEST_PERFORM_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Drug Test Performed Flag. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_HAS_PASSENGER_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">This column signifies whether there are any passenger(s) present in the Vehicle at the time of the event. Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">DELETED_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Deleted flag.This column signifies whether the Vehicle incident event is checked for deletion.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">64</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Who column: indicates the user who created the row.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">64</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9">Yes</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Who column: indicates the user who last updated the row.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9">Yes</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">32</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8">9</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">30</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: structure definition of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE3</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE4</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE5</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE6</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE7</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE8</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE9</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE10</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE11</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE12</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE13</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE14</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE15</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE16</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE17</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE18</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE19</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE20</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE21</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE22</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE23</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE24</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE25</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE26</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE27</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE28</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE29</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE30</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">150</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_NUMBER6</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_NUMBER7</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_NUMBER8</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_NUMBER9</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_NUMBER10</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_TIMESTAMP1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_TIMESTAMP2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_TIMESTAMP3</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_TIMESTAMP4</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_TIMESTAMP5</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_TIMESTAMP6</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_TIMESTAMP7</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_TIMESTAMP8</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_TIMESTAMP9</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">ATTRIBUTE_TIMESTAMP10</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">RELATED_COMPANY_FLG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">is this a related company Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">RELATED_COMPNAY_ID</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8">18</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Legal Entity ID</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">CONTACT_ID</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8">18</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Employee ID for contact name</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">OWNER_NAME</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">200</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Company name that owns the vehicle</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">COMPANY_ADDR_LINE1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">225</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address line 1 for non related company</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">COMPANY_ADDR_LINE2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">225</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address line 2 for non related company</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">COMPANY_ADDR_CITY</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address city for non related company</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">COMPANY_ADDR_STATE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address state for non reated company</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">COMPANY_ADDR_ZIP_CODE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address zip code for non reated company</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">COMPANY_ADDR_COUNTRY</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address country for non reated company</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">FLEET_VEHICLE_FLG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">is this a fleet vehicle Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">VEHICLE_DESCRIPTION</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">200</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Fleet vehicle descirption</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">REGISTRATION_DATE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Registered vehicle registration date</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">WAS_RENTAL_FLAG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">is this a rental vehicle Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">RENTAL_COMPANY_NAME</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">200</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Rental company name for rental vehicle</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">RENTAL_LOCATION</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">4000</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Rental location</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">COST_OF_RENTAL_VEHICLE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">20</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Cost of rental vehicle</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">RENTAL_DATE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Rental start date</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">RENTAL_AGREEMENT_NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Rental agreement number</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">PAID_BY_COMPANY_FLG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">is this paid by company  Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">INSURANCE_ADD_FLG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Is insurance added Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">RENTAL_VEH_REPLACEMENT_FLG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Is this a rental replacement vehicle Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">REP_RENTAL_COMPANY_NAME</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">200</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Replacement rental vehicle company name</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">REP_RENTAL_LOCATION</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">4000</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Replacement rental vehicle location</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">REP_COST_OF_RENTAL_VEHICLE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">20</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Replacement rental vehicle cost</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">REP_RENTAL_DATE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Replacement rental vehicle rental sstart date</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">REP_RENTAL_AGREEMENT_NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Replacement rental vehicle agreement number</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">REP_PAID_BY_COMPANY_FLG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Is this a rental replacement vehicle paid by company Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">REP_INSURANCE_ADD_FLG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Is this a rental replacement vehicle insurance added Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">INSURANCE_INFORMATION_FLG</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Insurance information Lookup from FND_LOOKUP.YES_NO.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">INSURANCE_COMPANY_NAME</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">200</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Name of the insurance company</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">INSURANCE_POLICY_NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Insurance policy number</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">EXPIRY_DATE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Insurance expiry date</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">CASE_NUMBER</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Insurance case number</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">INSURANCE_AGENT</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">200</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Insurance agent information</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">REPAIR_COST</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">20</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Total repair cost</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">INS_PHONE_COUNTRY_CODE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">30</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Insurance phone number country code</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">INS_PHONE_AREA_CODE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">30</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Insurance phone number area code</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">INS_PHONE_NUM</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">10</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Insurance Phone number</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">INS_EMAIL</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">250</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Insurance email</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">PED_DOING_PRIOR_TO_INCIDENT</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">4000</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Description of what pedestrian or bicyclist was doing before incident</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">LOCATION_OF_PEDESTRIAN</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">4000</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Description of where the pedestrian or bicylcist prior to incident</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">PED_SAFETY_EQUIPMENT</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">4000</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Description of safety equipment that was used by pedestrian or biclyclist</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">DESCRIBE_DAMAGE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">4000</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Description of the damage to pedestrian or bicyclist</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_COM_VEH_OWNER_NAME</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">200</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Owner name of non company vehicle</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_COM_VEH_CONTACT_NAME</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">200</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Contact name of non company vehicle</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_COM_VEH_ADD_LINE1</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">225</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address line 1 of non company vehicle</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_COM_VEH_ADD_LINE2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">225</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address line 2 of non company vehicle</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_COM_VEH_ADD_CITY</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address city of non company vehicle </td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_COM_VEH_ADD_STATE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address state of non company vehicle</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_COM_VEH_ADD_ZIP_CODE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address zip code of non company vehicle</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_COM_VEH_ADD_COUNTRY</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">100</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Address country of non company vehicle</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">NON_REL_COM_VEH_CONTACT_NAME</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">200</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Contact name of non related company vehicle</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">AUDIT_ACTION_TYPE_</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">10</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Action Type - have values like INSERT, UPDATE and DELETE. </td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">AUDIT_CHANGE_BIT_MAP_</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">1000</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Used to store a bit map of 1s and 0s for each column in the table.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__5">AUDIT_IMPERSONATOR_</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__7">64</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__8"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__9"></td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__10">Original Impersonator User.</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__11"></td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hnsvehinceventdetail-32375__entry__1195">Index</th>
+                     <th class="entry" id="hnsvehinceventdetail-32375__entry__1196">Uniqueness</th>
+                     <th class="entry" id="hnsvehinceventdetail-32375__entry__1197">Tablespace</th>
+                     <th class="entry" id="hnsvehinceventdetail-32375__entry__1198">Columns</th>
+                     <th class="entry" id="hnsvehinceventdetail-32375__entry__1199">Status</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__1195">HNS_VEH_INC_EVENT_DETAILN1_</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__1196">Non Unique</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__1197">Default</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__1198">VEH_INC_EVT_DETAIL_ID, LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__1199"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__1195">HNS_VEH_INC_EVENT_DETAIL_UK1_</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__1196">Unique</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__1197">FUSION_TS_TX_IDX</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__1198">LAST_UPDATE_DATE, LAST_UPDATED_BY, VEH_INC_EVT_DETAIL_ID</td>
+                     <td class="entry" headers="hnsvehinceventdetail-32375__entry__1199">Active</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

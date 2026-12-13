@@ -1,0 +1,9 @@
+[core]
+project_name = "EBS2HCM"
+output_folder = "{project-root}/Documents/planning-artifacts"
+
+[modules.core-tools]
+design_system = ""
+
+[modules.method]
+repo_topology = "monorepo"

@@ -1,0 +1,611 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="persenioritydatesf-7013.html" title="Previous" type="text/html"><link rel="next" href="persenioritydatessetup-13043.html" title="Next" type="text/html"><meta name="description" content="This is transactional table for storing seniority dates."><meta property="og:description" content="This is transactional table for storing seniority dates."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:21:00 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>PER_SENIORITY_DATES_F_</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PER_SENIORITY_DATES_F_","description":"This is transactional table for storing seniority dates.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="persenioritydatesf-7013.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="persenioritydatessetup-13043.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">PER_SENIORITY_DATES_F_<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="persenioritydatesf-14647"></span><span id="OEDMHpersenioritydatesf-14647" data-help-type="cloud-saas-docid"></span><span id="PER_SENIORITY_DATES_F_" data-help-type="cloud-saas"></span><span class="chapterstart" id="persenioritydatesf-14647">PER_SENIORITY_DATES_F_</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">This is transactional table for storing seniority dates.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: PER</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: TRANSACTION_TABLES</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="persenioritydatesf-14647__entry__1">Name </th>
+                     <th class="entry" id="persenioritydatesf-14647__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__1">
+                        <p class="p">PER_SENIORITY_DATES_F_PK_</p>
+                     </td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__2">
+                        <p class="p">LAST_UPDATE_DATE, LAST_UPDATED_BY, SENIORITY_DATE_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="persenioritydatesf-14647__entry__5">Name</th>
+                     <th class="entry" id="persenioritydatesf-14647__entry__6">Datatype</th>
+                     <th class="entry" id="persenioritydatesf-14647__entry__7">Length</th>
+                     <th class="entry" id="persenioritydatesf-14647__entry__8">Precision</th>
+                     <th class="entry" id="persenioritydatesf-14647__entry__9">Not-null</th>
+                     <th class="entry" id="persenioritydatesf-14647__entry__10">Comments</th>
+                     <th class="entry" id="persenioritydatesf-14647__entry__11">Status</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">SENIORITY_DATE_ID</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9">Yes</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">This is the unique Id for Seniority Date Item</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">EFFECTIVE_START_DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9">Yes</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Date Effective Entity: indicates the date at the beginning of the date range within which the row is effective.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">EFFECTIVE_END_DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9">Yes</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Date Effective Entity: indicates the date at the end of the date range within which the row is effective.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">SENIORITY_DATE_CODE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">30</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Code to identify the Seniority Date Item.Eg: ORA_ESD_P , ORA_JOB_SD_A</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">PERSON_ID</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Unique identifier (ID) that identifies teh person this item belongs to.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">ENTRY_DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">First date in which the seniority attribute value was first assigned to this person at the given level.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">SENIORITY_DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">The actual seniority date value based on which the length of service will be calculated for day</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">BASE_SENIORITY_DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Seniority Date from the previous date effective row, used as reference for offsetting seniority date in this row.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">CALCULATION_TYPE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">30</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Mode of calculation Manual when created by user and  Automatic.when created by ESS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">LEVEL_CODE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">30</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Lookup code for the Seniority Level.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">LEVEL_OBJECT_ID</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Unique identifier (ID) that identifies the level object.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">SENIORITY_FIELD</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">30</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Lookup code for the Triggering Field based on which this seniority is defined.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">SENIORITY_FIELD_KEY</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">150</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Unified redundant column that combines all three seniority key fields - Number, Text, Date</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">RECORD_CREATOR</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">30</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Creator process of this record. For example, HDL, UI, and ESS.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Unique identifier (ID) that identifies the enterprise</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">MANUAL_ADJUSTMENT_DAYS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Offset number of days by which the seniority date gets adjusted in this change.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">TOTAL_MANUAL_ADJUSTMENT_DAYS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Total offset number of days by which the seniority date gets adjusted by manual change in all changes till this point in time.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">AUTO_ADJUSTMENT_DAYS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Offset number of days by which the seniority date gets adjusted in this change.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">TOTAL_AUTO_ADJUSTMENT_DAYS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Total offset number of days by which the seniority date gets adjusted by auto change in all changes till this point in time.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">TOTAL_ADJUSTMENT_DAYS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Total offset number of days by which the seniority date gets adjusted by all sources of change till this point in time.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">MANUAL_ADJUSTMENT_HOURS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Offset number of hours by which the seniority hours gets adjusted in this change.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">TOTAL_MANUAL_ADJUSTMENT_HOURS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Total offset number of hours by which the seniority hours gets adjusted by manual change in all changes till this point in time.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">AUTO_ADJUSTMENT_HOURS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Offset number of hours by which the seniority hours gets adjusted in this change.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">TOTAL_AUTO_ADJUSTMENT_HOURS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Total offset number of hours by which the seniority hours gets adjusted by auto change in all changes till this point in time.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">TOTAL_ADJUSTMENT_HOURS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Total offset number of days by which the seniority hours gets adjusted by auto and manual sources of change till this point in time.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">MANUAL_ADJUSTMENT_COMMENTS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">300</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Optional comments regarding the adjustment in the seniority date for manual change.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">AUTO_ADJUSTMENT_COMMENTS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">300</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Optional comments regarding the adjustment in the seniority date for an auto change</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">GAP_IN_DAYS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Gap in days in the occupation of the seniority field.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">EXIT_DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Last date in which the seniority attribute value was assigned to this person at the given level.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">SENIORITY_HOURS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Seniority Hours loaded from Seniority Hours table.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">TOTAL_SENIORITY_HOURS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Total offset number of days by which the seniority hours gets adjusted by all sources (auto,manual and seniority hours table) of change till this point in time.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">LAST_SENIORITY_HRS_RUN_DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Date of which the ESS process ran last for this item.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">SENIORITY_HOURS_LOS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">100</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Seniority Hours converted to Length of Service format</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">SENIORITY_LOS_YEARS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Number of years in Seniority Hours converted to Length of Service format.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">SENIORITY_LOS_MONTHS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Number of months in Seniority Hours converted to Length of Service format.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">SENIORITY_LOS_DAYS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Number of days in Seniority Hours converted to Length of Service format.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">SENIORITY_LOS_TOTAL_DAYS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Seniority Hours converted to number of days.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">LAST_ESS_RUN_DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Indicates the date and time of the last update of the row by last ESS run process.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">ESS_REQUEST_ID</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Indicates the request Id of last ESS process which updated the record.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">OVERLAPPING_PERIOD_IN_DAYS</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Days overlapping among two or more assignments of the same seniority attribute. (Reserved for future use)</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">MARKED_FOR_RECALCULATION</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">30</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Whether this item is marked for recalculation. (Reserved for future use)</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">SENIORITY_FIELD_NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Number based unique identifier (ID) that identifies the field based on which this seniority date rule is configured. For example, JobID and PositionID.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">SENIORITY_FIELD_DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Date based unique identifier (ID) that identifies the field based on which this seniority date rule is configured. This is reserved for future use when such an attribute is integrated.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">SENIORITY_FIELD_TEXT</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">150</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Text based unique identifier (ID) that identifies the field based on which this seniority date rule is configured. For example, LegislationCode.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">ACTION_OCCURRENCE_ID</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">An unique identifier that identifies the source of data in case of non UI sources. For HDL, data set id. For ESS, request id.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">PREVIOUS_SENIORITY_DATE_ID</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">18</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Unique Id of seniority date item based on which this item is calculated. (Internal Use)</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">64</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Who column: indicates the user who created the row.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">64</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9">Yes</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Who column: indicates the user who last updated the row.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">32</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9">Yes</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">NUMBER</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8">9</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">AUDIT_ACTION_TYPE_</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">10</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Action Type - have values like INSERT, UPDATE and DELETE.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">AUDIT_CHANGE_BIT_MAP_</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">1000</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Used to store a bit map of 1s and 0s for each column in the table.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__5">AUDIT_IMPERSONATOR_</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__7">64</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__8"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__9"></td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__10">Original Impersonator User.</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__11">Active</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="persenioritydatesf-14647__entry__397">Index</th>
+                     <th class="entry" id="persenioritydatesf-14647__entry__398">Uniqueness</th>
+                     <th class="entry" id="persenioritydatesf-14647__entry__399">Tablespace</th>
+                     <th class="entry" id="persenioritydatesf-14647__entry__400">Columns</th>
+                     <th class="entry" id="persenioritydatesf-14647__entry__401">Status</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__397">PER_SENIORITY_DATES_F_U1_</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__398">Unique</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__399">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__400">LAST_UPDATE_DATE, LAST_UPDATED_BY, SENIORITY_DATE_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__401">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="persenioritydatesf-14647__entry__397">PSDFN1_</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__398">Non Unique</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__399">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__400">SENIORITY_DATE_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE, LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="persenioritydatesf-14647__entry__401">Active</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

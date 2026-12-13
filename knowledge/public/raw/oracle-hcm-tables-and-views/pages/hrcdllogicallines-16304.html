@@ -1,0 +1,410 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="hrcdllayoutparams-13444.html" title="Previous" type="text/html"><link rel="next" href="hrcdlmessagelines-20659.html" title="Next" type="text/html"><meta name="description" content="This table contains Logical Rows for the data provided in DAT file. Each Logical Row corresponds to one or more physical lines in HRC_DL_PHYSICAL_LINES. It also holds information of its status value during IMPORT, LOAD and VALIDATE which helps to calculate status counts for a given data set business Object."><meta property="og:description" content="This table contains Logical Rows for the data provided in DAT file. Each Logical Row corresponds to one or more physical lines in HRC_DL_PHYSICAL_LINES. It also holds information of its status value during IMPORT, LOAD and VALIDATE which helps to calculate status counts for a given data set business Object."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:39:13 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>HRC_DL_LOGICAL_LINES</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"HRC_DL_LOGICAL_LINES","description":"This table contains Logical Rows for the data provided in DAT file. Each Logical Row corresponds to one or more physical lines in HRC_DL_PHYSICAL_LINES. It also holds information of its status value during IMPORT, LOAD and VALIDATE which helps to calculate status counts for a given data set business Object.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="hrcdllayoutparams-13444.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="hrcdlmessagelines-20659.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">HRC_DL_LOGICAL_LINES<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="hrcdllogicallines-16304"></span><span id="OEDMHhrcdllogicallines-16304" data-help-type="cloud-saas-docid"></span><span id="HRC_DL_LOGICAL_LINES" data-help-type="cloud-saas"></span><span class="chapterstart" id="hrcdllogicallines-16304">HRC_DL_LOGICAL_LINES</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">This table contains Logical Rows for the data provided in DAT file. Each Logical Row corresponds to one or more physical lines in HRC_DL_PHYSICAL_LINES. It also holds information of its status value during IMPORT, LOAD and VALIDATE which helps to calculate status counts for a given data set business Object.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: HRC</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: Default</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcdllogicallines-16304__entry__1">Name </th>
+                     <th class="entry" id="hrcdllogicallines-16304__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__1">
+                        <p class="p">HRC_DL_LOGICAL_LINES_PK</p>
+                     </td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__2">
+                        <p class="p">LOGICAL_LINE_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcdllogicallines-16304__entry__5">Name</th>
+                     <th class="entry" id="hrcdllogicallines-16304__entry__6">Datatype</th>
+                     <th class="entry" id="hrcdllogicallines-16304__entry__7">Length</th>
+                     <th class="entry" id="hrcdllogicallines-16304__entry__8">Precision</th>
+                     <th class="entry" id="hrcdllogicallines-16304__entry__9">Not-null</th>
+                     <th class="entry" id="hrcdllogicallines-16304__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">LOGICAL_LINE_ID</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8">18</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">LOGICAL_LINE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">PARENT_LOGICAL_LINE_ID</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8">18</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">PARENT_LOGICAL_LINE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">IMPORTED_STATUS</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7">30</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">IMPORTED_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">VALIDATED_LOADED_STATUS</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7">30</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">VALIDATED_LOADED_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">ROLLBACK_STATUS</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7">30</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">ROLLBACK_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">SKIPPED_STATUS</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7">1</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">SKIPPED_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">CORRECTED_STATUS</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7">1</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">CORRECTED_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">CHUNK_ID</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8">18</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">CHUNK_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">VO_MAPPING_ID</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8">18</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">VO_MAPPING_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">REQUEST_ID</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8">18</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">Enterprise Service Scheduler: indicates the request ID of the job that created or last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">PROCESSING_ORDER</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8">18</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">PROCESSING_ORDER</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">ENTERPRISE_ID</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8">18</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">ENTERPRISE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7">64</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7">64</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7">32</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8">9</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">DATA_SET_BUS_OBJ_ID</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8">18</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">UI_USER_KEY</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7">240</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">UI_USER_KEY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">EFFECTIVE_START_DATE</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">DATE</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">Date Effective Entity: indicates the date at the beginning of the date range within which the row is effective.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">EFFECTIVE_END_DATE</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">DATE</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">Date Effective Entity: indicates the date at the end of the date range within which the row is effective.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">OBJECT_IDENTIFIER</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7">100</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">OBJECT_IDENTIFIER</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">SOURCE_SYSTEM_ID</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7">2000</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">SOURCE_SYSTEM_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">SOURCE_SYSTEM_OWNER</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7">256</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">SOURCE_SYSTEM_OWNER</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">KEY_SURROGATE_ID</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8">18</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">KEY_SURROGATE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">KEY_GUID</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">RAW</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7">16</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">KEY_GUID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__5">ROOT_UI_USER_KEY</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__7">240</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__8"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__9"></td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__10">ROOT_UI_USER_KEY</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcdllogicallines-16304__entry__179">Table</th>
+                     <th class="entry" id="hrcdllogicallines-16304__entry__180">Foreign Table</th>
+                     <th class="entry" id="hrcdllogicallines-16304__entry__181">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__179">HRC_DL_LOGICAL_LINES</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__180">hrc_dl_chunks</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__181">CHUNK_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__179">HRC_DL_LOGICAL_LINES</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__180">hrc_dl_vo_maps</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__181">VO_MAPPING_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__179">HRC_DL_LOGICAL_LINES</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__180">hrc_dl_data_set_bus_objs</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__181">DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__179">hrc_dl_rollback_info</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__180">hrc_dl_logical_lines</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__181">LOGICAL_LINE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__179">hrc_dl_rollback_phy_lines</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__180">hrc_dl_logical_lines</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__181">LOGICAL_LINE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__179">hrc_dl_rem_process_count</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__180">hrc_dl_logical_lines</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__181">ROOT_LOGICAL_LINE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__179">hrc_dl_stg_physical_lines</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__180">hrc_dl_logical_lines</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__181">PHYSICAL_LINE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__179">hrc_dl_physical_lines</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__180">hrc_dl_logical_lines</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__181">PHYSICAL_LINE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__179">hrc_dl_physical_lines_src</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__180">hrc_dl_logical_lines</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__181">LOGICAL_LINE_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcdllogicallines-16304__entry__209">Index</th>
+                     <th class="entry" id="hrcdllogicallines-16304__entry__210">Uniqueness</th>
+                     <th class="entry" id="hrcdllogicallines-16304__entry__211">Tablespace</th>
+                     <th class="entry" id="hrcdllogicallines-16304__entry__212">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__209">HRC_DL_LOGICAL_LINES_N1</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__210">Non Unique</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__211">Default</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__212">DATA_SET_BUS_OBJ_ID, OBJECT_IDENTIFIER</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__209">HRC_DL_LOGICAL_LINES_N2</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__210">Non Unique</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__211">Default</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__212">CHUNK_ID, PARENT_LOGICAL_LINE_ID, DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__209">HRC_DL_LOGICAL_LINES_N3</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__210">Non Unique</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__211">Default</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__212">PARENT_LOGICAL_LINE_ID, DATA_SET_BUS_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__209">HRC_DL_LOGICAL_LINES_N4</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__210">Non Unique</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__211">HRC_DL_LOGICAL_LINES_N4</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__212">DATA_SET_BUS_OBJ_ID, ROOT_UI_USER_KEY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__209">HRC_DL_LOGICAL_LINES_PK</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__210">Unique</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__211">Default</td>
+                     <td class="entry" headers="hrcdllogicallines-16304__entry__212">LOGICAL_LINE_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

@@ -1,0 +1,343 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="hrcintegrationobjects-18941.html" title="Previous" type="text/html"><link rel="next" href="hrcloaderbatchkeymap-24328.html" title="Next" type="text/html"><meta name="description" content="The header table is the top level table for a batch data load."><meta property="og:description" content="The header table is the top level table for a batch data load."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 02:55:19 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>HRC_LOADER_BATCH_HEADER</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"HRC_LOADER_BATCH_HEADER","description":"The header table is the top level table for a batch data load.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="hrcintegrationobjects-18941.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="hrcloaderbatchkeymap-24328.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">HRC_LOADER_BATCH_HEADER<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="hrcloaderbatchheader-6406"></span><span id="OEDMHhrcloaderbatchheader-6406" data-help-type="cloud-saas-docid"></span><span id="HRC_LOADER_BATCH_HEADER" data-help-type="cloud-saas"></span><span class="chapterstart" id="hrcloaderbatchheader-6406">HRC_LOADER_BATCH_HEADER</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">The header table is the top level table for a batch data load.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: HRC</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: FUSION_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__1">Name </th>
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__1">
+                        <p class="p">HRC_LOADER_BATCH_HEADER_PK</p>
+                     </td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__2">
+                        <p class="p">LOADER_BATCH_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__5">Name</th>
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__6">Datatype</th>
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__7">Length</th>
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__8">Precision</th>
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__9">Not-null</th>
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">LOADER_BATCH_ID</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8">18</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9">Yes</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">LOADER_BATCH_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">ENTERPRISE_ID</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8">18</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9">Yes</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Identifier of Enterprise, used for multi-tenancy partitioning. Foreign key to HR_ORGANIZATION_UNITS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">LOADER_AM_NAME</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7">200</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">LOADER_AM_NAME</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">LOADER_AM_CONFIG_NAME</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7">200</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">LOADER_AM_CONFIG_NAME</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">BATCH_STATUS</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7">200</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Status of the batch load job.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">BATCH_STATUS_TEXT</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7">2000</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Status description for the batch load job.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">VALIDATE_ONLY</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7">1</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">If true, then only validate data and no data base commit.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">NUM_THREADS</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8">5</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Number of threads to process job.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">CURRENT_CHUNK_NUM</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8">10</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Current chunk being processed if running in parallel.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">TOTAL_NUM_CHUNKS</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8">10</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Total number of discrete chunks of data in the batch lines table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">USER_ID</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7">32</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">User id of the user to start the batch load job.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">REQUEST_ID</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8">18</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Enterprise Service Scheduler: indicates the request ID of the job that created or last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">JOB_DEFINITION_NAME</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7">100</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Enterprise Service Scheduler: indicates the name of the job that created or last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">JOB_DEFINITION_PACKAGE</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7">900</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Enterprise Service Scheduler: indicates the package name of the job that created or last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">NOTIFICATION_CLASS</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7">2000</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Full path name for the class used to notify pre and post processing for this batch.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">UPDATE_REQUEST_ID</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8">18</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">When defining the column, the DB column comments should be "Enterprise Service Scheduler: indicates the request ID of the job that last updated the row."</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">XFER_JOB_ID</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8">18</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Holds the file transfer identifier if the header was created from due to file processing.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">BATCH_NAME</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7">300</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Batch Name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8">9</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9">Yes</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7">64</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9">Yes</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9">Yes</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7">64</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9">Yes</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9">Yes</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__7">32</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__8"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__9"></td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__155">Table</th>
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__156">Foreign Table</th>
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__157">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__155">hrc_loader_job</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__156">hrc_loader_batch_header</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__157">LOADER_BATCH_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__155">hrc_loader_error_lines</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__156">hrc_loader_batch_header</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__157">LOADER_BATCH_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__164">Index</th>
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__165">Uniqueness</th>
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__166">Tablespace</th>
+                     <th class="entry" id="hrcloaderbatchheader-6406__entry__167">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__164">HRC_LOADER_BATCH_HEADER_N1</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__165">Non Unique</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__166">Default</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__167">REQUEST_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__164">HRC_LOADER_BATCH_HEADER_N2</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__165">Non Unique</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__166">Default</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__167">UPDATE_REQUEST_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__164">HRC_LOADER_BATCH_HEADER_N3</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__165">Non Unique</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__166">Default</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__167">XFER_JOB_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__164">HRC_LOADER_BATCH_HEADER_N4</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__165">Non Unique</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__166">Default</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__167">BATCH_NAME, ENTERPRISE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__164">HRC_LOADER_BATCH_HEADER_PK</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__165">Unique</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__166">Default</td>
+                     <td class="entry" headers="hrcloaderbatchheader-6406__entry__167">LOADER_BATCH_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

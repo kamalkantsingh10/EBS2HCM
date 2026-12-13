@@ -1,0 +1,630 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="htsscheduleprocesses-32277.html" title="Previous" type="text/html"><link rel="next" href="htsscheduleshifts-26162.html" title="Next" type="text/html"><meta name="description" content="Table holding the shifts scheduled for employees."><meta property="og:description" content="Table holding the shifts scheduled for employees."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:53:29 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>HTS_SCHEDULE_SHIFTS</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"HTS_SCHEDULE_SHIFTS","description":"Table holding the shifts scheduled for employees.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="htsscheduleprocesses-32277.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="htsscheduleshifts-26162.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">HTS_SCHEDULE_SHIFTS<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="htsscheduleshifts-18487"></span><span id="OEDMHhtsscheduleshifts-18487" data-help-type="cloud-saas-docid"></span><span id="HTS_SCHEDULE_SHIFTS" data-help-type="cloud-saas"></span><span class="chapterstart" id="htsscheduleshifts-18487">HTS_SCHEDULE_SHIFTS</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Table holding the shifts scheduled for employees.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: HTS</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: Default</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="htsscheduleshifts-18487__entry__1">Name </th>
+                     <th class="entry" id="htsscheduleshifts-18487__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__1">
+                        <p class="p">HTS_SCHEDULE_SHIFTS_PK</p>
+                     </td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__2">
+                        <p class="p">SCHEDULE_SHIFT_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="htsscheduleshifts-18487__entry__5">Name</th>
+                     <th class="entry" id="htsscheduleshifts-18487__entry__6">Datatype</th>
+                     <th class="entry" id="htsscheduleshifts-18487__entry__7">Length</th>
+                     <th class="entry" id="htsscheduleshifts-18487__entry__8">Precision</th>
+                     <th class="entry" id="htsscheduleshifts-18487__entry__9">Not-null</th>
+                     <th class="entry" id="htsscheduleshifts-18487__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">SCHEDULE_SHIFT_ID</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">18</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Primary Key. System generated unique identifier for a Schedule Shift.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">SCHEDULE_ID</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">18</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Identifier of the Schedule to which the shift belongs.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">SCHEDULE_UNIT_ID</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">18</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Identifier of the Schedule Unit to which the shift belongs.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">APPROVAL_REQ_TO_CLAIM_FLAG</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">1</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Indicates if an approval is needed when the shift is claimed</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">SKILL_ID</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">18</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Identifier of the Skill for which the shift is created.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">PERSON_ID</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">18</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">PersonId to which shift is assigned to.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ASSIGNMENT_ID</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">18</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">AssignmentId of the person to which shift is assigned to.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">SHIFT_TYPE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">30</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Indicates whether the shift is Regular or On-Call or any custom shift type</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">SHIFT_TYPE_ID</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">18</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Id of the shift type (defined as an extend lookup for the lookup type ORA_HTS_SHIFT_TYPE)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">SHIFT_ID</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">18</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Identifier of the shift from Shift library associated to the Schedule Shift.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">START_DATE_TIME</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Start date time of the shift</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">END_DATE_TIME</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">End date time of the shift.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">START_TIME_TZ_OFFSET</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">3</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Timezone offset of shift's start time. Unit of time is minute</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">END_TIME_TZ_OFFSET</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">3</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Timezone offset of shift's end time. Unit of time is minute</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">REF_DATE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">DATE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Reference or Actual date of the shift.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">WORK_DURATION</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">9</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Duration of the Work in minutes</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">BREAK_DURATION</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">9</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Break time in minutes</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">SOURCE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">30</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Origin of the shift, indicating if it was imported, edited in the UI or computed.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">LOCKED_FLAG</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">1</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Flag indicating if the shift is locked for further updates.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ASSIGNMENT_MODE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">30</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Indicating how the resource was assigned to the shift or null for open shift</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">SHIFT_CATEGORY</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">30</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Indicating shift's category</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">64</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">64</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">32</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">9</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ENTERPRISE_ID</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">18</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9">Yes</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">ENTERPRISE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">COMMENTS</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">4000</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Comment that may be provided as information at creation or when updating the shift.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ASSIGNED_BY</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">18</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Person ID of the user who assigned the scheduled shift to a worker</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ASSIGNMENT_DATE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Indicates the date and time the shift was assigned to a person.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">PREMIUM_SHIFT_CODE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">30</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">A code added to the shift that qualifies the type of scheduled hours as premium</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">OPPORTUNITY_TYPE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">30</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Type of the opportunity available to the worker.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">AVAIL_TO_OTHER_DEPT_FLAG</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">1</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">For a opportunity shift, indicates if it is available to assignments from the departments not in the current schedule.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">SHIFT_GROUP_ID</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">18</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">The field contains the unique id to group for any open shifts.Identical shifts will have the same unique id value.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">SHIFT_INCENTIVE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">9</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Incentive provided if shift is assigned.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ALLOW_OVERTIME_FLAG</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">1</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Flag denoting whether worker can exceed FTE with this shift.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">PAID_BREAK_DURATION</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">9</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Current paid break duration in minutes</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">MANUAL_PAID_BREAK_DURATION</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8">9</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Paid break duration in minutes from manual input</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">EXTERNAL_SYSTEM_REFERENCE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">120</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Stores the external, original application reference identifier</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ORIGINAL_SOURCE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">60</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Stores the creation source, such as Workforce Scheduling app or HCM Data Loader, until the shift is deleted</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">IMPORT_PROVIDER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">30</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Contains the Request Source value (exporter code or requestor's name) of the schedule event request that caused the shift to be created.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ALLOW_CLAIM_PARTIAL_SHIFT_FLAG</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">1</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Flag indicating whether the shift can be partially claimed</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">OPPORTUNITY_ROTATION_FLAG</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">1</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Flag indicating if the oportunity shift is available for rotation</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">MOCK_DISCRIMINATOR</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">1</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">MOCK_DISCRIMINATOR</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">80</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: structure definition of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE1</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">150</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">150</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE3</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">150</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE4</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">150</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE5</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7">150</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">NUMBER</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE_DATE1</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">DATE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE_DATE2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">DATE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE_DATE3</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">DATE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE_DATE4</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">DATE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__5">ATTRIBUTE_DATE5</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__6">DATE</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__7"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__8"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__9"></td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="htsscheduleshifts-18487__entry__377">Index</th>
+                     <th class="entry" id="htsscheduleshifts-18487__entry__378">Uniqueness</th>
+                     <th class="entry" id="htsscheduleshifts-18487__entry__379">Tablespace</th>
+                     <th class="entry" id="htsscheduleshifts-18487__entry__380">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__377">HTS_SCHEDULE_SHIFTS_N1</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__378">Non Unique</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__379">Default</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__380">START_DATE_TIME, ASSIGNMENT_ID, END_DATE_TIME</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__377">HTS_SCHEDULE_SHIFTS_N2</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__378">Non Unique</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__379">Default</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__380">START_DATE_TIME, PERSON_ID, SCHEDULE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__377">HTS_SCHEDULE_SHIFTS_N3</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__378">Non Unique</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__379">Default</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__380">START_DATE_TIME, SCHEDULE_UNIT_ID, SCHEDULE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__377">HTS_SCHEDULE_SHIFTS_N4</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__378">Non Unique</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__379">Default</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__380">SCHEDULE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__377">HTS_SCHEDULE_SHIFTS_N5</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__378">Non Unique</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__379">Default</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__380">SHIFT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__377">HTS_SCHEDULE_SHIFTS_N6</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__378">Non Unique</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__379">Default</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__380">EXTERNAL_SYSTEM_REFERENCE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__377">HTS_SCHEDULE_SHIFTS_PK</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__378">Unique</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__379">Default</td>
+                     <td class="entry" headers="htsscheduleshifts-18487__entry__380">SCHEDULE_SHIFT_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

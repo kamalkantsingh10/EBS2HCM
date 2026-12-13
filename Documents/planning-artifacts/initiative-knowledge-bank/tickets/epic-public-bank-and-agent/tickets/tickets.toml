@@ -1,0 +1,70 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Fusion data model is queryable"
+description = "P1's 5,719 pages become tables, columns, keys and links in the Fusion model database, with audit tables skipped and listed, plus kb sql, kb show and the build report."
+verify = "kb sql lists every column of PER_ALL_PEOPLE_F with its P1 citation; the OKR-1 lookup set passes."
+covers = ["CAP-1", "CAP-2", "CAP-7"]
+okrs = ["OKR-1"]
+invariants = ["INV-3a", "INV-3b", "INV-5", "INV-9a"]
+after = []
+hitl = false
+risk = "medium"
+refine = false
+
+[[entry]]
+id = 2
+type = "story"
+title = "Every guide becomes cited sections"
+description = "P2–P7 are split into sections by bookmark (P6 by headings) with full-text search, area tags and HDL example lines; pages code cannot read go to the AI queue."
+verify = "kb search 'source key' returns cited P2 sections; the build report accounts for every page of P2–P7."
+covers = ["CAP-1", "CAP-3", "CAP-7"]
+okrs = ["OKR-2"]
+invariants = ["INV-3a", "INV-3b", "INV-3c"]
+after = [1]
+hitl = false
+risk = "medium"
+refine = false
+
+[[entry]]
+id = 3
+type = "story"
+title = "Bounded query commands"
+description = "kb search, show, sql, path and cite-check run read-only with size limits, zone labels and a stable order."
+verify = "The 30 fixed OKR-2 queries give identical output across two runs and a rebuild."
+covers = ["CAP-2", "CAP-3"]
+okrs = ["OKR-2"]
+invariants = ["INV-3c", "INV-8a", "INV-8b", "INV-8c", "INV-6e"]
+after = [1]
+hitl = false
+risk = "medium"
+refine = false
+
+[[entry]]
+id = 4
+type = "story"
+title = "AI extraction, in full"
+description = "P3 attribute tables, P6 mapping tables, glossary terms and explicit TABLE.COLUMN statements are extracted by Haiku, failed rows by a larger model, each row checked against page text and loaded as ai-parsed. May run past today."
+verify = "Every P3 object's attributes are loaded as checked rows or listed in the build report with a reason; OKR-3 sample check passes."
+covers = ["CAP-4", "CAP-7"]
+okrs = ["OKR-3"]
+invariants = ["INV-3b"]
+after = [2]
+hitl = false
+risk = "high"
+refine = false
+notes = ["High risk: Kamal spot-checks 20 ai-parsed rows against the PDF pages."]
+
+[[entry]]
+id = 5
+type = "story"
+title = "An agent that answers and cites"
+description = "kb guide writes AGENT.md with the Our implementation block, source cards from sources.md and search recipes; an agent answers public questions with checked citations. Kamal reviews the answers."
+verify = "On the OKR-4 public questions, every answer cites document and section and every citation passes kb cite-check."
+covers = ["CAP-6"]
+okrs = ["OKR-4"]
+invariants = ["INV-6a", "INV-6d", "INV-7a", "INV-7b", "INV-8a", "INV-8d"]
+after = [2, 3]
+hitl = true
+risk = "medium"
+refine = false

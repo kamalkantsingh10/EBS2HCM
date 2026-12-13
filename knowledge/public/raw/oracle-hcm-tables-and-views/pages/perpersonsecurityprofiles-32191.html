@@ -1,0 +1,587 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="perpersonrelationships-30923.html" title="Previous" type="text/html"><link rel="next" href="perpersonsecurityprofiles-22974.html" title="Next" type="text/html"><meta name="description" content="Person Security Profile Table-Each Record stores conditions used to generate instance set based on person related objects."><meta property="og:description" content="Person Security Profile Table-Each Record stores conditions used to generate instance set based on person related objects."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 04:11:11 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>PER_PERSON_SECURITY_PROFILES</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PER_PERSON_SECURITY_PROFILES","description":"Person Security Profile Table-Each Record stores conditions used to generate instance set based on person related objects.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="perpersonrelationships-30923.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="perpersonsecurityprofiles-22974.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">PER_PERSON_SECURITY_PROFILES<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="perpersonsecurityprofiles-32191"></span><span id="OEDMHperpersonsecurityprofiles-32191" data-help-type="cloud-saas-docid"></span><span id="PER_PERSON_SECURITY_PROFILES" data-help-type="cloud-saas"></span><span class="chapterstart" id="perpersonsecurityprofiles-32191">PER_PERSON_SECURITY_PROFILES</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Person Security Profile Table-Each Record stores conditions used to generate instance set based on  person related objects.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: PER</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: REFERENCE</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perpersonsecurityprofiles-32191__entry__1">Name </th>
+                     <th class="entry" id="perpersonsecurityprofiles-32191__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__1">
+                        <p class="p">PER_PERSON_SEC_PROFILE_PK</p>
+                     </td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__2">
+                        <p class="p">PERSON_SECURITY_PROFILE_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perpersonsecurityprofiles-32191__entry__5">Name</th>
+                     <th class="entry" id="perpersonsecurityprofiles-32191__entry__6">Datatype</th>
+                     <th class="entry" id="perpersonsecurityprofiles-32191__entry__7">Length</th>
+                     <th class="entry" id="perpersonsecurityprofiles-32191__entry__8">Precision</th>
+                     <th class="entry" id="perpersonsecurityprofiles-32191__entry__9">Not-null</th>
+                     <th class="entry" id="perpersonsecurityprofiles-32191__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">PERSON_SECURITY_PROFILE_ID</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8">18</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">System generated primary key column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">MODULE_ID</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">32</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Seed Data Framework: indicates the module that owns the row. A module is an entry in Application Taxonomy such as a Logical Business Area. When the MODULE_ID column exists and the owner of the row is not specified, then the Seed Data Framework will not extract the row as seed data.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">VIEW_ALL</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option provides unrestricted security access to the specific person security profile.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">NAME</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">240</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Name for the Person Security Profiles.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8">18</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Identifier of Enterprise, used for multi-tenancy partitioning. Foreign key to HR_ORGANIZATION_UNITS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">ENABLED_FLAG</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This field represents whether a person security profile is enabled or disabled. When it is enabled, it can be associated with a role.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_BY_PERSON_TYPE</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows users to select  different person types and select the security restrictions options, such as view all or restricted.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_BY_MGR_HIERARCHY</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows users to restrict person security profiles based on the manager hierarchy.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">PRIMARY_ASSIGNMENT_ONLY</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">The sub-ordinates of a manager hierarchy within a person security profile can be secured based on either Person or assignment. This options allows for primary assignment level restriction.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">PERSON_OR_ASSIGNMENT_LEVEL</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">The sub-ordinates of a manager hierarchy within a person security profile can be secured based on either Person or assignment. This options allows either person level or assignment level restriction.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">MANAGER_TYPES</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">30</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">When securing by manager hierarchy, this is the manager type option securing the person security profile.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">MAX_LEVELS_IN_HIERARCHY</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">A positive integer indicating the level below the manager hierarchy up to which the sub-ordinates are secured.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_BY_DEPARTMENT</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows users to restrict the person security profile based on a set of departments defined by an organization security profile.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">DEPT_ORG_SECURITY_PROFILE_ID</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8">18</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">The unique organization security profile used to identify the list of departments secured by the person security profile.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_BY_BUSINESS_UNIT</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows users to restrict person security profile access based on a list of business units from a selected organization security profile.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">BU_ORG_SECURITY_PROFILE_ID</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8">18</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">The unique organization security profile used to identify the list of business units secured by the person security profile.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_BY_LEGAL_EMPLOYER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows users to restrict person security profile access based on a list of legal employers from a selected organization security profile.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_BY_POSITION</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows users to restrict person security profile access based on a list of positions from a selected position security profile.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">POSITION_SECURITY_PROFILE_ID</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8">18</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Foreign Key to PER_POSITION_SECURITY_PROFILES table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_BY_PAYROLL</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows user to restrict person types based on different payrolls in a payroll security profile</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">PAY_SECURITY_PROFILE_ID</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8">18</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Foreign Key to PAY_PAY_SECURITY_PROFILES table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_BY_JOB</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option is not available.  Leave blank.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">JOB_SECURITY_PROFILE_ID</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8">18</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Foreign Key to PER_JOB_SECURITY_PROFILES table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_BY_LOCATION</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option is not available.  Leave blank.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">LOCATION_SECURITY_PROFILE_ID</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8">18</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Foreign Key to PER_LOCATION_SECURITY_PROFILES table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_BY_LDG</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows users to restrict person types based on legislative data groups in a Legislative data group security profile.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">LDG_SECURITY_PROFILE_ID</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8">18</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Foreign Key to PER_LDG_SECURITY_PROFILES table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_BY_GRADE</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option is not available.  Leave blank.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">GRADE_SECURITY_PROFILE_ID</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8">18</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Foreign Key to PER_GRADE_SECURITY_PROFILES table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_BY_GLOBAL_NAME_RANGE</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">You can restrict access to person records based on a person?s global list name. For example, the security profile could enable users to access persons whose global list names are in the range A through E. This field represents an option to secure based on global list names of employees.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">GLOBAL_NAME_RANGE_START</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">30</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">When restricting access based on a person's global list name, this field represents the starting point from which a user wants to restrict security based on names.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">GLOBAL_NAME_RANGE_END</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">30</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">When restricting access based on a person's global list name, this field represents the ending point from which a user wants to restrict security based on names.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_INDV_ASSIGNMENT</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option is not available.  Leave blank.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_BY_CUSTOM_RESTRICTION</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows users to restrict person security profiles by their own specified criteria.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">CUSTOM_RESTRICTION_TEXT</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">4000</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">When securing by custom criteria, specify the SQL statement in this field.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">ACCESS_TO_OWN_RECORD</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows users access to their own records, those records belong to the instance set defined by the profile, regardless of whether they satisfy the other criteria in the profile. If users are denied access to their own records, then users are unable to access them even if they would otherwise belong to the instance set defined by the profile.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">INCLUDE_RELATED_CONTACTS</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows this person security profile the access to include person records belonging to the contacts of the people identified in the Person Security Profile.  If 'Include Related Contacts' is set to 'N' then profile will include people identified by other criteria defined in the profile.  If 'Include Related Contacts' is set to 'Y' then profile will include people identified by other criteria defined in the profile and the related contacts who are not workers.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">DESCRIPTION</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">240</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Description for the person security profile.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SECURE_BY_AOR</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows users to restrict person security profiles based on areas of responsibility.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8">9</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">64</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">64</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">32</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">LEG_EMP_ORG_SEC_PROFILE_ID</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8">18</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">When securing by legal employer, this field contains the unique identifier for the selected organization security profile.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">EVAL_MGR_HIERARCHY_FOR</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">30</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">EVAL_MGR_HIERARCHY_FOR</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">INCLUDE_SHARED_PEOPLE_INFO</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows the user to access shared people information.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">INCLUDE_FUTURE_PERSONS</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows users to configure future dated person access.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">PURPOSE</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">30</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">PURPOSE column for candidate security profile</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SGUID</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">32</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">The seed global unique identifier. Oracle internal use only.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">SEED_DATA_SOURCE</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">512</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Source of seed data record. A value of 'BULK_SEED_DATA_SCRIPT' indicates that record was bulk loaded. Otherwise, specifies the name of the seed data file.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">ASGS_TO_EVALUATE</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">30</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows users to provide choice of
+assignments to be considered while deriving secured access.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">ACCESS_TO_CAND_WITH_OFFER</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">This option allows users access to candidates for whom offer has been generated. This access is derived based on other criteria selected in the profile.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">ENABLE_EXCLUSION</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Column to designate if exclusion configuration enabled on person security profile or not.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">ORA_SEED_SET1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Oracle internal use only. Indicates the edition-based redefinition (EBR) context of the row for SET1. Context values are Y or N.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__5">ORA_SEED_SET2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__7">1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__8"></td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__9">Yes</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__10">Oracle internal use only. Indicates the edition-based redefinition (EBR) context of the row for SET2. Context values are Y or N.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perpersonsecurityprofiles-32191__entry__353">Index</th>
+                     <th class="entry" id="perpersonsecurityprofiles-32191__entry__354">Uniqueness</th>
+                     <th class="entry" id="perpersonsecurityprofiles-32191__entry__355">Tablespace</th>
+                     <th class="entry" id="perpersonsecurityprofiles-32191__entry__356">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__353">PER_PERSON_SECURITY_PROFI_N20</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__354">Non Unique</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__355">Default</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__356">SGUID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__353">PER_PERSON_SEC_PROFILE_PK</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__354">Unique</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__355">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__356">PERSON_SECURITY_PROFILE_ID, ORA_SEED_SET1</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__353">PER_PERSON_SEC_PROFILE_PK1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__354">Unique</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__355">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__356">PERSON_SECURITY_PROFILE_ID, ORA_SEED_SET2</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__353">PER_PERSON_SEC_PROF_U1</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__354">Unique</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__355">Default</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__356">UPPER("NAME"), ORA_SEED_SET1</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__353">PER_PERSON_SEC_PROF_U11</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__354">Unique</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__355">Default</td>
+                     <td class="entry" headers="perpersonsecurityprofiles-32191__entry__356">UPPER("NAME"), ORA_SEED_SET2</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

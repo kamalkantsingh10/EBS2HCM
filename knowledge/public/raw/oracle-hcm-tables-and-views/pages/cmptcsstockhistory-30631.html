@@ -1,0 +1,1702 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="cmptcsstockgranttypes-21962.html" title="Previous" type="text/html"><link rel="next" href="cmptcsstockhistorytl-6582.html" title="Next" type="text/html"><meta name="description" content="Table holds Cmp Tcs Stock History records."><meta property="og:description" content="Table holds Cmp Tcs Stock History records."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:09:51 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>CMP_TCS_STOCK_HISTORY</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"CMP_TCS_STOCK_HISTORY","description":"Table holds Cmp Tcs Stock History records.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="cmptcsstockgranttypes-21962.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="cmptcsstockhistorytl-6582.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">CMP_TCS_STOCK_HISTORY<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="cmptcsstockhistory-30631"></span><span id="OEDMHcmptcsstockhistory-30631" data-help-type="cloud-saas-docid"></span><span id="CMP_TCS_STOCK_HISTORY" data-help-type="cloud-saas"></span><span class="chapterstart" id="cmptcsstockhistory-30631">CMP_TCS_STOCK_HISTORY</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Table holds Cmp Tcs Stock History records.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: CMP</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: FUSION_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmptcsstockhistory-30631__entry__1">Name </th>
+                     <th class="entry" id="cmptcsstockhistory-30631__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__1">
+                        <p class="p">CMP_TCS_STOCK_HISTORY_PK</p>
+                     </td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__2">
+                        <p class="p">STOCK_HISTORY_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmptcsstockhistory-30631__entry__5">Name</th>
+                     <th class="entry" id="cmptcsstockhistory-30631__entry__6">Datatype</th>
+                     <th class="entry" id="cmptcsstockhistory-30631__entry__7">Length</th>
+                     <th class="entry" id="cmptcsstockhistory-30631__entry__8">Precision</th>
+                     <th class="entry" id="cmptcsstockhistory-30631__entry__9">Not-null</th>
+                     <th class="entry" id="cmptcsstockhistory-30631__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">STOCK_HISTORY_ID</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">STOCK_HISTORY_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">STMT_PAGE_DEF_ID</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">STMT_PAGE_DEF_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">PERD_RUN_ID</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">PERD_RUN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CAT_ID</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">CAT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_DATE_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_DATE_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_DATE_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_DATE_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_DATE_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_DATE_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">STOCK_SYMBOL_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">STOCK_SYMBOL_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">STOCK_SYMBOL_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">STOCK_SYMBOL_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">STOCK_SYMBOL_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">STOCK_SYMBOL_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_NUMBER_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_NUMBER_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_NUMBER_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_NUMBER_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_NUMBER_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_NUMBER_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_NAME_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_NAME_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_NAME_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_NAME_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_NAME_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_NAME_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_TYPE_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_TYPE_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_TYPE_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_TYPE_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_TYPE_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_TYPE_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">TOTAL_SHRS_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">TOTAL_SHRS_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">TOTAL_SHRS_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">TOTAL_SHRS_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">TOTAL_SHRS_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">TOTAL_SHRS_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">TOTAL_SHRS_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">TOTAL_SHRS_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">TOTAL_SHRS_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">TOTAL_SHRS_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">SHRS_GRANTED_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">SHRS_GRANTED_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">SHRS_GRANTED_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">SHRS_GRANTED_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">SHRS_GRANTED_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">SHRS_GRANTED_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">SHRS_GRNTD_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">SHRS_GRNTD_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">SHRS_GRNTD_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">SHRS_GRNTD_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">XRCISE_PRICE_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">XRCISE_PRICE_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">XRCISE_PRICE_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">XRCISE_PRICE_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">XRCISE_PRICE_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">XRCISE_PRICE_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_PRICE_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_PRICE_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_PRICE_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_PRICE_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_PRICE_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_PRICE_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_VALUE_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_VALUE_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_VALUE_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_VALUE_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_VALUE_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_VALUE_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CANCELLED_SHRS_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">CANCELLED_SHRS_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CANCELLED_SHRS_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">CANCELLED_SHRS_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CANCELLED_SHRS_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">CANCELLED_SHRS_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">REASON_CODE_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">REASON_CODE_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">REASON_CODE_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">REASON_CODE_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">REASON_CODE_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">REASON_CODE_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CLASS_TYPE_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">CLASS_TYPE_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CLASS_TYPE_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">CLASS_TYPE_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CLASS_TYPE_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">CLASS_TYPE_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">MISC_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">MISC_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">MISC_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EST_VALUE_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EST_VALUE_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EST_VALUE_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EST_VALUE_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EST_VALUE_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EST_VALUE_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EST_MKT_VAL_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EST_MKT_VAL_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EST_MKT_VAL_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EST_MKT_VAL_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EST_MKT_VAL_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EST_MKT_VAL_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_SHRS_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_SHRS_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_SHRS_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_SHRS_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_SHRS_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_SHRS_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_SHRS_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_SHRS_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_SHRS_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_SHRS_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EX_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EX_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EX_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EX_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EX_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EX_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EX_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EX_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EX_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EX_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_UNEX_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_UNEX_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_UNEX_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_UNEX_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_UNEX_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_UNEX_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_UNEX_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_UNEX_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_UNEX_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_UNEX_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_VAL_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_VAL_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_VAL_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">20</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_VAL_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_VAL_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_VAL_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_MKT_VAL_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_MKT_VAL_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_MKT_VAL_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_MKT_VAL_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_MKT_VAL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_MKT_VAL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_UNEX_VAL_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_UNEX_VAL_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_UNEX_VAL_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_UNEX_VAL_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_UNEX_VAL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_UNEX_VAL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_UNEX_MKT_VAL_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_UNEX_MKT_VAL_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_UNEX_MKT_VAL_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_UNEX_MKT_VAL_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_UNEX_MKT_VAL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_UNEX_MKT_VAL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_SHRS_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_SHRS_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_SHRS_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_SHRS_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_SHRS_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_SHRS_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_SHRS_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_SHRS_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_SHRS_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_SHRS_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_EST_VAL_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_EST_VAL_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_EST_VAL_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_EST_VAL_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_EST_VAL_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_EST_VAL_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_EST_MKT_VAL_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_EST_MKT_VAL_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_EST_MKT_VAL_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_EST_MKT_VAL_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_EST_MKT_VAL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_EST_MKT_VAL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EXPIRE_DATE_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EXPIRE_DATE_SEQ</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EXPIRE_DATE_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EXPIRE_DATE_AVAIL_DSP</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EXPIRE_DATE_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EXPIRE_DATE_DSPLAY</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">64</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">64</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">32</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EST_VALUE_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EST_VALUE_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EST_VALUE_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EST_VALUE_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EST_MKT_VAL_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EST_MKT_VAL_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EST_MKT_VAL_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EST_MKT_VAL_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_VAL_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_VAL_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_VAL_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_VAL_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_MKT_VAL_N_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_MKT_VAL_N_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_MKT_VAL_N_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_MKT_VAL_N_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_UNEX_VAL_N_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_UNEX_VAL_N_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_UNEX_VAL_N_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_UNEX_VAL_N_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_UNX_MKT_VAL_N_CHT1_FLG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_UNX_MKT_VAL_N_CHT1_FLG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_UNX_MKT_VAL_N_CHT2_FLG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_UNX_MKT_VAL_N_CHT2_FLG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_EST_VAL_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_EST_VAL_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_EST_VAL_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_EST_VAL_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_EST_MKT_VAL_IN_CHT1_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_EST_MKT_VAL_IN_CHT1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_EST_MKT_VAL_IN_CHT2_FLAG</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_EST_MKT_VAL_IN_CHT2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">BUSINESS_GROUP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VEST_DATE_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Sequence Number for Vest Date column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VEST_DATE_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Vest Date - Available for Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VEST_DATE_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Vest Date - Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EXERCISE_DATE_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Sequence Number for Exercise Date column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EXERCISE_DATE_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Exercise Date - Available for Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EXERCISE_DATE_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Exercise Date - Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CANCEL_DATE_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Sequence Number for Cancellation Date column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CANCEL_DATE_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Cancellation Date - Available for Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CANCEL_DATE_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Cancellation Date - Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC1_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Sequence Number for Miscellaneous Text 1 column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC1_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Text 1 - Available for Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC1_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Text 1 - Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC2_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Sequence Number for Miscellaneous Text 2 column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC2_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Text 2 - Available for Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC2_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Text 2 - Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC3_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Sequence Number for Miscellaneous Text 3 column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC3_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Text 3 - Available for Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC3_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Text 3 - Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC4_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Sequence Number for Miscellaneous Text 4 column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC4_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Text 4 - Available for Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC4_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Text 4 - Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC5_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Sequence Number for Miscellaneous Text 5 column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC5_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Text 5 - Available for Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC5_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Text 5 - Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM1_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Sequence Number for Miscellaneous Number 1 column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM1_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Number 1 - Available for Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM1_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Number 1 - Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM2_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Sequence Number for Miscellaneous Number 2 column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM2_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Number 2 - Available for Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM2_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Number 2 - Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM3_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Sequence Number for Miscellaneous Number 3 column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM3_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Number 3 - Available for Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM3_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Number 3 - Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM4_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Sequence Number for Miscellaneous Number 4 column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM4_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Number 4 - Available for Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM4_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Number 4 - Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM5_SEQ</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Sequence Number for Miscellaneous Number 5 column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM5_AVAIL_DSP</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Number 5 - Available for Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM5_DSPLAY</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">Miscellaneous Number 5 - Display flag column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_DATE_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_DATE_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">STOCK_SYMBOL_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">STOCK_SYMBOL_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_NUMBER_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_NUMBER_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_NAME_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_NAME_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_TYPE_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_TYPE_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">TOTAL_SHRS_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">TOTAL_SHRS_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">SHRS_GRANTED_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">SHRS_GRANTED_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">XRCISE_PRICE_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">XRCISE_PRICE_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_PRICE_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_PRICE_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">GRANT_VALUE_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">GRANT_VALUE_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CANCELLED_SHRS_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">CANCELLED_SHRS_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CANCEL_DATE_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">CANCEL_DATE_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">REASON_CODE_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">REASON_CODE_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">CLASS_TYPE_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">CLASS_TYPE_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">MISC_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EST_VALUE_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EST_VALUE_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EST_MKT_VAL_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EST_MKT_VAL_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC1_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">MISC1_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC2_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">MISC2_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC3_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">MISC3_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC4_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">MISC4_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC5_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">MISC5_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_SHRS_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_SHRS_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VEST_DATE_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VEST_DATE_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EX_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EX_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EXERCISE_DATE_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EXERCISE_DATE_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_UNEX_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_UNEX_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_VAL_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_VAL_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_MKT_VAL_DSP_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_MKT_VAL_DSP_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_UNEX_VAL_DSP_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_UNEX_VAL_DSP_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">VST_EST_UNEX_MKT_VAL_DSP_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">VST_EST_UNEX_MKT_VAL_DSP_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_SHRS_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_SHRS_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_EST_VAL_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_EST_VAL_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">UNVST_EST_MKT_VAL_DSP_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">UNVST_EST_MKT_VAL_DSP_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">EXPIRE_DATE_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">EXPIRE_DATE_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM1_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">MISC_NUM1_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM2_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">MISC_NUM2_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM3_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">MISC_NUM3_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM4_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">MISC_NUM4_DSPLAY_IN_PDF</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__5">MISC_NUM5_DSPLAY_IN_PDF</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__8"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__9"></td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__10">MISC_NUM5_DSPLAY_IN_PDF</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmptcsstockhistory-30631__entry__1199">Index</th>
+                     <th class="entry" id="cmptcsstockhistory-30631__entry__1200">Uniqueness</th>
+                     <th class="entry" id="cmptcsstockhistory-30631__entry__1201">Tablespace</th>
+                     <th class="entry" id="cmptcsstockhistory-30631__entry__1202">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__1199">CMP_TCS_STOCK_HISTORY_N1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__1200">Non Unique</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__1201">Default</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__1202">PERD_RUN_ID, CAT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__1199">CMP_TCS_STOCK_HISTORY_N2</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__1200">Non Unique</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__1201">Default</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__1202">STMT_PAGE_DEF_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__1199">CMP_TCS_STOCK_HISTORY_UK1</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__1200">Unique</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__1201">Default</td>
+                     <td class="entry" headers="cmptcsstockhistory-30631__entry__1202">STOCK_HISTORY_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

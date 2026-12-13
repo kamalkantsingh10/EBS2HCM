@@ -1,0 +1,310 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="irctpevents-28634.html" title="Previous" type="text/html"><link rel="next" href="irctppartners-16943.html" title="Next" type="text/html"><meta name="description" content="This table logs inbound and outbound REST calls between thrid party partner integrations and Oracle Recruiting Cloud."><meta property="og:description" content="This table logs inbound and outbound REST calls between thrid party partner integrations and Oracle Recruiting Cloud."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 04:01:30 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>IRC_TP_EVENT_LOGS</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"IRC_TP_EVENT_LOGS","description":"This table logs inbound and outbound REST calls between thrid party partner integrations and Oracle Recruiting Cloud.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="irctpevents-28634.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="irctppartners-16943.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">IRC_TP_EVENT_LOGS<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="irctpeventlogs-21075"></span><span id="OEDMHirctpeventlogs-21075" data-help-type="cloud-saas-docid"></span><span id="IRC_TP_EVENT_LOGS" data-help-type="cloud-saas"></span><span class="chapterstart" id="irctpeventlogs-21075">IRC_TP_EVENT_LOGS</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">This table logs inbound and outbound REST calls between thrid party partner integrations and Oracle Recruiting Cloud.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: IRC</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: Default</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="irctpeventlogs-21075__entry__1">Name </th>
+                     <th class="entry" id="irctpeventlogs-21075__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__1">
+                        <p class="p">IRC_TP_EVENT_LOGS_PK</p>
+                     </td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__2">
+                        <p class="p">EVENT_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="irctpeventlogs-21075__entry__5">Name</th>
+                     <th class="entry" id="irctpeventlogs-21075__entry__6">Datatype</th>
+                     <th class="entry" id="irctpeventlogs-21075__entry__7">Length</th>
+                     <th class="entry" id="irctpeventlogs-21075__entry__8">Precision</th>
+                     <th class="entry" id="irctpeventlogs-21075__entry__9">Not-null</th>
+                     <th class="entry" id="irctpeventlogs-21075__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">EVENT_ID</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">NUMBER</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8">18</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9">Yes</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Primary key for this table. System generated.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">DIRECTION_TYPE</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7">30</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9">Yes</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Stores the direction of request. (INBOUND or OUTBOUND)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">RESOURCE_TYPE</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7">30</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Stores the type of REST invocation.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">RESOURCE_NAME</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7">240</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Stores the name of REST resource.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">METHOD</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7">30</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Stores HTTP method of the request.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">STATUS_CODE</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">NUMBER</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Stores HTTP status of the response.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">PHASE_CODE</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7">30</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Stores code identifying the category phase to which the service belongs.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">CATEGORY_CODE</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7">30</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Stores the code for thrid party category.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">PROVISIONING_ID</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">NUMBER</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8">18</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Identifies partner provisioning. Foreign Key to IRC_TP_PARTNER_PROVISNGS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">NUMBER</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8">9</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9">Yes</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">RESOURCE_URL</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">CLOB</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Stores the path of REST resource.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">REQUEST_HEADERS</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">CLOB</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Stores all request headers from the request.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">PAYLOAD_IN</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">CLOB</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Stores input payload from the request.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">PAYLOAD_OUT</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">CLOB</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Stores output  payload from the response.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">STATUS_MESSAGE</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">CLOB</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Stores HTTP status message of the response.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">REQUEST_START_TIME</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Stores request start time</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">REQUEST_END_TIME</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Stores request end time</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7">64</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9">Yes</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9">Yes</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7">64</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9">Yes</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9">Yes</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__7">32</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__8"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__9"></td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="irctpeventlogs-21075__entry__143">Table</th>
+                     <th class="entry" id="irctpeventlogs-21075__entry__144">Foreign Table</th>
+                     <th class="entry" id="irctpeventlogs-21075__entry__145">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__143">IRC_TP_EVENT_LOGS</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__144">irc_tp_partner_provisngs</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__145">PROVISIONING_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="irctpeventlogs-21075__entry__149">Index</th>
+                     <th class="entry" id="irctpeventlogs-21075__entry__150">Uniqueness</th>
+                     <th class="entry" id="irctpeventlogs-21075__entry__151">Tablespace</th>
+                     <th class="entry" id="irctpeventlogs-21075__entry__152">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__149">IRC_TP_EVENT_LOGS_FK1</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__150">Non Unique</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__151">Default</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__152">PROVISIONING_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__149">IRC_TP_EVENT_LOGS_N1</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__150">Non Unique</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__151">Default</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__152">CATEGORY_CODE, CREATION_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irctpeventlogs-21075__entry__149">IRC_TP_EVENT_LOGS_PK</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__150">Unique</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__151">Default</td>
+                     <td class="entry" headers="irctpeventlogs-21075__entry__152">EVENT_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

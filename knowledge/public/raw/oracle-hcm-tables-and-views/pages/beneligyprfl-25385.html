@@ -1,0 +1,1602 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="beneligycritvalues-9080.html" title="Previous" type="text/html"><link rel="next" href="beneligyprflrl-26918.html" title="Next" type="text/html"><meta name="description" content="BEN_ELIGY_PRFL_F identifies one or more fixed eligibility factors or rules which collectively define a profile of eligibility which must be satisfied in order for a person to be found eligible for a compensation object. Profiles are provided so that those compensation objects which have the same eligibility requirements may share one definition, as opposed to requiring the user to maintain redundant definitions. Eligibility profile criteria are compared to the criteria for a person to determine whether the person is eligible to participate in a compensation object."><meta property="og:description" content="BEN_ELIGY_PRFL_F identifies one or more fixed eligibility factors or rules which collectively define a profile of eligibility which must be satisfied in order for a person to be found eligible for a compensation object. Profiles are provided so that those compensation objects which have the same eligibility requirements may share one definition, as opposed to requiring the user to maintain redundant definitions. Eligibility profile criteria are compared to the criteria for a person to determine whether the person is eligible to participate in a compensation object."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 04:08:22 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>BEN_ELIGY_PRFL</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"BEN_ELIGY_PRFL","description":"BEN_ELIGY_PRFL_F identifies one or more fixed eligibility factors or rules which collectively define a profile of eligibility which must be satisfied in order for a person to be found eligible for a compensation object. Profiles are provided so that those compensation objects which have the same eligibility requirements may share one definition, as opposed to requiring the user to maintain redundant definitions. Eligibility profile criteria are compared to the criteria for a person to determine whether the person is eligible to participate in a compensation object.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="beneligycritvalues-9080.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="beneligyprflrl-26918.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">BEN_ELIGY_PRFL<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="beneligyprfl-25385"></span><span id="OEDMHbeneligyprfl-25385" data-help-type="cloud-saas-docid"></span><span id="BEN_ELIGY_PRFL" data-help-type="cloud-saas"></span><span class="chapterstart" id="beneligyprfl-25385">BEN_ELIGY_PRFL</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">BEN_ELIGY_PRFL_F  identifies one or more fixed eligibility factors or rules which collectively define a profile of eligibility which must be satisfied in order for a person to be found eligible for a compensation  object. Profiles are provided so that those compensation objects  which have the same eligibility requirements may share one definition, as opposed to requiring the user to maintain redundant definitions. Eligibility profile criteria are compared to the criteria for a person to  determine whether the person is eligible to participate in a compensation object.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: BEN</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: FUSION_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="beneligyprfl-25385__entry__1">Name </th>
+                     <th class="entry" id="beneligyprfl-25385__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__1">
+                        <p class="p">BEN_ELIGY_PRFL_PK</p>
+                     </td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__2">
+                        <p class="p">ELIGY_PRFL_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="beneligyprfl-25385__entry__5">Name</th>
+                     <th class="entry" id="beneligyprfl-25385__entry__6">Datatype</th>
+                     <th class="entry" id="beneligyprfl-25385__entry__7">Length</th>
+                     <th class="entry" id="beneligyprfl-25385__entry__8">Precision</th>
+                     <th class="entry" id="beneligyprfl-25385__entry__9">Not-null</th>
+                     <th class="entry" id="beneligyprfl-25385__entry__10">Comments</th>
+                     <th class="entry" id="beneligyprfl-25385__entry__11">Flexfield-mapping</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIGY_PRFL_ID</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8">18</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">System generated Primary key column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">START_DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Start date.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">END_DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">End date.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">NAME</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">240</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Name of the eligibility profile.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">DESCRIPTION</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">2000</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Description.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">STAT_CD</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligibility profile status.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">PROFILE_TYPE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">15</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">PROFILE_TYPE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">REGN_ID</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8">18</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">REGN_ID</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">DPNT_CVG_ELIG_DET_RL</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8">18</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">DPNT_CVG_ELIG_DET_RL</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">DPNT_STUD_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">DPNT_STUD_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8">18</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Foreign Key to HR_ORGANIZATION_UNITS</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield structure defining column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE1</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE3</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE4</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE5</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE6</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE7</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE8</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE9</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE10</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE11</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE12</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE13</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE14</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE15</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE16</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE17</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE18</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE19</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE20</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE21</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE22</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE23</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE24</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE25</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE26</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE27</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE28</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE29</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">150</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield segment column.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER6</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER7</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER8</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER9</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER10</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER11</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER12</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER13</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER14</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER15</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER16</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER17</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER18</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER19</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_NUMBER20</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE1</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE3</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE4</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE5</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE6</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE7</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE8</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE9</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE10</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE11</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE12</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE13</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE14</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELP_ATTRIBUTE_DATE15</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11">Eligibility Profile Attributes (BEN_ELIGY_PRFL_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">64</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Who column: indicates the user who last updated the row.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">32</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">64</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Who column: indicates the user who created the row.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">NUMBER</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8">9</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ASG_TYP_CD</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Assignment type.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ASMT_TO_USE_CD</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Assignment to use.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_ENRLD_PLIP_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Enrolled Plan in Program Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_CBR_QUALD_BNF_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible COBRA Qualified Beneficiary Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_ENRLD_PTIP_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Enrolled Plan Type in Program Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_DPNT_CVRD_PLIP_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Dependent Covered Plan in Program Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_DPNT_CVRD_PTIP_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Dependent Covered Plan Type in Program Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_DPNT_CVRD_PGM_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Dependent Covered Program Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_JOB_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Job Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_HRLY_SLRD_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Hourly Salaried Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_PSTL_CD_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Postal Code Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_LBR_MMBR_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Labor Member Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_LGL_ENTY_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Legal Entity Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_BENFTS_GRP_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Benefits Group Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_WK_LOC_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Work Location Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_BRGNG_UNIT_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Bargaining Unit Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_AGE_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Age Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_LOS_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Length of Service Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_PER_TYP_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Person Type Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_FL_TM_PT_TM_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Full Time Plan Type Time Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_EE_STAT_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Employee Status Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_GRD_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Grade Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_PCT_FL_TM_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Percent Full Time Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_ASNT_SET_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Assignment Set Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_HRS_WKD_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Hours Worked Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_COMP_LVL_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Compensation Level Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_ORG_UNIT_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Organization Unit Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_LOA_RSN_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Leave of Absence Reason Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_PYRL_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Payroll Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_SCHEDD_HRS_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Scheduled Hours Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_PY_BSS_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Pay Basis Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIGY_PRFL_RL_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligibility Profile Rule Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_CMBN_AGE_LOS_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Combination Age Length of Service Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">CNTNG_PRTN_ELIG_PRFL_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Continuing participation Eligibility Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_PRTT_PL_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Participant Plan Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_PPL_GRP_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible People Group Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_SVC_AREA_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Service Area Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_PTIP_PRTE_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Plan Type in Program Participate Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_NO_OTHR_CVG_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible No Other Coverage Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_ENRLD_PL_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Enrolled Plan Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_ENRLD_OIPL_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Enrolled Option in Plan Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_ENRLD_PGM_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Enrolled Program Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_DPNT_CVRD_PL_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Dependent Covered Plan Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_LVG_RSN_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Leaving Reason Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_OPTD_MDCR_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Opted Medicare Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_DPNT_OTHR_PTIP_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Dependent Other Plan Type in Program Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_TBCO_USE_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible Tobacco Use Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_GNDR_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible gender Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_DSBLTY_CTG_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible disability Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_DSBLTY_DGR_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible disability degree Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_DSBLTY_RSN_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible disability reason Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_MRTL_STS_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible marital status Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_PRBTN_PERD_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible probation period Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_SP_CLNG_PRG_PT_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible spinal point progression Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_SUPPL_ROLE_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible supplemental role Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_QUAL_TITL_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible qualified title Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_PSTN_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Elible position Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">BNFT_CAGR_PRTN_CD</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Collective agreement participation.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_DSBLD_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible disability Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_TTL_CVG_VOL_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible total coverage Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_TTL_PRTT_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible total particiation Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_COMPTNCY_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible competency Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_HLTH_CVG_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible health coverage Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_ANTHR_PL_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible another plan Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_PERF_RTNG_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible performance rating Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_QUA_IN_GR_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible quartile in grade Y or N.</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_CRIT_VALUES_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9">Yes</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligible User Defined Criteria Y or N</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">DPNT_RLSHP_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Dependent Relationship flag</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">DPNT_DSGNT_CRNTLY_ENRLD_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Dependent ... currently enrolled flag</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">DPNT_CVRD_IN_ANTHR_PL_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Dependent covered in another plan flag</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">DPNT_MLTRY_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Dependent Military flag</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_JOBFUNC_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligibile Job Function Flag Y/N</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_JOBFAM_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligibile Job Family Flag Y/N</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_MGR_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligibile Manager Flag Y/N</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_BU_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligibile Business Unit Flag Y/N</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_HIREDT_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Eligibile Hire date flag Y/N</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_RELIGION_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">Religion Flag Y/N</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__5">ELIG_GEO_FLAG</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__7">30</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__8"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__9"></td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__10">City/State Flag Y/N</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__11"></td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="beneligyprfl-25385__entry__1139">Table</th>
+                     <th class="entry" id="beneligyprfl-25385__entry__1140">Foreign Table</th>
+                     <th class="entry" id="beneligyprfl-25385__entry__1141">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__1139">ben_elig_jobfunc_prte</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1140">ben_eligy_prfl</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1141">ELIGY_PRFL_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__1139">ben_elig_jobfam_prte</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1140">ben_eligy_prfl</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1141">ELIGY_PRFL_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__1139">hrt_elgblty_profile_objects</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1140">ben_eligy_prfl</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1141">ELIGY_PRFL_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__1139">ben_elig_hiredt_prte</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1140">ben_eligy_prfl</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1141">ELIGY_PRFL_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__1139">ben_elig_mgr_prte</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1140">ben_eligy_prfl</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1141">ELIGY_PRFL_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__1139">ben_elig_bu_prte</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1140">ben_eligy_prfl</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1141">ELIGY_PRFL_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__1139">ben_elig_gen_crit_prte</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1140">ben_eligy_prfl</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1141">ELIGY_PRFL_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="beneligyprfl-25385__entry__1163">Index</th>
+                     <th class="entry" id="beneligyprfl-25385__entry__1164">Uniqueness</th>
+                     <th class="entry" id="beneligyprfl-25385__entry__1165">Tablespace</th>
+                     <th class="entry" id="beneligyprfl-25385__entry__1166">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="beneligyprfl-25385__entry__1163">BEN_ELIGY_PRFL_PK</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1164">Unique</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1165">Default</td>
+                     <td class="entry" headers="beneligyprfl-25385__entry__1166">ELIGY_PRFL_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

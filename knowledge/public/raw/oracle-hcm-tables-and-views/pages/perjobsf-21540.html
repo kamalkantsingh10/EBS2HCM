@@ -1,0 +1,1258 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="perjobseitcategory-32026.html" title="Previous" type="text/html"><link rel="next" href="perjobsf-17125.html" title="Next" type="text/html"><meta name="description" content="PER_JOBS_F holds jobs that have been defined for an Enterprise. Jobs define the role that an employee can perform in the enterprise, and they are independent of specific organizations."><meta property="og:description" content="PER_JOBS_F holds jobs that have been defined for an Enterprise. Jobs define the role that an employee can perform in the enterprise, and they are independent of specific organizations."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:24:33 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>PER_JOBS_F</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PER_JOBS_F","description":"PER_JOBS_F holds jobs that have been defined for an Enterprise. Jobs define the role that an employee can perform in the enterprise, and they are independent of specific organizations.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="perjobseitcategory-32026.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="perjobsf-17125.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">PER_JOBS_F<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="perjobsf-21540"></span><span id="OEDMHperjobsf-21540" data-help-type="cloud-saas-docid"></span><span id="PER_JOBS_F" data-help-type="cloud-saas"></span><span class="chapterstart" id="perjobsf-21540">PER_JOBS_F</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">PER_JOBS_F holds jobs that have been defined for an Enterprise. Jobs define the role that an employee can perform in the enterprise, and they are independent of specific organizations.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: PER</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: TRANSACTION_TABLES</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perjobsf-21540__entry__1">Name </th>
+                     <th class="entry" id="perjobsf-21540__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__1">
+                        <p class="p">PER_JOBS_F_PK</p>
+                     </td>
+                     <td class="entry" headers="perjobsf-21540__entry__2">
+                        <p class="p">JOB_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perjobsf-21540__entry__5">Name</th>
+                     <th class="entry" id="perjobsf-21540__entry__6">Datatype</th>
+                     <th class="entry" id="perjobsf-21540__entry__7">Length</th>
+                     <th class="entry" id="perjobsf-21540__entry__8">Precision</th>
+                     <th class="entry" id="perjobsf-21540__entry__9">Not-null</th>
+                     <th class="entry" id="perjobsf-21540__entry__10">Comments</th>
+                     <th class="entry" id="perjobsf-21540__entry__11">Flexfield-mapping</th>
+                     <th class="entry" id="perjobsf-21540__entry__12">Status</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">JOB_ID</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8">18</td>
+                     <td class="entry" headers="perjobsf-21540__entry__9">Yes</td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">System generated primary key column.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">PROGRESSION_JOB_ID</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8">18</td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Next possible job during promotion</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">EFFECTIVE_START_DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9">Yes</td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Date Effective Entity: indicates the date at the beginning of the date range within which the row is effective.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">EFFECTIVE_END_DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9">Yes</td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Date Effective Entity: indicates the date at the end of the date range within which the row is effective.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">JOB_CODE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">30</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9">Yes</td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Code of the job.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8">18</td>
+                     <td class="entry" headers="perjobsf-21540__entry__9">Yes</td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Identifier of Enterprise, used for multi-tenancy partitioning. Foreign key to HR_ORGANIZATION_UNITS.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">SET_ID</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8">18</td>
+                     <td class="entry" headers="perjobsf-21540__entry__9">Yes</td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Identifies a set of reference data shared across business units and other entities. Also known as Reference Data Sets, they are used to filter reference data in transactional UIs.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">BENCHMARK_JOB_ID</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8">18</td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Identifier of the benchmark job.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">JOB_FAMILY_ID</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8">18</td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Foreign Key to PER_JOB_FAMILY_F table.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">JOB_SUB_FAMILY</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">30</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Sub Family that the Job is grouped in.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ACTION_OCCURRENCE_ID</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8">18</td>
+                     <td class="entry" headers="perjobsf-21540__entry__9">Yes</td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Foreign Key to PER_ACTION_OCCURRENCES.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ACTIVE_STATUS</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">30</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9">Yes</td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Indicates if a job is active or inactive.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">BENCHMARK_JOB_FLAG</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">30</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Indicates if this job is a benchmark job.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">APPROVAL_AUTHORITY</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8">38</td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Integer number to identify levels across jobs which are used for approvals if the job list builder is used.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">SCHEDULING_GROUP</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">30</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Scheduling Group of the job. All the jobs belonging to a scheduling group follow a common work schedule.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">MANAGER_LEVEL</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">30</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Indicates the management level of the job.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">MED_CHECKUP_REQ</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">30</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Indicates if the job requires medical checkup.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">STANDARD_WORKING_HOURS</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8">22</td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Number of standard working hours.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">STANDARD_WORKING_FREQUENCY</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">30</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Frequency for the standard working hours.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">STD_ANNUAL_WORKING_DURATION</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8">8</td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">The standard annual working duration for the job.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ANNUAL_WORKING_DURATION_UNITS</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">10</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">The unit of measure in hours, days, weeks, or months for the standard annual working duration.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">30</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: structure definition of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">CATEGORY_CODE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">80</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9">Yes</td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Extensible Flexfield Category Code</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE1</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE3</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE4</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE5</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE6</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE7</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE8</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE9</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE10</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE11</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE12</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE13</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE14</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE15</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE16</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE17</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE18</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE19</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE20</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE21</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE22</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE23</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE24</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE25</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE26</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE27</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE28</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE29</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE30</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">150</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER6</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER7</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER8</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER9</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER10</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER11</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER12</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER13</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER14</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER15</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER16</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER17</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER18</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER19</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_NUMBER20</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE1</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE3</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE4</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE5</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE6</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE7</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE8</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE9</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE10</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE11</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE12</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE13</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE14</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">ATTRIBUTE_DATE15</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11">Job Attributes (PER_JOBS_DFF)</td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">REGULAR_TEMPORARY</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">30</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Indicates if a job is regular or temporary.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">FULL_PART_TIME</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">30</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Indicates if a job is full-time or part-time.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">JOB_FUNCTION_CODE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">30</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Code of the job function.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8">9</td>
+                     <td class="entry" headers="perjobsf-21540__entry__9">Yes</td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">64</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9">Yes</td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Who column: indicates the user who created the row.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9">Yes</td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">64</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9">Yes</td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Who column: indicates the user who last updated the row.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9">Yes</td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7">32</td>
+                     <td class="entry" headers="perjobsf-21540__entry__8"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12">Active</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">GRADE_LADDER_ID</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8">18</td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Grade Ladder</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__5">REQUISITION_TEMPLATE_ID</td>
+                     <td class="entry" headers="perjobsf-21540__entry__6">NUMBER</td>
+                     <td class="entry" headers="perjobsf-21540__entry__7"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__8">18</td>
+                     <td class="entry" headers="perjobsf-21540__entry__9"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__10">Identifier of the Requisition Template</td>
+                     <td class="entry" headers="perjobsf-21540__entry__11"></td>
+                     <td class="entry" headers="perjobsf-21540__entry__12"></td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perjobsf-21540__entry__805">Table</th>
+                     <th class="entry" id="perjobsf-21540__entry__806">Foreign Table</th>
+                     <th class="entry" id="perjobsf-21540__entry__807">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__805">irc_cand_pref_jobs</td>
+                     <td class="entry" headers="perjobsf-21540__entry__806">per_jobs_f</td>
+                     <td class="entry" headers="perjobsf-21540__entry__807">JOB_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perjobsf-21540__entry__811">Index</th>
+                     <th class="entry" id="perjobsf-21540__entry__812">Uniqueness</th>
+                     <th class="entry" id="perjobsf-21540__entry__813">Tablespace</th>
+                     <th class="entry" id="perjobsf-21540__entry__814">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N11</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">UPPER("ATTRIBUTE1")</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N12</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">UPPER("ATTRIBUTE2")</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N13</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">UPPER("ATTRIBUTE3")</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N14</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">UPPER("ATTRIBUTE4")</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N15</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">UPPER("ATTRIBUTE5")</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N16</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE6</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N17</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE7</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N18</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE8</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N19</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE9</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N2</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">BUSINESS_GROUP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N20</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE10</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N3</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">SET_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N31</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE_NUMBER1</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N32</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE_NUMBER2</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N33</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE_NUMBER3</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N34</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE_NUMBER4</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N35</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE_NUMBER5</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N4</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">UPPER("JOB_CODE")</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N41</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE_DATE1</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N42</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE_DATE2</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N43</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE_DATE3</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N44</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE_DATE4</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_N45</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Non Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">Default</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">ATTRIBUTE_DATE5</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_PK</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">JOB_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perjobsf-21540__entry__811">PER_JOBS_F_U1</td>
+                     <td class="entry" headers="perjobsf-21540__entry__812">Unique</td>
+                     <td class="entry" headers="perjobsf-21540__entry__813">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="perjobsf-21540__entry__814">LAST_UPDATE_DATE, JOB_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

@@ -1,0 +1,1595 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="perperiodsofservice-26707.html" title="Previous" type="text/html"><link rel="next" href="perpersons-15194.html" title="Next" type="text/html"><meta name="description" content="This table is new for Fusion, and is created to assist BC4J architecture by providing a non-date tracked parent table to act as the parent for all tables in the Person Model, even PER_ALL_PEOPLE_F itself"><meta property="og:description" content="This table is new for Fusion, and is created to assist BC4J architecture by providing a non-date tracked parent table to act as the parent for all tables in the Person Model, even PER_ALL_PEOPLE_F itself"><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:27:03 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>PER_PERSONS</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PER_PERSONS","description":"This table is new for Fusion, and is created to assist BC4J architecture by providing a non-date tracked parent table to act as the parent for all tables in the Person Model, even PER_ALL_PEOPLE_F itself","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="perperiodsofservice-26707.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="perpersons-15194.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">PER_PERSONS<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="perpersons-23737"></span><span id="OEDMHperpersons-23737" data-help-type="cloud-saas-docid"></span><span id="PER_PERSONS" data-help-type="cloud-saas"></span><span class="chapterstart" id="perpersons-23737">PER_PERSONS</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">This table is new for Fusion, and is created to assist BC4J architecture by providing a non-date tracked parent table to act as the parent for all tables in the Person Model, even PER_ALL_PEOPLE_F itself</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: PER</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: APPS_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perpersons-23737__entry__1">Name </th>
+                     <th class="entry" id="perpersons-23737__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__1">
+                        <p class="p">PER_PERSONS_PK</p>
+                     </td>
+                     <td class="entry" headers="perpersons-23737__entry__2">
+                        <p class="p">PERSON_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perpersons-23737__entry__5">Name</th>
+                     <th class="entry" id="perpersons-23737__entry__6">Datatype</th>
+                     <th class="entry" id="perpersons-23737__entry__7">Length</th>
+                     <th class="entry" id="perpersons-23737__entry__8">Precision</th>
+                     <th class="entry" id="perpersons-23737__entry__9">Not-null</th>
+                     <th class="entry" id="perpersons-23737__entry__10">Comments</th>
+                     <th class="entry" id="perpersons-23737__entry__11">Flexfield-mapping</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">PERSON_ID</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8">18</td>
+                     <td class="entry" headers="perpersons-23737__entry__9">Yes</td>
+                     <td class="entry" headers="perpersons-23737__entry__10">System-generated primary key column.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8">18</td>
+                     <td class="entry" headers="perpersons-23737__entry__9">Yes</td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Identifier of Enterprise, used for multi-tenancy partitioning. Foreign key to HR_ORGANIZATION_UNITS.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">PARTY_ID</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8">18</td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">This is obsoleted column</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">START_DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9">Yes</td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Start date of person record on system, always equal to earliest effective_start_date on per_all_people_f.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">CORRESPONDENCE_LANGUAGE</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">30</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Lookup identifies language to use for this communication.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">BLOOD_TYPE</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">30</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Identified the blood group of the person.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">DATE_OF_BIRTH</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Date of birth of the person.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">DATE_OF_DEATH</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Date of death of the person.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">COUNTRY_OF_BIRTH</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">240</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Identifies the country where the person was born.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">REGION_OF_BIRTH</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">240</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Region of birth, within the country of birth.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">TOWN_OF_BIRTH</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">240</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Town of birth, within the region of birth.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">USER_GUID</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">64</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">No longer used</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">30</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: structure definition of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE1</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE2</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE3</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE4</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE5</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE6</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE7</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE8</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE9</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE10</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE11</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE12</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE13</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE14</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE15</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE16</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE17</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE18</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE19</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE20</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE21</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE22</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE23</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE24</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE25</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE26</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE27</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE28</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE29</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE30</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">150</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER6</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER7</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER8</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER9</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER10</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER11</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER12</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER13</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER14</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER15</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER16</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER17</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER18</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER19</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_NUMBER20</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE1</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE2</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE3</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE4</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE5</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE6</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE7</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE8</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE9</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE10</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE11</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE12</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE13</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE14</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">ATTRIBUTE_DATE15</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11">Persons Attributes (PER_PERSONS_DFF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">NUMBER</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8">9</td>
+                     <td class="entry" headers="perpersons-23737__entry__9">Yes</td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">64</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9">Yes</td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Who column: indicates the user who created the row.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9">Yes</td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">64</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9">Yes</td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Who column: indicates the user who last updated the row.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">32</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9"></td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="perpersons-23737__entry__7"></td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9">Yes</td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__5">CATEGORY_CODE</td>
+                     <td class="entry" headers="perpersons-23737__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="perpersons-23737__entry__7">80</td>
+                     <td class="entry" headers="perpersons-23737__entry__8"></td>
+                     <td class="entry" headers="perpersons-23737__entry__9">Yes</td>
+                     <td class="entry" headers="perpersons-23737__entry__10">Extensible Flexfield Category Code</td>
+                     <td class="entry" headers="perpersons-23737__entry__11"></td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perpersons-23737__entry__607">Table</th>
+                     <th class="entry" id="perpersons-23737__entry__608">Foreign Table</th>
+                     <th class="entry" id="perpersons-23737__entry__609">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_mp_gigs_b</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">CREATOR_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_message_tracking</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_mp_optyseeker_preferences</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_esignatures</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_create_cand_bulk_trk</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_endorsements</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">CANDIDATE_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_endorsements</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">ENDORSER_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_interactions</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_interactions</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">ADDED_BY_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_agency_pool</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_cand_optin_history</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_program_objectives</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_favorite_jobs</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_lc_history</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_recent_locations</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_communications_highlights</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_program_team_members</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_bidding_parties</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SURROG_BID_ACK_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_rec_event_intrv_parts</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">INTERVIEWER_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_rec_event_intrv_parts</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PARTICIPANT_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_mp_team_members_b</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_acknowledgements</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SURROG_BID_ACK_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_split_allocation_sets</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">fa_distribution_defaults</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">EMPLOYEE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_emp_cmty_post_mentions</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">MENTION_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">fa_massadd_distributions</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">EMPLOYEE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_thread_messages</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">FROM_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_followup_tasks</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">COMPLETED_BY_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_li_rsc_users</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_prospects</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">CANDIDATE_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_spend_authorizations</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">fa_warranties</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">WARRANTY_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_expense_reports</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_cand_email_recipients</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">fa_mass_retirements</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">EMPLOYEE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_message_content</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_source_tracking</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">RECRUITER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_aud_list_members</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">fa_distribution_history</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">ASSIGNED_TO</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_requisitions_b</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">HIRING_MANAGER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_requisitions_b</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">RECRUITER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_cards</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_expenses</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_outreach_recipients</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_threads</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_is_coordntr_requests</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">COORDNTR_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_is_coordntr_requests</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">REQUESTED_BY_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_preferences</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_preferences</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">APPROVER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_cand_email_messages</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SENDER_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_rec_event_intrv_mbrs</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">INTERVIEWER_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_emp_cmty_posts</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PINNED_BY_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_emp_cmty_posts</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">POST_CREATOR_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_offers</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">HIRING_MANAGER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_offers</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">RECRUITER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_offers</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">ACCEPTED_ON_BEHALF_BY_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_offers</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">fa_retirement_dists_t</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">ASSIGNED_TO</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_cand_preferences</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_cand_preferences</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">TC_CONFIRMED_BY_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_interact_recipients</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_auction_headers_all</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_auction_headers_all</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">DRAFT_LOCKED_BY_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_auction_headers_all</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">DRAFT_UNLOCKED_BY_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_auction_headers_all</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SCORING_LOCK_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_auction_headers_all</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">TECHNICAL_UNLOCK_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_auction_headers_all</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">TECHNICAL_UNSEAL_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_auction_headers_all</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SEALED_UNLOCK_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_auction_headers_all</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SEALED_UNSEAL_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">svc_interactions</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">CONTACT_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_spend_auth_lines</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_saved_searches</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">OWNER_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_action_history</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_mp_prospects</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_is_zoom_tokens</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_mp_favourites</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_cmt_recipients</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_regulatory_responses</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_batch_offers</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SUBMITTED_BY_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_emp_events_actvty_trk</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_mp_gig_applications</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_rf_referrals</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">REFERRER_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_rf_referrals</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">CANDIDATE_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_rf_shares</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">REFERRER_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_rec_events_b</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">EVENT_OWNER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_conversation_participants</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_bot_qr_codes</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">QR_CODE_CREATOR_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_team_members</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_im_feedbk_requests</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">ON_BEHALF_ELEVATED_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_team_requirement_scores</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_card_usage</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_vendor_expenses</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_emp_cmty_post_action_trk</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">ACTION_BY_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pjb_bill_rate_ovrrds</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_rec_event_pool_members</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">CHECKIN_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_rec_event_pool_members</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_emp_events_owners</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">OWNER_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_mp_ignored_candidates</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_is_availability</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_is_interview_part</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_neg_team_members</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">fa_mass_changes</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">EMPLOYEE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_comm_highlight_proc_status</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">ap_invoices_all</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">REQUESTER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">poq_initiatives</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">OWNER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_is_schedules_b</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SCHEDULE_OWNER</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pjf_rate_overrides</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">svc_case_contacts</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_neg_terms_acceptance</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SURROG_BID_ACK_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_card_emp_candidates</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_outreaches</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">ADDED_BY_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_emp_events_respondents</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">RESPONDENT_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_bid_headers</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SURROG_BID_CREATED_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_bid_headers</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SHORTLIST_BUYER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_bid_headers</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SURROG_DRAFT_LOCK_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_bid_headers</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SURROG_DRAFT_UNLOCK_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_bid_headers</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SCORE_OVERRIDE_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">ap_invoices_interface</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">REQUEST_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_supplier_access</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">BUYER_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_emp_event_messages</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">RECIPIENT_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_emp_event_action_trk</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">REQUESTOR_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_user_vendor_enablement</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_candidates</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_thread_message_recipients</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">TO_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_expense_violations</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_expense_violations</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">SUPERVISOR_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">exm_cc_company_accounts</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">CORPORATE_CARD_ADMIN</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_emp_cmty_members</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">MEMBER_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">fa_mass_transfers</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">FROM_EMPLOYEE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">fa_mass_transfers</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">TO_EMPLOYEE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">fa_transfer_dists_t</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">ASSIGNED_TO</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">svc_sr_contact_members</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_program_headers</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">fa_mass_reclass</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">EMPLOYEE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pjb_job_assgmnt_ovrrds</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_submissions</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">RANKED_BY_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_submissions</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">CONFIRMED_BY_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">pon_team_bid_scores</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">poz_supp_requests</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">REQUEST_BY_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__607">irc_applicant_scores</td>
+                     <td class="entry" headers="perpersons-23737__entry__608">per_persons</td>
+                     <td class="entry" headers="perpersons-23737__entry__609">PERSON_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="perpersons-23737__entry__1030">Index</th>
+                     <th class="entry" id="perpersons-23737__entry__1031">Uniqueness</th>
+                     <th class="entry" id="perpersons-23737__entry__1032">Tablespace</th>
+                     <th class="entry" id="perpersons-23737__entry__1033">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__1030">PER_PERSONS_N1</td>
+                     <td class="entry" headers="perpersons-23737__entry__1031">Non Unique</td>
+                     <td class="entry" headers="perpersons-23737__entry__1032">Default</td>
+                     <td class="entry" headers="perpersons-23737__entry__1033">USER_GUID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__1030">PER_PERSONS_N2</td>
+                     <td class="entry" headers="perpersons-23737__entry__1031">Non Unique</td>
+                     <td class="entry" headers="perpersons-23737__entry__1032">Default</td>
+                     <td class="entry" headers="perpersons-23737__entry__1033">LAST_UPDATE_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="perpersons-23737__entry__1030">PER_PERSONS_PK</td>
+                     <td class="entry" headers="perpersons-23737__entry__1031">Unique</td>
+                     <td class="entry" headers="perpersons-23737__entry__1032">Default</td>
+                     <td class="entry" headers="perpersons-23737__entry__1033">PERSON_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

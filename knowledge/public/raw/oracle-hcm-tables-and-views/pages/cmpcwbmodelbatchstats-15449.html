@@ -1,0 +1,382 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="cmpcwbmodelbatchdetails-29150.html" title="Previous" type="text/html"><link rel="next" href="cmpcwbmodeldtl-31265.html" title="Next" type="text/html"><meta name="description" content="Stores batch process stats information for Apply Model process"><meta property="og:description" content="Stores batch process stats information for Apply Model process"><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:33:18 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>CMP_CWB_MODEL_BATCH_STATS</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"CMP_CWB_MODEL_BATCH_STATS","description":"Stores batch process stats information for Apply Model process","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="cmpcwbmodelbatchdetails-29150.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="cmpcwbmodeldtl-31265.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">CMP_CWB_MODEL_BATCH_STATS<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="cmpcwbmodelbatchstats-15449"></span><span id="OEDMHcmpcwbmodelbatchstats-15449" data-help-type="cloud-saas-docid"></span><span id="CMP_CWB_MODEL_BATCH_STATS" data-help-type="cloud-saas"></span><span class="chapterstart" id="cmpcwbmodelbatchstats-15449">CMP_CWB_MODEL_BATCH_STATS</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Stores batch process stats information for Apply Model process</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: CMP</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: FUSION_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpcwbmodelbatchstats-15449__entry__1">Name </th>
+                     <th class="entry" id="cmpcwbmodelbatchstats-15449__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__1">
+                        <p class="p">CMP_CWB_MODEL_BATCH_PK</p>
+                     </td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__2">
+                        <p class="p">MODEL_BATCH_STAT_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpcwbmodelbatchstats-15449__entry__5">Name</th>
+                     <th class="entry" id="cmpcwbmodelbatchstats-15449__entry__6">Datatype</th>
+                     <th class="entry" id="cmpcwbmodelbatchstats-15449__entry__7">Length</th>
+                     <th class="entry" id="cmpcwbmodelbatchstats-15449__entry__8">Precision</th>
+                     <th class="entry" id="cmpcwbmodelbatchstats-15449__entry__9">Not-null</th>
+                     <th class="entry" id="cmpcwbmodelbatchstats-15449__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">MODEL_BATCH_STAT_ID</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">MODEL_BATCH_STAT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">REQUEST_ID</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">Enterprise Service Scheduler: indicates the request ID of the job that created or last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">JOB_NAME</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">120</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">JOB_NAME</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">JOB_DISPLAY_NAME</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">2000</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">JOB_DISPLAY_NAME</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">PROCESS_STATUS_CODE</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">120</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">PROCESS_STATUS_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">ESS_STATUS_CODE</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">120</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">ESS_STATUS_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">PLAN_ID</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">PLAN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">PERIOD_ID</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8">18</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">PERIOD_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">MODEL_ID</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">MODEL_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">MODEL_NAME</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">240</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">MODE_NAME to be displayed from this column, in case a previously applied model is deleted.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">COMPONENT_ID</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">COMPONENT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">ALLOCATION_METHOD</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">100</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">ALLOCATION_METHOD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">SELECT_PURPOSE</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">100</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">SELECT_PURPOSE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">MODEL_MODE</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">20</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">MODEL_MODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">MGR_USER_PERSON_ID</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">MGR_USER_PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">TOTAL_WORKERS</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">TOTAL_WORKERS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">PLAN_DYN_CALC_NUM</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">PLAN_DYN_CALC_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">NUM_THREADS_DYN_CALC</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">NUM_THREADS_DYN_CALC</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">FAILED_DYN_CALC_IDS</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">2000</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">Comma (,) separated Process IDS of Child Dyn Calc Request which Complete with some Error</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">TOTAL_PROCESSED_DYN_CALC</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">TOTAL_PROCESSED_DYN_CALC</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">TOTAL_UNPROCESSED_DYN_CALC</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">TOTAL_UNPROCESSED_DYN_CALC</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">PROCESS_START</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">PROCESS_START</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">PROCESS_END</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">PROCESS_END</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">TIME_TAKEN_MINS</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">TIME_TAKEN_MINS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">ERROR_MESSAGE</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">2000</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">ERROR_MESSAGE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">ATTRIBUTE_1</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">120</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">ATTRIBUTE_1</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">ATTRIBUTE_2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">120</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">ATTRIBUTE_2</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">64</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">64</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7">32</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__7"></td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__8">9</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__9">Yes</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpcwbmodelbatchstats-15449__entry__209">Index</th>
+                     <th class="entry" id="cmpcwbmodelbatchstats-15449__entry__210">Uniqueness</th>
+                     <th class="entry" id="cmpcwbmodelbatchstats-15449__entry__211">Tablespace</th>
+                     <th class="entry" id="cmpcwbmodelbatchstats-15449__entry__212">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__209">CMP_CWB_MODEL_STATS_N1</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__210">Non Unique</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__211">Default</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__212">REQUEST_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__209">CMP_CWB_MODEL_STATS_N2</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__210">Non Unique</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__211">Default</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__212">PLAN_ID, PERIOD_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__209">CMP_CWB_MODEL_STATS_UK1</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__210">Unique</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__211">Default</td>
+                     <td class="entry" headers="cmpcwbmodelbatchstats-15449__entry__212">MODEL_BATCH_STAT_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

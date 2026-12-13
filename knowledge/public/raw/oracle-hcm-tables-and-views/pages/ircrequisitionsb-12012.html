@@ -1,0 +1,1486 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="ircrequisitionsb-11081.html" title="Previous" type="text/html"><link rel="next" href="ircrequisitionsdn-8061.html" title="Next" type="text/html"><meta name="description" content="Base table for Requisition details."><meta property="og:description" content="Base table for Requisition details."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:22:50 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>IRC_REQUISITIONS_B_</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"IRC_REQUISITIONS_B_","description":"Base table for Requisition details.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="ircrequisitionsb-11081.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="ircrequisitionsdn-8061.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">IRC_REQUISITIONS_B_<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="ircrequisitionsb-12012"></span><span id="OEDMHircrequisitionsb-12012" data-help-type="cloud-saas-docid"></span><span id="IRC_REQUISITIONS_B_" data-help-type="cloud-saas"></span><span class="chapterstart" id="ircrequisitionsb-12012">IRC_REQUISITIONS_B_</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Base table for Requisition details.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: IRC</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: Default</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircrequisitionsb-12012__entry__1">Name </th>
+                     <th class="entry" id="ircrequisitionsb-12012__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__1">
+                        <p class="p">IRC_REQUISITIONS_B_PK_</p>
+                     </td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__2">
+                        <p class="p">LAST_UPDATE_DATE, LAST_UPDATED_BY, REQUISITION_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircrequisitionsb-12012__entry__5">Name</th>
+                     <th class="entry" id="ircrequisitionsb-12012__entry__6">Datatype</th>
+                     <th class="entry" id="ircrequisitionsb-12012__entry__7">Length</th>
+                     <th class="entry" id="ircrequisitionsb-12012__entry__8">Precision</th>
+                     <th class="entry" id="ircrequisitionsb-12012__entry__9">Not-null</th>
+                     <th class="entry" id="ircrequisitionsb-12012__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">REQUISITION_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9">Yes</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Primary Key of the table. System generated.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">APPROVED_DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Approved date of the requisition</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">INT_FIRST_POSTED_DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">First Internal Posted Date of Requisition</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">FILLED_DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the date at which Job Requisition is Filled</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">SUSPENDED_DURATION</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Suspended duration of the requisition in seconds</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">EXT_FIRST_POSTED_DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">First External Posted Date of Requisition</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">REQ_SOURCE_TYPE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the source type of the Requisition.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">OBJECT_STATUS</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the status of the Object as a lookup code. The corresponding lookup type is ORA_IRC_OBJECT_STATUS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">REQUISITION_NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">240</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Unique readable number for the Requistion.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">REQ_USAGE_CODE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Whether this instance is an actual Requisition or a Requisition Template. Stores the Requisition usage type as a lookup code. The corresponding lookup type is ORA_IRC_REQUISITION_USAGE.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">RECRUITING_TYPE_CODE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the type of Recruiting as a lookup code. The corresponding lookup type is ORA_IRC_RECRUITING_TYPE. This colums accept NULL values.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">CURRENT_PHASE_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Foreign key to IRC_PHASES_B table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">CURRENT_STATE_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Foreign key to IRC_STATES_B table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">PROCESS_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Foreign Key to process table IRC_PROCESS_B : store the PROCESS_ID use to track the lifecycle of this Requisition.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">PROCESS_TEMPLATE_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Foreign Key to process table IRC_PROCESS_B : store the initial PROCESS_ID from which the proper PROCESS_ID of this requisition is an instance.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">HIRING_MANAGER_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the PERSON_ID of the hiring manager for this Requisition. Foreign key to PER_PERSONS table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">MANAGER_ASSIGNMENT_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the ASSIGNMENT_ID of the hiring manager's assignment for this Requisition. Foreign key to PER_ALL_ASSIGNMENTS_M table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">RECRUITER_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Foreign key to PER_PERSONS table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">RECRUITER_ASSIGNMENT_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the ASSIGNMENT_ID of the recruiter's assignment for this Requisition. Foreign key to PER_ALL_ASSIGNMENTS_M table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">REQUISITION_TEMPLATE_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the ID of the template associated to the requisition. Foreign key to IRC_REQUISITIONS_B table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">MANAGER_LEVEL</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the manager level as a lookup code. The corresponding lookup type is MANAGER_LEVEL.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">FULL_PART_TIME</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores whether the opening is for a full or part time job, as a lookup code. The corresponding lookup type is FULL_PART_TIME.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">WORKER_TYPE_CODE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the worker type as a lookup code. The corresponding lookup type is PER_PERIOD_TYPE.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">WORK_START_DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Work start date of the job.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">WORK_END_DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Work end date of the job.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">JOB_SHIFT_CODE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the job shift for this Requisition as a lookup code. The corresponding lookup type is ORA_IRC_JOB_SHIFT.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">JOB_TYPE_CODE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the job type for this Requisition as a lookup code. The corresponding lookup type is ORA_IRC_JOB_TYPE.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">STUDY_LEVEL_CODE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the study level for this Requisition as a lookup code. The corresponding lookup type is HRT_EDUCATION_LEVEL.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">INT_EMPLOYER_DESC_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the ID of the internal employer description of the Requisition. Foreign key to IRC_DESCRIPTIONS_B table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">EXT_EMPLOYER_DESC_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the ID of the external employer description of the Requisition. Foreign key to IRC_DESCRIPTIONS_B table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">INT_ORGANIZATION_DESC_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the ID of the internal organization description of the Requisition. Foreign key to IRC_DESCRIPTIONS_B table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">EXT_ORGANIZATION_DESC_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the ID of the external organization description of the Requisition. Foreign key to IRC_DESCRIPTIONS_B table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">JOB_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Foreign key to PER_JOBS_F table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">BUSINESS_UNIT_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Foreign key to HR_ALL_ORGANIZATION_UNITS_F table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">JOB_FAMILY_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Foreign key to PER_JOB_FAMILY_F</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">JOB_FUNCTION_CODE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the job function code for this Requisition as a lookup code. The corresponding lookup type is JOB_FUNCTION_CODE.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">GEOGRAPHY_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Foreign key to HZ_GEOGRAPHIES table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">GEOGRAPHY_NODE_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Foreign key to IRC_GEO_HIER_NODES table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">LOCATION_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the primary work location of the requisition. Foreign key to PER_LOCATIONS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ORGANIZATION_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Foreign key to HR_ALL_ORGANIZATION_UNITS_F table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">LEGAL_EMPLOYER_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Foreign key to HR_ALL_ORGANIZATION_UNITS_F table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">GRADE_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Foreign key to PER_GRADES_F table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">DEPARTMENT_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Foreign key to HR_ALL_ORGANIZATION_UNITS_F table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">JUSTIFICATION_CODE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the Justification for this Requisition as a lookup code. The corresponding lookup type is ORA_IRC_REQ_JUSTIFICATION.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">REGULAR_TEMPORARY</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores whether the opening is for a regular or temporary job, as a lookup code. The corresponding lookup type is REGULAR_TEMPORARY.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">NUMBER_TO_HIRE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">9</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the number of people to hire for this Requisition.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">UNLIMITED_HIRE_FLAG</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores whether this Requisition can hire unlimited number of people.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">HOT_JOB_FLAG</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9">Yes</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores whether this Requisition should be considerate as a Hot Job or not</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">WORKPLACE_TYPE_CODE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the Workplace type value for this Requisition, as a lookup code.The corresponding lookup type is ORA_IRC_WORKPLACE_TYPE.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">EXT_CONTACT_NAME</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">240</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the External Contact name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">EXT_CONTACT_EMAIL</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">240</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the External Contact email</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">INT_CONTACT_NAME</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">240</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the Internal contact name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">INT_CONTACT_EMAIL</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">240</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the Internal contact email</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">INT_PUBLISH_JOB_STATUS</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the Internal published job status</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">INT_PUBLISH_JOB_START_DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Internal published job start date.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">INT_PUBLISH_JOB_END_DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Internal published job end date.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">EXT_PUBLISH_JOB_STATUS</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the external published job status</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">EXT_PUBLISH_JOB_START_DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">External published job start date</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">EXT_PUBLISH_JOB_END_DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">External published job end date</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">BUDGET_CURRENCY_CODE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the currency code for the budget for this Requisition. Foreign key to FND_CURRENCIES table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">SOURCING_BUDGET</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the sourcing budget for this Requisition.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">TRAVEL_BUDGET</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the travel budget for this Requisition.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">RELOCATION_BUDGET</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the relocation budget allocated for this Requisition.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">EMPLOYEE_REFERRAL_BONUS</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the amount for employee referral bonus.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">MIN_SALARY</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the minimum salary for this Requisition.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">MAX_SALARY</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the maximum salary for this Requisition.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">SALARY_FREQUENCY_CODE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the salary frequency as a lookup code. The corresponding lookup type is CMP_SALARY_BASIS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">SALARY_CURRENCY_CODE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the salary currency information. Foreign key to FND_CURRENCIES table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">SALARY_PERIOD_CODE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the salary period as a lookup code. The corresponding lookup type is ORA_IRC_SALARY_PERIOD. This colums accept NULL values.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">PROFILE_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the corresponding job profile ID. Foreign key to HRT_PROFILES_B table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">DISPLAY_IN_ORG_CHART_FLAG</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores whether the requisition should appear in the Org Chart or not.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">SYNC_JOB_VALUES_FLAG</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Store the boolean to indicate if, for a particular template, the values from "Job" object should always be synched with template</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">COMMENTS</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">CLOB</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores comments about this requisition.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">REQ_LAST_MODIFIED_DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the last modified date of the Requisition. It should be considered the equivalent of last update.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">HIRED_COUNT</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">9</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the number of candidates hired on this Requisition.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">SUBS_PROCESS_TEMPLATE_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the ID of the process template that submissions on this requisition will follow.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">EXTERNAL_APPLY_FLOW_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Apply Flow used for external candidates applying on this requisition. Foreign key to IRC_APPLY_FLOWS_B table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">PIPELINE_REQUISITION_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the pipeline requisition the hiring requisition was created from Foreign key to IRC_REQUISITIONS_B</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">PIPELINE_REQUISITION_FLAG</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores whether the requisition is a pipeline requisition</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">APPLY_WHEN_NOT_POSTED_FLAG</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores whether the candidate can apply on a requisition when not posted.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">POSITION_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the corresponding position ID. Foreign key to HR_ALL_POSITIONS_F table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">AUTOMATIC_FILL_FLAG</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores whether the requisition can be auto-filled.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">EXTERNAL_DESCRIPTION_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the ID of the external description of the Requisition. Foreign key to IRC_DESCRIPTIONS_B table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">INTERNAL_DESCRIPTION_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the ID of the internal description of the Requisition. Foreign key to IRC_DESCRIPTIONS_B table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">REQ_USAGE_TYPE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Whether this instance is an actual Stand Alone, Job Based or Position Based requisition template. Stores the Requisition usage type as a lookup code. The corresponding lookup type is ORA_IRC_REQUISITION_USAGE_TYPE.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">OPEN_DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the date at which the job requisition was changed to Open phase.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">AUTO_OPEN_REQUISITION</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores whether the requisition can be auto posted.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">AUTO_UNPOST_REQUISITION</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores whether the requisition can be auto unposted.  The corresponding lookup type is ORA_IRC_REQ_AUTO_UNPOST.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">POSTING_EXPIRE_IN_DAYS</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the number of days after which the postings must expire.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">UNPOST_FORMULA_ID</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">References the formula used to unpost the requisition.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">TN_AGENCY_STATUS_CODE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Stores the Talent Network Agency Status code. The corresponding lookup type is ORA_IRC_AGENCY_REQUISITION_STATUS. This column accepts NULL values.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8">9</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">64</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">64</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9">Yes</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9">Yes</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">32</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_TIMESTAMP1</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_TIMESTAMP2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_TIMESTAMP3</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_TIMESTAMP4</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_TIMESTAMP5</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_TIMESTAMP6</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_TIMESTAMP7</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_TIMESTAMP8</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_TIMESTAMP9</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_TIMESTAMP10</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_DATE1</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_DATE2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_DATE3</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_DATE4</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_DATE5</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_DATE6</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_DATE7</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_DATE8</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_DATE9</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_DATE10</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">DATE</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER6</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER7</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER8</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER9</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER10</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER11</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER12</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER13</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER14</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER15</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER16</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER17</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER19</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_NUMBER20</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">NUMBER</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR1</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR3</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR4</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR5</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR6</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR7</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR8</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR9</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR10</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR11</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR12</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR13</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR14</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR15</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR16</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR17</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR18</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR19</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR20</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR21</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR22</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR23</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR24</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR25</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR26</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR27</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR28</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR29</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CHAR30</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">150</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Descriptive Flexfield: structure definition of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">AUDIT_ACTION_TYPE_</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">10</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Action Type - have values like INSERT, UPDATE and DELETE.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">AUDIT_CHANGE_BIT_MAP_</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">1000</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Used to store a bit map of 1s and 0s for each column in the table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__5">AUDIT_IMPERSONATOR_</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__7">64</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__8"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__9"></td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__10">Original Impersonator User.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="ircrequisitionsb-12012__entry__1037">Index</th>
+                     <th class="entry" id="ircrequisitionsb-12012__entry__1038">Uniqueness</th>
+                     <th class="entry" id="ircrequisitionsb-12012__entry__1039">Tablespace</th>
+                     <th class="entry" id="ircrequisitionsb-12012__entry__1040">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__1037">IRC_REQUISITIONS_BN1_</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__1038">Non Unique</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__1039">Default</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__1040">REQUISITION_ID, LAST_UPDATE_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__1037">IRC_REQUISITIONS_B_PK_</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__1038">Unique</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__1039">Default</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__1040">LAST_UPDATE_DATE, LAST_UPDATED_BY, REQUISITION_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__1037">IRC_REQUISITIONS_B_U1_</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__1038">Unique</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__1039">Default</td>
+                     <td class="entry" headers="ircrequisitionsb-12012__entry__1040">LAST_UPDATE_DATE, LAST_UPDATED_BY, REQ_USAGE_CODE, REQUISITION_NUMBER</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

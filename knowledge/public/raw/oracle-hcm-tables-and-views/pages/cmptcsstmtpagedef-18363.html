@@ -1,0 +1,769 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="cmptcsstmtfeedbacktl-14376.html" title="Previous" type="text/html"><link rel="next" href="cmptcsstmtpagedeftl-10810.html" title="Next" type="text/html"><meta name="description" content="Stores the following details for the category page, summary page and summary page section: description, page title, additional information, graph and the table column details. For item page the table column details are stored with the item_detail_flag set to Y with the cat_id as the parent category id. For Summary page sections the cat_type_cd is set to MNTRY_SECT or NNMNTRY_SECT and SMRY to Summary page details. For Categories the Cat_Type_cd is set to the category type and the cat_id indicates the category id."><meta property="og:description" content="Stores the following details for the category page, summary page and summary page section: description, page title, additional information, graph and the table column details. For item page the table column details are stored with the item_detail_flag set to Y with the cat_id as the parent category id. For Summary page sections the cat_type_cd is set to MNTRY_SECT or NNMNTRY_SECT and SMRY to Summary page details. For Categories the Cat_Type_cd is set to the category type and the cat_id indicates the category id."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:17:12 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>CMP_TCS_STMT_PAGE_DEF</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"CMP_TCS_STMT_PAGE_DEF","description":"Stores the following details for the category page, summary page and summary page section: description, page title, additional information, graph and the table column details. For item page the table column details are stored with the item_detail_flag set to Y with the cat_id as the parent category id. For Summary page sections the cat_type_cd is set to MNTRY_SECT or NNMNTRY_SECT and SMRY to Summary page details. For Categories the Cat_Type_cd is set to the category type and the cat_id indicates the category id.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="cmptcsstmtfeedbacktl-14376.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="cmptcsstmtpagedeftl-10810.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">CMP_TCS_STMT_PAGE_DEF<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="cmptcsstmtpagedef-18363"></span><span id="OEDMHcmptcsstmtpagedef-18363" data-help-type="cloud-saas-docid"></span><span id="CMP_TCS_STMT_PAGE_DEF" data-help-type="cloud-saas"></span><span class="chapterstart" id="cmptcsstmtpagedef-18363">CMP_TCS_STMT_PAGE_DEF</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Stores the following details for the category page, summary page and summary page section: description, page title, additional information, graph and the table column details.
+For item page the table column details are stored with the item_detail_flag set to Y with the cat_id as the parent category id.
+For Summary page sections the cat_type_cd is set to MNTRY_SECT or NNMNTRY_SECT and SMRY to Summary page details.
+For Categories the Cat_Type_cd is set to the category type and the cat_id indicates the category id.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: CMP</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: FUSION_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmptcsstmtpagedef-18363__entry__1">Name </th>
+                     <th class="entry" id="cmptcsstmtpagedef-18363__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__1">
+                        <p class="p">CMP_TCS_STMT_PAGE_DEF_PK</p>
+                     </td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__2">
+                        <p class="p">STMT_PAGE_DEF_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmptcsstmtpagedef-18363__entry__5">Name</th>
+                     <th class="entry" id="cmptcsstmtpagedef-18363__entry__6">Datatype</th>
+                     <th class="entry" id="cmptcsstmtpagedef-18363__entry__7">Length</th>
+                     <th class="entry" id="cmptcsstmtpagedef-18363__entry__8">Precision</th>
+                     <th class="entry" id="cmptcsstmtpagedef-18363__entry__9">Not-null</th>
+                     <th class="entry" id="cmptcsstmtpagedef-18363__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">STMT_PAGE_DEF_ID</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">STMT_PAGE_DEF_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">HIDE_CALC_STOCK_BTN_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Option to hide Calculate Stock Value button in Stock History category</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">STMT_PERD_ID</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">STMT_PERD_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">PERD_RUN_ID</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">PERD_RUN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">CAT_ID</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">CAT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">CAT_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">CAT_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">CONTRIBUTIONS_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">CONTRIBUTIONS_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">NNMNTRY_UOM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">NNMNTRY_UOM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">HIDE_DESC_TXT_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">HIDE_DESC_TXT_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">DESC_TXT_ORDR_NUM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">DESC_TXT_ORDR_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">HIDE_ADDL_INFO_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">HIDE_ADDL_INFO_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">CHART1_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">CHART1_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">CHART2_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">CHART2_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">HIDE_CHART_RN_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">HIDE_CHART_RN_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">CHART_RN_ORDR_NUM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">CHART_RN_ORDR_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">HIDE_TABLE_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Flag to determine whether Details table should be displayed ina category page or not</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">TABLE_ORDR_NUM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">TABLE_ORDR_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">DISPLAY_NAME_ORDR_NUM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">DISPLAY_NAME_ORDR_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">DESC_COLUMN_HIDE_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">DESC_COLUMN_HIDE_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">DESC_COLUMN_ORDR_NUM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">DESC_COLUMN_ORDR_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">DATE_COLUMN_ORDR_NUM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">DATE_COLUMN_ORDR_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">JOB_COLUMN_ORDR_NUM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">JOB_COLUMN_ORDR_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN1_COLUMN_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN1_COLUMN_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN1_DATA_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN1_DATA_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN1_CONTRBR_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN1_CONTRBR_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN1_HIDE_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN1_HIDE_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN1_ORDR_NUM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN1_ORDR_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN2_COLUMN_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN2_COLUMN_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN2_DATA_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN2_DATA_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN2_CONTRBR_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN2_CONTRBR_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN2_HIDE_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN2_HIDE_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN2_ORDR_NUM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN2_ORDR_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN3_COLUMN_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN3_COLUMN_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN3_DATA_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN3_DATA_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN3_CONTRBR_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN3_CONTRBR_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN3_HIDE_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN3_HIDE_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN3_ORDR_NUM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN3_ORDR_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN4_COLUMN_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN4_COLUMN_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN4_DATA_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN4_DATA_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN4_CONTRBR_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN4_CONTRBR_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN4_HIDE_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN4_HIDE_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN4_ORDR_NUM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN4_ORDR_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN5_COLUMN_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN5_COLUMN_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN5_DATA_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN5_DATA_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN5_CONTRBR_TYPE_CD</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN5_CONTRBR_TYPE_CD</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN5_HIDE_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN5_HIDE_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN5_ORDR_NUM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN5_ORDR_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">HIDE_SMRY_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">HIDE_SMRY_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">MNTRY_SECT_ORDR_NUM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">MNTRY_SECT_ORDR_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">NNMNTRY_SECT_ORDR_NUM</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">NNMNTRY_SECT_ORDR_NUM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">BUSINESS_GROUP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">REQUEST_ID</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8">18</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Enterprise Service Scheduler: indicates the request ID of the job that created or last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">JOB_DEFINITION_NAME</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">100</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Enterprise Service Scheduler: indicates the name of the job that created or last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">JOB_DEFINITION_PACKAGE</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">900</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Enterprise Service Scheduler: indicates the package name of the job that created or last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">64</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">64</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9">Yes</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">32</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">LEVEL_OF_DETAIL</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">LEVEL_OF_DETAIL</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">SUBCAT_IN_ROW_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">SUBCAT_IN_ROW_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN1_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN1_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN1_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN1_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN2_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN2_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN2_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN2_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN3_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN3_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN3_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN3_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN4_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN4_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN4_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN4_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN5_IN_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN5_IN_CHART1_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">COLUMN5_IN_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">COLUMN5_IN_CHART2_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">PDF_LOCAL_CURR_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Stores if the local currency is selected for PDF generation for this statement.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">PDF_LOCAL_CURR_AVLBL</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Stores who can view the PDF statement for the local currency.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">PDF_OTHER_CURR_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Stores if the other currency is selected for PDF generation for this statement.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">PDF_OTHER_CURR_CODE</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Stores the value of the other currency code.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">PDF_OTHER_CURR_AVLBL</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">30</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Stores who can view the PDF statement for the other  currency.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">HIDE_PDF_ITEM_DETAILS_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Runtime value to check the display configuration of PDF line item details section</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">HIDE_OL_ITEM_DETAILS_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Determines if the details in Online needs to be displayed</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">VALID_CHART1_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Runtime value to find if graph 1 should be displayed for generated statement.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">VALID_CHART2_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Runtime value to find if graph 2 should be displayed for generated statement.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__5">DESC_STATIC_ITEM_FLAG</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__7">1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__8"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__9"></td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__10">Static Items are added in the Description</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmptcsstmtpagedef-18363__entry__497">Index</th>
+                     <th class="entry" id="cmptcsstmtpagedef-18363__entry__498">Uniqueness</th>
+                     <th class="entry" id="cmptcsstmtpagedef-18363__entry__499">Tablespace</th>
+                     <th class="entry" id="cmptcsstmtpagedef-18363__entry__500">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__497">CMP_TCS_STMT_PAGE_DEF_N1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__498">Non Unique</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__499">Default</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__500">PERD_RUN_ID, CAT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__497">CMP_TCS_STMT_PAGE_DEF_N2</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__498">Non Unique</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__499">Default</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__500">STMT_PAGE_DEF_ID, BUSINESS_GROUP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__497">CMP_TCS_STMT_PAGE_DEF_UK1</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__498">Unique</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__499">Default</td>
+                     <td class="entry" headers="cmptcsstmtpagedef-18363__entry__500">STMT_PAGE_DEF_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

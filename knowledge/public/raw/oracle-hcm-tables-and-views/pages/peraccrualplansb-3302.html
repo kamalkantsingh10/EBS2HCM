@@ -1,0 +1,1131 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="peraccrualcalcrules-19720.html" title="Previous" type="text/html"><link rel="next" href="peraccrualplanstl-13560.html" title="Next" type="text/html"><meta name="description" content="The base table used to store PTO accrual plan definitions, (Paid time off)."><meta property="og:description" content="The base table used to store PTO accrual plan definitions, (Paid time off)."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:22:08 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>PER_ACCRUAL_PLANS_B</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PER_ACCRUAL_PLANS_B","description":"The base table used to store PTO accrual plan definitions, (Paid time off).","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="peraccrualcalcrules-19720.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="peraccrualplanstl-13560.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">PER_ACCRUAL_PLANS_B<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="peraccrualplansb-3302"></span><span id="OEDMHperaccrualplansb-3302" data-help-type="cloud-saas-docid"></span><span id="PER_ACCRUAL_PLANS_B" data-help-type="cloud-saas"></span><span class="chapterstart" id="peraccrualplansb-3302">PER_ACCRUAL_PLANS_B</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">The base table used to store PTO accrual plan definitions, (Paid time off).</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: PER</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: FUSION_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="peraccrualplansb-3302__entry__1">Name </th>
+                     <th class="entry" id="peraccrualplansb-3302__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__1">
+                        <p class="p">PER_ACCRUAL_PLANS_B_PK</p>
+                     </td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__2">
+                        <p class="p">ACCRUAL_PLAN_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="peraccrualplansb-3302__entry__5">Name</th>
+                     <th class="entry" id="peraccrualplansb-3302__entry__6">Datatype</th>
+                     <th class="entry" id="peraccrualplansb-3302__entry__7">Length</th>
+                     <th class="entry" id="peraccrualplansb-3302__entry__8">Precision</th>
+                     <th class="entry" id="peraccrualplansb-3302__entry__9">Not-null</th>
+                     <th class="entry" id="peraccrualplansb-3302__entry__10">Comments</th>
+                     <th class="entry" id="peraccrualplansb-3302__entry__11">Flexfield-mapping</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_PLAN_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">System generated primary key column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ENTERPRISE_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Identify the ENTERPRISE  to which the plan belongs.  
+Foreign key to PER_ENTERPRISES.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">LEGISLATIVE_DATA_GROUP_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Identify the LDG to which the plan belongs.  Foreign key to PER_LEGISLATIVE_DATA_GROUPS.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">LEGISLATION_CODE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Identify the Legislation code (of the LDG) to which the plan belongs. Foreign key to PER_LEGISLATIVE_DATA_GROUPS.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_CATEGORY</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Indicates whether a plan is Sickness or Vacation.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_START_RULE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Indicates accrual start rule.  This can be hire date, beginning of year, or six months after hire.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_UNITS</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Indicates whether the accrual units are hours or days.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_ELEMENT_TYPE_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Foreign key to PAY_ELEMENT_TYPES.  Identifies the element that is used to enroll employees in the accrual plan.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">CO_INPUT_VALUE_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Identifies the input value that is used to record carryover entitlement from one period to the next.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">CO_DATE_INPUT_VALUE_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Foreign key to PAY_INPUT_VALUES_F. Identifies the element and input value which stores the date when carried over time becomes effective.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">CO_EXP_DATE_INPUT_VALUE_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Foreign key to PAY_INPUT_VALUES_F. Identifies the element and input value which stores the date when carried over time expires.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">RESIDUAL_INPUT_VALUE_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Identifies the element and input value that is used to record residual leave at the end of a period.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">RESIDUAL_DATE_INPUT_VALUE_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Foreign key to PAY_INPUT_VALUES_F. Identifies the element and input value which stores the date when residual time becomes effective.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">TAGGING_ELEMENT_TYPE_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Foreign key to PAY_ELEMENT_TYPES.  Identifies the element that is used to flag retrospective net calculation rule element entries.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_DEFINED_BALANCE_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Foreign key to PAY_DEFINED_BALANCES. Identifies the defined balance used to store Accruals.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_BALANCE_ELEMENT_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Foreign key to PAY_ELEMENT_TYPES.  Identifies the element that is used to manage the maintenance of an accrual payroll balance.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">LIABILITY_DEFINED_BALANCE_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Foreign key to PAY_DEFINED_BALANCES. Identifies the defined liability amount for the stored Accruals   .</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">LIABILITY_BALANCE_ELEMENT_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Foreign key to PAY_ELEMENT_TYPES.  Identifies the element that is used to manage the maintenance of an liability balance    .</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_TERM_TYPE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Indicates the type of the accrual term . Typical values are 'simple' ,'Rolling','Hire Date Anniversary'.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_TERM_LENGTH</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">5</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Indicates the accrual term length , for example '1 year'.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_TERM_LENGTH_UOM</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Indicates the accrual term length , for example '1 year'.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_FREQUENCY_TYPE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Indicates the accrual period type . Typical values are 'Standard' ,'Payroll' .</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_FREQUENCY_LENGTH</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">5</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Indicates the accrual period length , for example '1 month'.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_FREQUENCY_LENGTH_UOM</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Indicates the accrual period length , for example '1 month'.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_TERM_START</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Start date of the accrual term . Only required in case of 'Simple' accrual term.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_TERM_END</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">End date of the accrual term . Only required in case of 'Simple' accrual term.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">CO_EXPIRY_LENGTH</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">5</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Expiry length (date) of the carry over entitlement , for example "6 months".</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">CO_EXPIRY_LENGTH_UOM</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Expiry length (date) unit of measure of the carry over entitlement.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INELIGIBLE_PERIOD_LENGTH</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">5</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">User defined period of ineligibility, in conjunction with the ineligible period uom.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INELIGIBLE_PERIOD_LENGTH_UOM</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Period uom for the INELIGIBLE_PERIOD_LENGTH, for example, weeks or months.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_FORMULA_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Foreign key to FF_FORMULAS_F. Identifies the formula used to calculate accrued time.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">CO_FORMULA_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Foreign key to FF_FORMULAS_F. Identifies the formula to be used to calculate values for the PTO carryover process.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">PAYROLL_FORMULA_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Foreign key to FF_FORMULAS_F. Identifies the formula specified in run result rules used by payroll processing.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INELIGIBILITY_FORMULA_ID</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Foreign key to FF_FORMULAS_F. Identifies the formula used to calculate whether an employee is eligible to accrue time.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_BAND_GROUP</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Accrual Plan's Band group</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">ACCRUAL_BAND_RANGE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Accrual Plan's Band Range</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_CATEGORY</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION1</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION3</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION4</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION5</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION6</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION7</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION8</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION9</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION10</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION11</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION12</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION13</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION14</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION15</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION16</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION17</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION19</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer  descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION20</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION21</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION22</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION23</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION24</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION25</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION26</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION27</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION28</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION29</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION30</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">150</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Standard developer descriptive flexfield column.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER1</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER3</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER4</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER5</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER6</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER7</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER8</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER9</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER10</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER11</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER12</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER13</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER14</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER15</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER16</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER17</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER18</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER19</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_NUMBER20</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE1</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE3</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE4</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE5</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE6</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE7</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE8</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE9</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE10</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE11</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE12</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE13</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE14</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">INFORMATION_DATE15</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Descriptive Flexfield: segment of the descriptive flexfield.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11">Legislative Accrual Plan Attributes (PER_ACCRUAL_PLAN_LEG_DDF)</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">64</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Who column: indicates the user who created the row.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">64</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Who column: indicates the user who last updated the row.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7">32</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__6">NUMBER</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__7"></td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__8">9</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__9">Yes</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__11"></td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="peraccrualplansb-3302__entry__768">Table</th>
+                     <th class="entry" id="peraccrualplansb-3302__entry__769">Foreign Table</th>
+                     <th class="entry" id="peraccrualplansb-3302__entry__770">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__768">per_accrual_calc_rules</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__769">per_accrual_plans_b</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__770">ACCRUAL_PLAN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__768">per_accrual_bands</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__769">per_accrual_plans_b</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__770">ACCRUAL_PLAN_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="peraccrualplansb-3302__entry__777">Index</th>
+                     <th class="entry" id="peraccrualplansb-3302__entry__778">Uniqueness</th>
+                     <th class="entry" id="peraccrualplansb-3302__entry__779">Tablespace</th>
+                     <th class="entry" id="peraccrualplansb-3302__entry__780">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__777">PER_ACCRUAL_PLANS_B_N1</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__778">Non Unique</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__779">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__780">ACCRUAL_ELEMENT_TYPE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__777">PER_ACCRUAL_PLANS_B_N2</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__778">Non Unique</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__779">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__780">CO_INPUT_VALUE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__777">PER_ACCRUAL_PLANS_B_N3</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__778">Non Unique</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__779">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__780">RESIDUAL_INPUT_VALUE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__777">PER_ACCRUAL_PLANS_B_N4</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__778">Non Unique</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__779">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__780">LEGISLATIVE_DATA_GROUP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__777">PER_ACCRUAL_PLANS_B_N5</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__778">Non Unique</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__779">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__780">LAST_UPDATE_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="peraccrualplansb-3302__entry__777">PER_ACCRUAL_PLANS_B_PK</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__778">Unique</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__779">FUSION_TS_TX_DATA</td>
+                     <td class="entry" headers="peraccrualplansb-3302__entry__780">ACCRUAL_PLAN_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

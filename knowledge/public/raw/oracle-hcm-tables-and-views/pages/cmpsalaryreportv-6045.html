@@ -1,0 +1,205 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="cmpsalaryhistoryv-8932.html" title="Previous" type="text/html"><link rel="next" href="cmpsalarysecuredlistv-5286.html" title="Next" type="text/html"><meta name="description" content><meta property="og:description" content><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:13:04 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>CMP_SALARY_REPORT_V</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"CMP_SALARY_REPORT_V","description":"","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="cmpsalaryhistoryv-8932.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="cmpsalarysecuredlistv-5286.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">CMP_SALARY_REPORT_V<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="cmpsalaryreportv-6045"></span><span id="OEDMHcmpsalaryreportv-6045" data-help-type="cloud-saas-docid"></span><span id="CMP_SALARY_REPORT_V" data-help-type="cloud-saas"></span><span class="chapterstart" id="cmpsalaryreportv-6045">CMP_SALARY_REPORT_V</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p"></p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: CMP</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: VIEW</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"></section>
+      <section class="section"></section>
+      <section class="section"><h2 class="title sectiontitle">Query</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Query"><colgroup><col style="width:100%"></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry colsep-0 rowsep-0" id="cmpsalaryreportv-6045__entry__1">SQL_Statement</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row rowsep-0">
+                     <td class="entry colsep-0 rowsep-0" headers="cmpsalaryreportv-6045__entry__1">
+                        <p class="p">SELECT</p>
+                        <p class="p">psa.salary_id,</p>
+                        <p class="p">psa.assignment_id,</p>
+                        <p class="p">psa.element_entry_id,</p>
+                        <p class="p">asg.person_id,</p>
+                        <p class="p">psa.date_from,</p>
+                        <p class="p">psa.date_to,</p>
+                        <p class="p">psa.next_sal_review_date,</p>
+                        <p class="p">psa.salary_amount,</p>
+                        <p class="p">psa.fte_value,</p>
+                        <p class="p">cmp_salary_entry_api.get_salary_chg_percent(psa.salary_id,psa.date_from) last_change_percent,</p>
+                        <p class="p">cmp_salary_entry_api.get_annualized_salary(psa.assignment_id, psa.date_from, 0) as annual_salary,</p>
+                        <p class="p">cmp_salary_entry_api.get_annualized_ft_salary(psa.assignment_id, psa.date_from, 0) as annual_ft_salary,</p>
+                        <p class="p">psa.currency_code,</p>
+                        <p class="p">psa.salary_frequency,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_quintile(asg.grade_id,psa.salary_id, psa.assignment_id,decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from) ,psa.date_to),psa.fte_value) as quintile,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_quartile(asg.grade_id,psa.salary_id, psa.assignment_id,decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from) ,psa.date_to),psa.fte_value) as quartile,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_comparatio(asg.grade_id,psa.salary_id, psa.assignment_id,decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from) ,psa.date_to),psa.fte_value) as comparatio,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_range_position(asg.grade_id,psa.salary_id, psa.assignment_id,decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from) ,psa.date_to),psa.fte_value) as range_position,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_grade_min(asg.grade_id,psa.salary_id, psa.assignment_id,decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from) ,psa.date_to),psa.fte_value) as grade_min,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_grade_mid(asg.grade_id,psa.salary_id, psa.assignment_id,decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from) ,psa.date_to),psa.fte_value) as grade_mid,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_grade_max(asg.grade_id,psa.salary_id, psa.assignment_id,decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from) ,psa.date_to),psa.fte_value) as grade_max,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_zone_name(psa.assignment_id, decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from) ,psa.date_to), psa.range_diff_id) as zone_name,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_zone_type_name(psa.assignment_id, decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from) ,psa.date_to), psa.range_diff_id ) as zone_type_name,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_zone_id(psa.assignment_id, decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from) ,psa.date_to), psa.range_diff_id) as zone_id,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_zone_type_id(psa.assignment_id, decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from) ,psa.date_to), psa.range_diff_id ) as zone_type_id,</p>
+                        <p class="p">psa.salary_basis_code,</p>
+                        <p class="p">psa.salary_basis_id,</p>
+                        <p class="p">psa.display_name as salary_basis_name,</p>
+                        <p class="p">psa.action_id,</p>
+                        <p class="p">psa.action_name,</p>
+                        <p class="p">psa.action_reason_id,</p>
+                        <p class="p">psa.action_reason,</p>
+                        <p class="p">asg.job_id,</p>
+                        <p class="p">asg.location_id,</p>
+                        <p class="p">asg.business_unit_id,</p>
+                        <p class="p">asg.grade_id,</p>
+                        <p class="p">asg.grade_code,</p>
+                        <p class="p">asg.grade_name,</p>
+                        <p class="p">asg.assigment_start_date,</p>
+                        <p class="p">asg.assigment_end_date,</p>
+                        <p class="p">asg.assignment_number,</p>
+                        <p class="p">psa.range_diff_id,</p>
+                        <p class="p">psa.salary_amount_scale,</p>
+                        <p class="p">psa.last_updated_by,</p>
+                        <p class="p">psa.creation_date,</p>
+                        <p class="p">psa.last_update_date,</p>
+                        <p class="p">psa.last_update_login,</p>
+                        <p class="p">psa.object_version_number,</p>
+                        <p class="p">psa.business_group_id,</p>
+                        <p class="p">prt.rate_id grade_rate_id,</p>
+                        <p class="p">prt.NAME grade_rate_name,</p>
+                        <p class="p">prt.ANNUALIZATION_FACTOR grade_rate_ann_factor,</p>
+                        <p class="p">prt.RATE_TYPE grade_rate_type,</p>
+                        <p class="p">prt.RATE_OBJECT_TYPE grade_rate_obj_type,</p>
+                        <p class="p">prt.RATE_FREQUENCY grade_rate_frequency,</p>
+                        <p class="p">decode(psa.SALARY_BASIS_CODE,'PERIOD',upper(cmp_ff_dbi_pkg.get_payroll_freq_code(psa.ASSIGNMENT_ID, greatest(psa.date_from,least(trunc(sysdate),psa.date_to)))) , null) payroll_frequency_code,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_payroll_factor( psa.ASSIGNMENT_ID, psa.SALARY_BASIS_ID , decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from) ,psa.date_to)) payroll_annual_factor,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_previous_sal(psa.ASSIGNMENT_ID,psa.DATE_FROM) Prev_Amt,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_salary_adjustment_amount(psa.SALARY_ID,psa.DATE_FROM) Salary_Change_Amt,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_prev_sal_basis_id(psa.ASSIGNMENT_ID,psa.DATE_FROM) prev_salary_basis,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_prev_curr_code(psa.ASSIGNMENT_ID,psa.DATE_FROM) prev_curr_code,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_percentile_value_fuse(psa.ASSIGNMENT_ID,psa.SALARY_BASIS_ID,psa.SALARY_AMOUNT,prt.RATE_ID,asg.GRADE_ID,prt.ANNUALIZATION_FACTOR,decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from) ,psa.date_to)) percentile,</p>
+                        <p class="p">cmp_ff_dbi_pkg.get_range_differential_factor(psa.SALARY_ID,decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from) ,psa.date_to)) RANGE_DIFF_FACTOR,</p>
+                        <p class="p">psa.action_occurrence_id,</p>
+                        <p class="p">psa.element_type_id</p>
+                        <p class="p">FROM</p>
+                        <p class="p">(SELECT csa.salary_id,</p>
+                        <p class="p">csa.element_entry_id,</p>
+                        <p class="p">csa.assignment_id,</p>
+                        <p class="p">csa.date_from,</p>
+                        <p class="p">csa.date_to,</p>
+                        <p class="p">csa.next_sal_review_date,</p>
+                        <p class="p">csa.salary_amount,</p>
+                        <p class="p">NVL (fte.value, 1) fte_value,</p>
+                        <p class="p">ele.input_currency_code as currency_code,</p>
+                        <p class="p">csb.salary_basis_code,</p>
+                        <p class="p">hlk.meaning as salary_frequency,</p>
+                        <p class="p">csb.grade_rate_id,</p>
+                        <p class="p">csa.action_occurrence_id,</p>
+                        <p class="p">csa.action_id,</p>
+                        <p class="p">act.action_name,</p>
+                        <p class="p">csa.action_reason_id,</p>
+                        <p class="p">rea.action_reason,</p>
+                        <p class="p">csb.range_diff_id,</p>
+                        <p class="p">NVL(csb.amount_decimal_precision,2) AS salary_amount_scale,</p>
+                        <p class="p">csa.created_by,</p>
+                        <p class="p">csa.last_updated_by,</p>
+                        <p class="p">csa.creation_date,</p>
+                        <p class="p">csa.last_update_date,</p>
+                        <p class="p">csa.last_update_login,</p>
+                        <p class="p">csa.object_version_number,</p>
+                        <p class="p">csb.display_name,</p>
+                        <p class="p">csb.salary_basis_id,</p>
+                        <p class="p">csb.business_group_id,</p>
+                        <p class="p">csb.element_type_id</p>
+                        <p class="p">FROM cmp_salary csa,</p>
+                        <p class="p">cmp_salary_bases_vl csb,</p>
+                        <p class="p">pay_element_types_vl ele,</p>
+                        <p class="p">hcm_lookups hlk,</p>
+                        <p class="p">per_assign_work_measures_f fte,</p>
+                        <p class="p">per_actions_vl act,</p>
+                        <p class="p">per_action_reasons_vl rea</p>
+                        <p class="p">WHERE csa.salary_basis_id = csb.salary_basis_id</p>
+                        <p class="p">AND act.action_id(+) = csa.action_id</p>
+                        <p class="p">AND rea.action_reason_id(+) = csa.action_reason_id</p>
+                        <p class="p">AND csa.business_group_id = csb.business_group_id</p>
+                        <p class="p">AND hlk.lookup_code = csb.salary_basis_code</p>
+                        <p class="p">AND hlk.lookup_type = 'CMP_SALARY_BASIS'</p>
+                        <p class="p">AND csb.element_type_id = ele.element_type_id</p>
+                        <p class="p">AND csa.date_from BETWEEN ele.effective_start_date AND ele.effective_end_date</p>
+                        <p class="p">AND fte.assignment_id(+) = csa.assignment_id</p>
+                        <p class="p">AND fte.unit(+) = 'FTE'</p>
+                        <p class="p">AND decode (csa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),csa.date_from),csa.date_to) BETWEEN fte.effective_start_date(+) AND fte.effective_end_date(+)</p>
+                        <p class="p">) psa,</p>
+                        <p class="p">(SELECT asg.assignment_id,</p>
+                        <p class="p">asg.person_id,</p>
+                        <p class="p">asg.job_id,</p>
+                        <p class="p">asg.location_id,</p>
+                        <p class="p">asg.business_unit_id,</p>
+                        <p class="p">grd.grade_id,</p>
+                        <p class="p">grd.grade_code,</p>
+                        <p class="p">grd.name AS grade_name,</p>
+                        <p class="p">asg.assignment_number,</p>
+                        <p class="p">asg.effective_start_date AS assigment_start_date,</p>
+                        <p class="p">asg.effective_end_date AS assigment_end_date</p>
+                        <p class="p">FROM per_all_assignments_m asg,</p>
+                        <p class="p">per_grades_f_vl grd</p>
+                        <p class="p">WHERE asg.effective_latest_change = 'Y'</p>
+                        <p class="p">AND grd.grade_id(+) = asg.grade_id</p>
+                        <p class="p">AND asg.effective_start_date BETWEEN grd.effective_start_date(+) AND grd.effective_end_date(+)</p>
+                        <p class="p">) asg,</p>
+                        <p class="p">per_rates_f_vl prt</p>
+                        <p class="p">WHERE psa.assignment_id = asg.assignment_id</p>
+                        <p class="p">AND psa.grade_rate_id = prt.rate_id(+)</p>
+                        <p class="p">AND decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from),psa.date_to) BETWEEN asg.assigment_start_date AND asg.assigment_end_date</p>
+                        <p class="p">AND decode (psa.date_to,to_date('31/12/4712','DD/MM/YYYY'),greatest(trunc(sysdate),psa.date_from),psa.date_to) BETWEEN prt.effective_start_date(+) AND prt.effective_end_date(+)</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

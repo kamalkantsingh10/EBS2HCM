@@ -1,0 +1,882 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="cmpsalarycomptsbackup-16885.html" title="Previous" type="text/html"><link rel="next" href="cmpsalarypaycomponents-9197.html" title="Next" type="text/html"><meta name="description" content="Salary Export table holds details of salary data bases on the parameters the user entered on the salary export page. The data is stored here for use when exporting to excel. After a set time the data will be purged."><meta property="og:description" content="Salary Export table holds details of salary data bases on the parameters the user entered on the salary export page. The data is stored here for use when exporting to excel. After a set time the data will be purged."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:08:35 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>CMP_SALARY_EXPORT</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"CMP_SALARY_EXPORT","description":"Salary Export table holds details of salary data bases on the parameters the user entered on the salary export page. The data is stored here for use when exporting to excel. After a set time the data will be purged.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="cmpsalarycomptsbackup-16885.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="cmpsalarypaycomponents-9197.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">CMP_SALARY_EXPORT<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="cmpsalaryexport-21982"></span><span id="OEDMHcmpsalaryexport-21982" data-help-type="cloud-saas-docid"></span><span id="CMP_SALARY_EXPORT" data-help-type="cloud-saas"></span><span class="chapterstart" id="cmpsalaryexport-21982">CMP_SALARY_EXPORT</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Salary Export table holds details of salary data bases on the parameters the user entered on the salary export page.  The data is stored here for use when exporting to excel.  After a set time the data will be purged.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: CMP</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: Default</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpsalaryexport-21982__entry__1">Name </th>
+                     <th class="entry" id="cmpsalaryexport-21982__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__1">
+                        <p class="p">CMP_SALARY_EXPORT_PK</p>
+                     </td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__2">
+                        <p class="p">SALARY_EXPORT_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpsalaryexport-21982__entry__5">Name</th>
+                     <th class="entry" id="cmpsalaryexport-21982__entry__6">Datatype</th>
+                     <th class="entry" id="cmpsalaryexport-21982__entry__7">Length</th>
+                     <th class="entry" id="cmpsalaryexport-21982__entry__8">Precision</th>
+                     <th class="entry" id="cmpsalaryexport-21982__entry__9">Not-null</th>
+                     <th class="entry" id="cmpsalaryexport-21982__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_EXPORT_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Table key</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">BATCH_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Batch id of the run</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">BATCH_CREATION_DATE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Batch Creattion Date</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Salary Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">ASSIGNMENT_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Assignment Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">ASSIGNMENT_NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">50</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Assignment Number</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Business Group Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">WORKER_NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">30</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Worker Number</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">PERSON_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Person Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">PERSON_NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">30</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Person Number</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">BUSINESS_UNIT_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Business Unit Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">BUSINESS_UNIT_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Business Unit Name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_AMOUNT</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Salary Amount</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">ANNUALIZED_SALARY</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Annualized Salary</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">CURRENCY_CODE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">30</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Code</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_START_DATE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Sal Change Date</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_END_DATE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Sal End date</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">FTE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Fte</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">REVIEW_DATE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Review Date</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">LATEST_HIRE_DATE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">DATE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Hire date</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_BASIS_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Sal basis id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_BASIS_CODE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">30</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Sal basis code</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">RATE_MIN</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Min rate</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">RATE_MID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Mid rate</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">RATE_MAX</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Max Rate</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">RATE_ANNUALIZATION_FACTOR</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Rate Ann factor</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_ANNUALIZATION_FACTOR</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Sal Ann factor</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_BASIS_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Sal Basis name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_BASIS_FREQUENCY</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">80</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Frequency</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">LEGAL_ENTITY_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Entity Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">LEGAL_EMPLOYER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Employer</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">DEPARTMENT_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Dept Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">DEPARTMENT_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Dept. name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">POSITION_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Position Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">POSITION_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Position Name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">POSITION_CODE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">30</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Position Code</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">EMP_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Employee Name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">MGR_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Manager Name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">JOB_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Job Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">JOB_CODE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">30</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Job Code</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">JOB_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Job Name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">JOB_FAMILY_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Job Family Name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">GRADE_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Grade Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">GRADE_CODE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">30</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Grade Code</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">GRADE_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Grade Name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">LOCATION_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Location Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">LOCATION_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">240</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Location Name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">ZONE_TYPE_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Zone Type Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">ZONE_TYPE_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">4000</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Zone Type Name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">ZONE_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Zone Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">ZONE_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">4000</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Zone Name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">EXCHANGE_RATE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Exchange Rate</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">RANGE_POSITION</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Range Pos</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPA_RATIO</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Compa ratio</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">QUARTILE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">30</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Quartile</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">EMAIL_ADDRESS</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">150</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Email</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">EMPLOYMENT_CATEGORY</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">80</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Emp Cat</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">ACTION_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Action Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">ACTION_REASON_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Action Reason Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">ASSIGNMENT_STATUS</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">80</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Assgn Status</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">ASSIGNMENT_STATUS_TYPE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">30</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Assng Status Type</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">YEARS_IN_GRADE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">years in grade</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_COMPONENT1_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Sal Comp 1</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT1_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 1 name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT1_AMOUNT</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 1 amount</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT1_REASON_CODE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">30</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 1 reason code</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_COMPONENT2_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 2</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT2_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 2 name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT2_AMOUNT</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 2 amount</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT2_REASON_CODE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">30</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 2 reason</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_COMPONENT3_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 3 id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT3_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 3 name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT3_AMOUNT</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 3 amount</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT3_REASON_CODE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">30</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 3 reason</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_COMPONENT4_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 4 id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT4_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 4 name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT4_AMOUNT</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 4 amount</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT4_REASON_CODE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">30</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 4 reason</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">SALARY_COMPONENT5_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 5 id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT5_NAME</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">300</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 5 name</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT5_AMOUNT</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 5 amount</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENT5_REASON_CODE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">30</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">comp 5 reason</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">COMPONENTS_ENABLED</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">5</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">enabled</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">READ_ONLY_FORMAT</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">5</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">read only</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">IMPORT_ENABLED</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">5</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">import enabled</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">ELEMENT_TYPE_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Element Type</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">PRIMARY_EMAIL_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Email Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">JOB_FAMILY_ID</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">18</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Job Family Id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">NUMBER</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8">9</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">64</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">32</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__7">64</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__8"></td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__9">Yes</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpsalaryexport-21982__entry__575">Index</th>
+                     <th class="entry" id="cmpsalaryexport-21982__entry__576">Uniqueness</th>
+                     <th class="entry" id="cmpsalaryexport-21982__entry__577">Tablespace</th>
+                     <th class="entry" id="cmpsalaryexport-21982__entry__578">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__575">CMP_SALARY_EXPORT_N1</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__576">Non Unique</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__577">Default</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__578">BATCH_CREATION_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__575">CMP_SALARY_EXPORT_N2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__576">Non Unique</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__577">Default</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__578">SALARY_ID, BATCH_ID, ASSIGNMENT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__575">CMP_SALARY_EXPORT_PK1</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__576">Unique</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__577">Default</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__578">SALARY_EXPORT_ID, BATCH_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__575">CMP_SALARY_EXPORT_U2</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__576">Unique</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__577">Default</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__578">BATCH_ID, SALARY_EXPORT_ID, SALARY_START_DATE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__575">CMP_SALARY_EXPORT_U3</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__576">Unique</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__577">Default</td>
+                     <td class="entry" headers="cmpsalaryexport-21982__entry__578">SALARY_EXPORT_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

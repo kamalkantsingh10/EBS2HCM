@@ -1,0 +1,696 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="cmpcwbpersoninfov-6986.html" title="Previous" type="text/html"><link rel="next" href="cmpfeedbackvl-4226.html" title="Next" type="text/html"><meta name="description" content><meta property="og:description" content><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:57:06 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>CMP_CWB_POST_PERSON_SEL_V</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"CMP_CWB_POST_PERSON_SEL_V","description":"","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="cmpcwbpersoninfov-6986.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="cmpfeedbackvl-4226.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">CMP_CWB_POST_PERSON_SEL_V<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="cmpcwbpostpersonselv-4135"></span><span id="OEDMHcmpcwbpostpersonselv-4135" data-help-type="cloud-saas-docid"></span><span id="CMP_CWB_POST_PERSON_SEL_V" data-help-type="cloud-saas"></span><span class="chapterstart" id="cmpcwbpostpersonselv-4135">CMP_CWB_POST_PERSON_SEL_V</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p"></p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: CMP</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: VIEW</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"></section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="cmpcwbpostpersonselv-4135__entry__1">Name</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="cmpcwbpostpersonselv-4135__entry__1">
+                        <p class="p">PERSON_EVENT_ID</p>
+                        <p class="p">PLAN_ID</p>
+                        <p class="p">PERIOD_ID</p>
+                        <p class="p">PERSON_ID</p>
+                        <p class="p">ASSIGNMENT_ID</p>
+                        <p class="p">WORKER_NUMBER</p>
+                        <p class="p">BUSINESS_GROUP_ID</p>
+                        <p class="p">BUSINESS_UNIT_ID</p>
+                        <p class="p">LEGAL_ENTITY_ID</p>
+                        <p class="p">ORGANIZATION_ID</p>
+                        <p class="p">LOCATION_ID</p>
+                        <p class="p">JOB_SET_ID</p>
+                        <p class="p">POSITION_ID</p>
+                        <p class="p">CURRENT_ASG_NAME</p>
+                        <p class="p">GRADE_SET_ID</p>
+                        <p class="p">DUE_DATE</p>
+                        <p class="p">ACCESS_CODE</p>
+                        <p class="p">EMP_STATUS_CODE</p>
+                        <p class="p">MGR_STATUS_CODE</p>
+                        <p class="p">EFFECTIVE_DATE</p>
+                        <p class="p">ASSIGNMENT_STATUS_TYPE_ID</p>
+                        <p class="p">PRIMARY_FLAG</p>
+                        <p class="p">START_DATE</p>
+                        <p class="p">ORIGINAL_START_DATE</p>
+                        <p class="p">ADJUSTED_SVC_DATE</p>
+                        <p class="p">EMPLOYMENT_CATEGORY</p>
+                        <p class="p">YEARS_EMPLOYED</p>
+                        <p class="p">YEARS_IN_JOB</p>
+                        <p class="p">YEARS_IN_POSITION</p>
+                        <p class="p">YEARS_IN_GRADE</p>
+                        <p class="p">JOB_CHANGE_DATE</p>
+                        <p class="p">POSITION_CHANGE_DATE</p>
+                        <p class="p">GRADE_CHANGE_DATE</p>
+                        <p class="p">NORMAL_HOURS</p>
+                        <p class="p">FTE_FACTOR</p>
+                        <p class="p">BASE_SALARY</p>
+                        <p class="p">BASE_SALARY_CURRENCY</p>
+                        <p class="p">BASE_SALARY_CHANGE_DATE</p>
+                        <p class="p">BASE_SALARY_FREQUENCY</p>
+                        <p class="p">CURRENT_SALARY_ID</p>
+                        <p class="p">SALARY_BASIS_ID</p>
+                        <p class="p">PAYROLL_ID</p>
+                        <p class="p">FREQUENCY</p>
+                        <p class="p">PAY_ANNUALIZATION_FACTOR</p>
+                        <p class="p">ANNUALIZATION_FACTOR_PLAN</p>
+                        <p class="p">PERFORMANCE_RATING</p>
+                        <p class="p">PERFORMANCE_RATING_TYPE</p>
+                        <p class="p">PERFORMANCE_RATING_DATE</p>
+                        <p class="p">NEW_BASE_SALARY</p>
+                        <p class="p">BASE_SALARY_CHANGE_VAL</p>
+                        <p class="p">SEX</p>
+                        <p class="p">RATE_FOUND_FLAG</p>
+                        <p class="p">EMP_RECV_COUNT</p>
+                        <p class="p">ELIG_FLAG</p>
+                        <p class="p">CUSTOM_SEGMENT1</p>
+                        <p class="p">CUSTOM_SEGMENT2</p>
+                        <p class="p">CUSTOM_SEGMENT3</p>
+                        <p class="p">CUSTOM_SEGMENT4</p>
+                        <p class="p">CUSTOM_SEGMENT5</p>
+                        <p class="p">CUSTOM_SEGMENT6</p>
+                        <p class="p">CUSTOM_SEGMENT7</p>
+                        <p class="p">CUSTOM_SEGMENT8</p>
+                        <p class="p">CUSTOM_SEGMENT9</p>
+                        <p class="p">CUSTOM_SEGMENT10</p>
+                        <p class="p">CUSTOM_SEGMENT11</p>
+                        <p class="p">CUSTOM_SEGMENT12</p>
+                        <p class="p">CUSTOM_SEGMENT13</p>
+                        <p class="p">CUSTOM_SEGMENT14</p>
+                        <p class="p">CUSTOM_SEGMENT15</p>
+                        <p class="p">CUSTOM_SEGMENT16</p>
+                        <p class="p">CUSTOM_SEGMENT17</p>
+                        <p class="p">CUSTOM_SEGMENT18</p>
+                        <p class="p">CUSTOM_SEGMENT19</p>
+                        <p class="p">CUSTOM_SEGMENT20</p>
+                        <p class="p">CUSTOM_SEGMENT21</p>
+                        <p class="p">CUSTOM_SEGMENT22</p>
+                        <p class="p">CUSTOM_SEGMENT23</p>
+                        <p class="p">CUSTOM_SEGMENT24</p>
+                        <p class="p">CUSTOM_SEGMENT25</p>
+                        <p class="p">CUSTOM_SEGMENT26</p>
+                        <p class="p">CUSTOM_SEGMENT27</p>
+                        <p class="p">CUSTOM_SEGMENT28</p>
+                        <p class="p">CUSTOM_SEGMENT29</p>
+                        <p class="p">CUSTOM_SEGMENT30</p>
+                        <p class="p">CUSTOM_SEGMENT31</p>
+                        <p class="p">CUSTOM_SEGMENT32</p>
+                        <p class="p">CUSTOM_SEGMENT33</p>
+                        <p class="p">CUSTOM_SEGMENT34</p>
+                        <p class="p">CUSTOM_SEGMENT35</p>
+                        <p class="p">CUSTOM_SEGMENT36</p>
+                        <p class="p">CUSTOM_SEGMENT37</p>
+                        <p class="p">CUSTOM_SEGMENT38</p>
+                        <p class="p">CUSTOM_SEGMENT39</p>
+                        <p class="p">CUSTOM_SEGMENT40</p>
+                        <p class="p">CUSTOM_SEGMENT41</p>
+                        <p class="p">CUSTOM_SEGMENT42</p>
+                        <p class="p">CUSTOM_SEGMENT43</p>
+                        <p class="p">CUSTOM_SEGMENT44</p>
+                        <p class="p">CUSTOM_SEGMENT45</p>
+                        <p class="p">CUSTOM_SEGMENT46</p>
+                        <p class="p">CUSTOM_SEGMENT47</p>
+                        <p class="p">CUSTOM_SEGMENT48</p>
+                        <p class="p">CUSTOM_SEGMENT49</p>
+                        <p class="p">CUSTOM_SEGMENT50</p>
+                        <p class="p">CUSTOM_DATE_SEGMENT1</p>
+                        <p class="p">CUSTOM_DATE_SEGMENT2</p>
+                        <p class="p">CUSTOM_DATE_SEGMENT3</p>
+                        <p class="p">CUSTOM_DATE_SEGMENT4</p>
+                        <p class="p">CUSTOM_DATE_SEGMENT5</p>
+                        <p class="p">CUSTOM_DATE_SEGMENT6</p>
+                        <p class="p">ATTRIBUTE1</p>
+                        <p class="p">ATTRIBUTE2</p>
+                        <p class="p">ATTRIBUTE3</p>
+                        <p class="p">ATTRIBUTE4</p>
+                        <p class="p">ATTRIBUTE5</p>
+                        <p class="p">ATTRIBUTE6</p>
+                        <p class="p">ATTRIBUTE7</p>
+                        <p class="p">ATTRIBUTE8</p>
+                        <p class="p">ATTRIBUTE9</p>
+                        <p class="p">ATTRIBUTE10</p>
+                        <p class="p">ATTRIBUTE11</p>
+                        <p class="p">ATTRIBUTE12</p>
+                        <p class="p">ATTRIBUTE13</p>
+                        <p class="p">ATTRIBUTE14</p>
+                        <p class="p">ATTRIBUTE15</p>
+                        <p class="p">ATTRIBUTE16</p>
+                        <p class="p">ATTRIBUTE17</p>
+                        <p class="p">ATTRIBUTE18</p>
+                        <p class="p">ATTRIBUTE19</p>
+                        <p class="p">ATTRIBUTE20</p>
+                        <p class="p">ATTRIBUTE21</p>
+                        <p class="p">ATTRIBUTE22</p>
+                        <p class="p">ATTRIBUTE23</p>
+                        <p class="p">ATTRIBUTE24</p>
+                        <p class="p">ATTRIBUTE25</p>
+                        <p class="p">ATTRIBUTE26</p>
+                        <p class="p">ATTRIBUTE27</p>
+                        <p class="p">ATTRIBUTE28</p>
+                        <p class="p">ATTRIBUTE29</p>
+                        <p class="p">ATTRIBUTE30</p>
+                        <p class="p">DATE_OF_BIRTH</p>
+                        <p class="p">EMAIL_ADDRESS</p>
+                        <p class="p">EMPLOYEE_POTENTIAL</p>
+                        <p class="p">GRADE_ATTRIBUTE1</p>
+                        <p class="p">GRADE_ATTRIBUTE2</p>
+                        <p class="p">GRADE_ATTRIBUTE3</p>
+                        <p class="p">GRADE_COMPARATIO</p>
+                        <p class="p">GRADE_DECILE</p>
+                        <p class="p">GRADE_ID</p>
+                        <p class="p">GRADE_PCT_IN_RANGE</p>
+                        <p class="p">GRADE_QUARTILE</p>
+                        <p class="p">GRADE_QUINTILE</p>
+                        <p class="p">JOB_ATTRIBUTE1</p>
+                        <p class="p">JOB_ATTRIBUTE2</p>
+                        <p class="p">JOB_ATTRIBUTE3</p>
+                        <p class="p">JOB_ATTRIBUTE4</p>
+                        <p class="p">JOB_ATTRIBUTE5</p>
+                        <p class="p">JOB_ATTRIBUTE6</p>
+                        <p class="p">JOB_ID</p>
+                        <p class="p">LEGISLATION_CODE</p>
+                        <p class="p">NEW_GRADE_COMPARATIO</p>
+                        <p class="p">NEW_GRADE_DECILE</p>
+                        <p class="p">NEW_GRADE_PCT_IN_RANGE</p>
+                        <p class="p">NEW_GRADE_QUARTILE</p>
+                        <p class="p">NEW_GRADE_QUINTILE</p>
+                        <p class="p">WORK_TELEPHONE</p>
+                        <p class="p">WORKING_HOURS</p>
+                        <p class="p">WS_MGR_PERSON_ID</p>
+                        <p class="p">RISK_OF_LOSS</p>
+                        <p class="p">SUPERVISOR_ID</p>
+                        <p class="p">DO_NOT_POST_FLAG</p>
+                        <p class="p">PERF_RATING</p>
+                        <p class="p">PERF_UPDATE_DATE</p>
+                        <p class="p">PROMOTION_ID</p>
+                        <p class="p">JOB_ID_PROPOSED</p>
+                        <p class="p">POSITION_ID_PROPOSED</p>
+                        <p class="p">PROPOSED_ASG_NAME</p>
+                        <p class="p">GRADE_ID_PROPOSED</p>
+                        <p class="p">ASG_CHANGE_DATE</p>
+                        <p class="p">GRADE_MIN_VAL</p>
+                        <p class="p">GRADE_MAX_VAL</p>
+                        <p class="p">GRADE_MID_POINT</p>
+                        <p class="p">PROM_UPDATE_DATE</p>
+                        <p class="p">WS_VAL_C1</p>
+                        <p class="p">WS_VAL_C2</p>
+                        <p class="p">WS_VAL_C3</p>
+                        <p class="p">WS_VAL_C4</p>
+                        <p class="p">WS_VAL_C5</p>
+                        <p class="p">ELIG_FLAG_C1</p>
+                        <p class="p">ELIG_FLAG_C2</p>
+                        <p class="p">ELIG_FLAG_C3</p>
+                        <p class="p">ELIG_FLAG_C4</p>
+                        <p class="p">ELIG_FLAG_C5</p>
+                        <p class="p">ELIG_SAL_VAL_C1</p>
+                        <p class="p">ELIG_SAL_VAL_C2</p>
+                        <p class="p">ELIG_SAL_VAL_C3</p>
+                        <p class="p">ELIG_SAL_VAL_C4</p>
+                        <p class="p">ELIG_SAL_VAL_C5</p>
+                        <p class="p">WS_MIN_VAL_C1</p>
+                        <p class="p">WS_MIN_VAL_C2</p>
+                        <p class="p">WS_MIN_VAL_C3</p>
+                        <p class="p">WS_MIN_VAL_C4</p>
+                        <p class="p">WS_MIN_VAL_C5</p>
+                        <p class="p">WS_MAX_VAL_C1</p>
+                        <p class="p">WS_MAX_VAL_C2</p>
+                        <p class="p">WS_MAX_VAL_C3</p>
+                        <p class="p">WS_MAX_VAL_C4</p>
+                        <p class="p">WS_MAX_VAL_C5</p>
+                        <p class="p">MISC1_VAL_C1</p>
+                        <p class="p">MISC1_VAL_C2</p>
+                        <p class="p">MISC1_VAL_C3</p>
+                        <p class="p">MISC1_VAL_C4</p>
+                        <p class="p">MISC1_VAL_C5</p>
+                        <p class="p">MISC2_VAL_C1</p>
+                        <p class="p">MISC2_VAL_C2</p>
+                        <p class="p">MISC2_VAL_C3</p>
+                        <p class="p">MISC2_VAL_C4</p>
+                        <p class="p">MISC2_VAL_C5</p>
+                        <p class="p">MISC3_VAL_C1</p>
+                        <p class="p">MISC3_VAL_C2</p>
+                        <p class="p">MISC3_VAL_C3</p>
+                        <p class="p">MISC3_VAL_C4</p>
+                        <p class="p">MISC3_VAL_C5</p>
+                        <p class="p">MISC4_VAL_C1</p>
+                        <p class="p">MISC4_VAL_C2</p>
+                        <p class="p">MISC4_VAL_C3</p>
+                        <p class="p">MISC4_VAL_C4</p>
+                        <p class="p">MISC4_VAL_C5</p>
+                        <p class="p">MISC5_VAL_C1</p>
+                        <p class="p">MISC5_VAL_C2</p>
+                        <p class="p">MISC5_VAL_C3</p>
+                        <p class="p">MISC5_VAL_C4</p>
+                        <p class="p">MISC5_VAL_C5</p>
+                        <p class="p">MISC6_VAL_C1</p>
+                        <p class="p">MISC6_VAL_C2</p>
+                        <p class="p">MISC6_VAL_C3</p>
+                        <p class="p">MISC6_VAL_C4</p>
+                        <p class="p">MISC6_VAL_C5</p>
+                        <p class="p">CURRENCY_C1</p>
+                        <p class="p">CURRENCY_C2</p>
+                        <p class="p">CURRENCY_C3</p>
+                        <p class="p">CURRENCY_C4</p>
+                        <p class="p">CURRENCY_C5</p>
+                        <p class="p">EMP_BDGT_VAL_C1</p>
+                        <p class="p">EMP_BDGT_VAL_C2</p>
+                        <p class="p">EMP_BDGT_VAL_C3</p>
+                        <p class="p">EMP_BDGT_VAL_C4</p>
+                        <p class="p">EMP_BDGT_VAL_C5</p>
+                        <p class="p">REC_VAL_C1</p>
+                        <p class="p">REC_VAL_C2</p>
+                        <p class="p">REC_VAL_C3</p>
+                        <p class="p">REC_VAL_C4</p>
+                        <p class="p">REC_VAL_C5</p>
+                        <p class="p">REC_MAX_VAL_C1</p>
+                        <p class="p">REC_MAX_VAL_C2</p>
+                        <p class="p">REC_MAX_VAL_C3</p>
+                        <p class="p">REC_MAX_VAL_C4</p>
+                        <p class="p">REC_MAX_VAL_C5</p>
+                        <p class="p">REC_MIN_VAL_C1</p>
+                        <p class="p">REC_MIN_VAL_C2</p>
+                        <p class="p">REC_MIN_VAL_C3</p>
+                        <p class="p">REC_MIN_VAL_C4</p>
+                        <p class="p">REC_MIN_VAL_C5</p>
+                        <p class="p">WS_VAL_LAST_UPD_DATE_C1</p>
+                        <p class="p">WS_VAL_LAST_UPD_DATE_C2</p>
+                        <p class="p">WS_VAL_LAST_UPD_DATE_C3</p>
+                        <p class="p">WS_VAL_LAST_UPD_DATE_C4</p>
+                        <p class="p">WS_VAL_LAST_UPD_DATE_C5</p>
+                        <p class="p">COMP_POSTING_DATE_C1</p>
+                        <p class="p">COMP_POSTING_DATE_C2</p>
+                        <p class="p">COMP_POSTING_DATE_C3</p>
+                        <p class="p">COMP_POSTING_DATE_C4</p>
+                        <p class="p">COMP_POSTING_DATE_C5</p>
+                        <p class="p">PERSON_NUMBER</p>
+                        <p class="p">SALARY_BASIS_TYPE</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Query</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Query"><colgroup><col style="width:100%"></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry colsep-0 rowsep-0" id="cmpcwbpostpersonselv-4135__entry__3">SQL_Statement</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row rowsep-0">
+                     <td class="entry colsep-0 rowsep-0" headers="cmpcwbpostpersonselv-4135__entry__3">
+                        <p class="p">SELECT PI.person_event_id person_event_id,</p>
+                        <p class="p">PI.plan_id plan_id ,</p>
+                        <p class="p">PI.period_id period_id ,</p>
+                        <p class="p">PI.person_id person_id ,</p>
+                        <p class="p">PI.assignment_id assignment_id ,</p>
+                        <p class="p">PI.worker_number worker_number ,</p>
+                        <p class="p">PI.business_group_id business_group_id ,</p>
+                        <p class="p">PI.business_unit_id business_unit_id ,</p>
+                        <p class="p">PI.legal_entity_id legal_entity_id ,</p>
+                        <p class="p">PI.organization_id organization_id ,</p>
+                        <p class="p">PI.location_id location_id ,</p>
+                        <p class="p">PI.job_set_id job_set_id ,</p>
+                        <p class="p">PI.position_id position_id ,</p>
+                        <p class="p">PI.assignment_name current_asg_name,</p>
+                        <p class="p">PI.grade_set_id grade_set_id ,</p>
+                        <p class="p">PI.due_date due_date ,</p>
+                        <p class="p">PI.access_code access_code ,</p>
+                        <p class="p">PI.emp_status_code emp_status_code ,</p>
+                        <p class="p">PI.mgr_status_code mgr_status_code ,</p>
+                        <p class="p">PI.effective_date effective_date ,</p>
+                        <p class="p">PI.assignment_status_type_id assignment_status_type_id ,</p>
+                        <p class="p">PI.primary_flag primary_flag ,</p>
+                        <p class="p">PI.start_date start_date ,</p>
+                        <p class="p">PI.original_start_date original_start_date ,</p>
+                        <p class="p">PI.adjusted_svc_date adjusted_svc_date ,</p>
+                        <p class="p">PI.employment_category employment_category ,</p>
+                        <p class="p">PI.years_employed years_employed ,</p>
+                        <p class="p">PI.years_in_job years_in_job ,</p>
+                        <p class="p">PI.years_in_position years_in_position ,</p>
+                        <p class="p">PI.years_in_grade years_in_grade ,</p>
+                        <p class="p">PI.job_change_date job_change_date ,</p>
+                        <p class="p">PI.position_change_date position_change_date ,</p>
+                        <p class="p">PI.grade_change_date grade_change_date ,</p>
+                        <p class="p">PI.normal_hours normal_hours ,</p>
+                        <p class="p">PI.fte_factor fte_factor ,</p>
+                        <p class="p">PI.base_salary base_salary ,</p>
+                        <p class="p">PI.base_salary_currency base_salary_currency ,</p>
+                        <p class="p">PI.base_salary_change_date base_salary_change_date ,</p>
+                        <p class="p">PI.base_salary_frequency base_salary_frequency ,</p>
+                        <p class="p">PI.current_salary_id current_salary_id ,</p>
+                        <p class="p">PI.salary_basis_id salary_basis_id ,</p>
+                        <p class="p">PI.payroll_id payroll_id ,</p>
+                        <p class="p">PI.frequency frequency ,</p>
+                        <p class="p">PI.pay_annualization_factor pay_annualization_factor ,</p>
+                        <p class="p">PL.annualization_factor annualization_factor_plan ,</p>
+                        <p class="p">PI.performance_rating performance_rating ,</p>
+                        <p class="p">PI.performance_rating_type performance_rating_type ,</p>
+                        <p class="p">PI.performance_rating_date performance_rating_date ,</p>
+                        <p class="p">PI.new_base_salary new_base_salary ,</p>
+                        <p class="p">PI.base_salary_change_val base_salary_change_val ,</p>
+                        <p class="p">PI.sex ,</p>
+                        <p class="p">DECODE(RT.person_event_id,NULL,'N','Y') rate_found_flag ,</p>
+                        <p class="p">DECODE(RT.ws_val,NULL,0,0,0,1) emp_recv_count ,</p>
+                        <p class="p">RT.elig_flag elig_flag ,</p>
+                        <p class="p">PI.custom_segment1 ,</p>
+                        <p class="p">PI.custom_segment2 ,</p>
+                        <p class="p">PI.custom_segment3 ,</p>
+                        <p class="p">PI.custom_segment4 ,</p>
+                        <p class="p">PI.custom_segment5 ,</p>
+                        <p class="p">PI.custom_segment6 ,</p>
+                        <p class="p">PI.custom_segment7 ,</p>
+                        <p class="p">PI.custom_segment8 ,</p>
+                        <p class="p">PI.custom_segment9 ,</p>
+                        <p class="p">PI.custom_segment10 ,</p>
+                        <p class="p">PI.custom_segment11 ,</p>
+                        <p class="p">PI.custom_segment12 ,</p>
+                        <p class="p">PI.custom_segment13 ,</p>
+                        <p class="p">PI.custom_segment14 ,</p>
+                        <p class="p">PI.custom_segment15 ,</p>
+                        <p class="p">PI.custom_segment16 ,</p>
+                        <p class="p">PI.custom_segment17 ,</p>
+                        <p class="p">PI.custom_segment18 ,</p>
+                        <p class="p">PI.custom_segment19 ,</p>
+                        <p class="p">PI.custom_segment20 ,</p>
+                        <p class="p">PI.custom_segment21 ,</p>
+                        <p class="p">PI.custom_segment22 ,</p>
+                        <p class="p">PI.custom_segment23 ,</p>
+                        <p class="p">PI.custom_segment24 ,</p>
+                        <p class="p">PI.custom_segment25 ,</p>
+                        <p class="p">PI.custom_segment26 ,</p>
+                        <p class="p">PI.custom_segment27 ,</p>
+                        <p class="p">PI.custom_segment28 ,</p>
+                        <p class="p">PI.custom_segment29 ,</p>
+                        <p class="p">PI.custom_segment30 ,</p>
+                        <p class="p">PI.custom_segment31 ,</p>
+                        <p class="p">PI.custom_segment32 ,</p>
+                        <p class="p">PI.custom_segment33 ,</p>
+                        <p class="p">PI.custom_segment34 ,</p>
+                        <p class="p">PI.custom_segment35 ,</p>
+                        <p class="p">PI.custom_segment36 ,</p>
+                        <p class="p">PI.custom_segment37 ,</p>
+                        <p class="p">PI.custom_segment38 ,</p>
+                        <p class="p">PI.custom_segment39 ,</p>
+                        <p class="p">PI.custom_segment40 ,</p>
+                        <p class="p">PI.custom_segment41 ,</p>
+                        <p class="p">PI.custom_segment42 ,</p>
+                        <p class="p">PI.custom_segment43 ,</p>
+                        <p class="p">PI.custom_segment44 ,</p>
+                        <p class="p">PI.custom_segment45 ,</p>
+                        <p class="p">PI.custom_segment46 ,</p>
+                        <p class="p">PI.custom_segment47 ,</p>
+                        <p class="p">PI.custom_segment48 ,</p>
+                        <p class="p">PI.custom_segment49 ,</p>
+                        <p class="p">PI.custom_segment50 ,</p>
+                        <p class="p">PI.custom_date_segment1 ,</p>
+                        <p class="p">PI.custom_date_segment2 ,</p>
+                        <p class="p">PI.custom_date_segment3 ,</p>
+                        <p class="p">PI.custom_date_segment4 ,</p>
+                        <p class="p">PI.custom_date_segment5 ,</p>
+                        <p class="p">PI.custom_date_segment6 ,</p>
+                        <p class="p">PI.attribute1 ,</p>
+                        <p class="p">PI.attribute2 ,</p>
+                        <p class="p">PI.attribute3 ,</p>
+                        <p class="p">PI.attribute4 ,</p>
+                        <p class="p">PI.attribute5 ,</p>
+                        <p class="p">PI.attribute6 ,</p>
+                        <p class="p">PI.attribute7 ,</p>
+                        <p class="p">PI.attribute8 ,</p>
+                        <p class="p">PI.attribute9 ,</p>
+                        <p class="p">PI.attribute10 ,</p>
+                        <p class="p">PI.attribute11 ,</p>
+                        <p class="p">PI.attribute12 ,</p>
+                        <p class="p">PI.attribute13 ,</p>
+                        <p class="p">PI.attribute14 ,</p>
+                        <p class="p">PI.attribute15 ,</p>
+                        <p class="p">PI.attribute16 ,</p>
+                        <p class="p">PI.attribute17 ,</p>
+                        <p class="p">PI.attribute18 ,</p>
+                        <p class="p">PI.attribute19 ,</p>
+                        <p class="p">PI.attribute20 ,</p>
+                        <p class="p">PI.attribute21 ,</p>
+                        <p class="p">PI.attribute22 ,</p>
+                        <p class="p">PI.attribute23 ,</p>
+                        <p class="p">PI.attribute24 ,</p>
+                        <p class="p">PI.attribute25 ,</p>
+                        <p class="p">PI.attribute26 ,</p>
+                        <p class="p">PI.attribute27 ,</p>
+                        <p class="p">PI.attribute28 ,</p>
+                        <p class="p">PI.attribute29 ,</p>
+                        <p class="p">PI.attribute30 ,</p>
+                        <p class="p">PI.date_of_birth ,</p>
+                        <p class="p">PI.email_address ,</p>
+                        <p class="p">PI.worker_potential employee_potential,</p>
+                        <p class="p">PI.grade_attribute1 ,</p>
+                        <p class="p">PI.grade_attribute2 ,</p>
+                        <p class="p">PI.grade_attribute3 ,</p>
+                        <p class="p">PI.grade_comparatio ,</p>
+                        <p class="p">PI.grade_decile ,</p>
+                        <p class="p">PI.grade_id grade_id ,</p>
+                        <p class="p">PI.grade_pct_in_range ,</p>
+                        <p class="p">PI.grade_quartile ,</p>
+                        <p class="p">PI.grade_quintile ,</p>
+                        <p class="p">PI.job_attribute1 ,</p>
+                        <p class="p">PI.job_attribute2 ,</p>
+                        <p class="p">PI.job_attribute3 ,</p>
+                        <p class="p">PI.job_attribute4 ,</p>
+                        <p class="p">PI.job_attribute5 ,</p>
+                        <p class="p">PI.job_attribute6 ,</p>
+                        <p class="p">PI.job_id job_id ,</p>
+                        <p class="p">PI.legislation_code ,</p>
+                        <p class="p">PI.new_grade_comparatio ,</p>
+                        <p class="p">PI.new_grade_decile ,</p>
+                        <p class="p">PI.new_grade_pct_in_range ,</p>
+                        <p class="p">PI.new_grade_quartile ,</p>
+                        <p class="p">PI.new_grade_quintile ,</p>
+                        <p class="p">PI.work_telephone ,</p>
+                        <p class="p">PI.working_hours ,</p>
+                        <p class="p">PI.ws_mgr_person_id ,</p>
+                        <p class="p">PI.risk_of_loss ,</p>
+                        <p class="p">PI.supervisor_id ,</p>
+                        <p class="p">PI.do_not_post_flag ,</p>
+                        <p class="p">CR.perf_rating ,</p>
+                        <p class="p">CR.perf_update_date ,</p>
+                        <p class="p">PR.promotion_id promotion_id ,</p>
+                        <p class="p">PR.job_id job_id_proposed ,</p>
+                        <p class="p">PR.position_id position_id_proposed ,</p>
+                        <p class="p">PR.assignment_name proposed_asg_name,</p>
+                        <p class="p">PR.grade_id grade_id_proposed ,</p>
+                        <p class="p">PR.asg_change_date asg_change_date ,</p>
+                        <p class="p">PR.grade_min_val grade_min_val ,</p>
+                        <p class="p">PR.grade_max_val grade_max_val ,</p>
+                        <p class="p">PR.grade_mid_point grade_mid_point ,</p>
+                        <p class="p">PR.prom_update_date ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_number(NULL), RT1.ws_val) ws_val_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_number(NULL), RT2.ws_val) ws_val_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_number(NULL), RT3.ws_val) ws_val_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_number(NULL), RT4.ws_val) ws_val_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_number(NULL), RT5.ws_val) ws_val_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, TO_CHAR(NULL), RT1.elig_flag) elig_flag_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, TO_CHAR(NULL), RT2.elig_flag) elig_flag_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, TO_CHAR(NULL), RT3.elig_flag) elig_flag_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, TO_CHAR(NULL), RT4.elig_flag) elig_flag_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, TO_CHAR(NULL), RT5.elig_flag) elig_flag_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_number(NULL), RT1.elig_sal_val) elig_sal_val_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_number(NULL), RT2.elig_sal_val) elig_sal_val_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_number(NULL), RT3.elig_sal_val) elig_sal_val_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_number(NULL), RT4.elig_sal_val) elig_sal_val_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_number(NULL), RT5.elig_sal_val) elig_sal_val_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_number(NULL), RT1.ws_min_val) ws_min_val_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_number(NULL), RT2.ws_min_val) ws_min_val_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_number(NULL), RT3.ws_min_val) ws_min_val_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_number(NULL), RT4.ws_min_val) ws_min_val_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_number(NULL), RT5.ws_min_val) ws_min_val_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_number(NULL), RT1.ws_max_val) ws_max_val_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_number(NULL), RT2.ws_max_val) ws_max_val_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_number(NULL), RT3.ws_max_val) ws_max_val_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_number(NULL), RT4.ws_max_val) ws_max_val_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_number(NULL), RT5.ws_max_val) ws_max_val_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_number(NULL), RT1.misc1_val) misc1_val_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_number(NULL), RT2.misc1_val) misc1_val_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_number(NULL), RT3.misc1_val) misc1_val_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_number(NULL), RT4.misc1_val) misc1_val_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_number(NULL), RT5.misc1_val) misc1_val_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_number(NULL), RT1.misc2_val) misc2_val_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_number(NULL), RT2.misc2_val) misc2_val_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_number(NULL), RT3.misc2_val) misc2_val_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_number(NULL), RT4.misc2_val) misc2_val_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_number(NULL), RT5.misc2_val) misc2_val_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_number(NULL), RT1.misc3_val) misc3_val_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_number(NULL), RT2.misc3_val) misc3_val_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_number(NULL), RT3.misc3_val) misc3_val_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_number(NULL), RT4.misc3_val) misc3_val_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_number(NULL), RT5.misc3_val) misc3_val_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_number(NULL), RT1.misc4_val) misc4_val_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_number(NULL), RT2.misc4_val) misc4_val_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_number(NULL), RT3.misc4_val) misc4_val_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_number(NULL), RT4.misc4_val) misc4_val_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_number(NULL), RT5.misc4_val) misc4_val_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_number(NULL), RT1.misc5_val) misc5_val_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_number(NULL), RT2.misc5_val) misc5_val_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_number(NULL), RT3.misc5_val) misc5_val_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_number(NULL), RT4.misc5_val) misc5_val_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_number(NULL), RT5.misc5_val) misc5_val_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_number(NULL), RT1.misc6_val) misc6_val_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_number(NULL), RT2.misc6_val) misc6_val_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_number(NULL), RT3.misc6_val) misc6_val_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_number(NULL), RT4.misc6_val) misc6_val_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_number(NULL), RT5.misc6_val) misc6_val_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, TO_CHAR(NULL), RT1.currency) currency_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, TO_CHAR(NULL), RT2.currency) currency_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, TO_CHAR(NULL), RT3.currency) currency_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, TO_CHAR(NULL), RT4.currency) currency_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, TO_CHAR(NULL), RT5.currency) currency_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_number(NULL), RT1.emp_bdgt_val) emp_bdgt_val_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_number(NULL), RT2.emp_bdgt_val) emp_bdgt_val_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_number(NULL), RT3.emp_bdgt_val) emp_bdgt_val_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_number(NULL), RT4.emp_bdgt_val) emp_bdgt_val_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_number(NULL), RT5.emp_bdgt_val) emp_bdgt_val_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_number(NULL), RT1.rec_val) rec_val_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_number(NULL), RT2.rec_val) rec_val_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_number(NULL), RT3.rec_val) rec_val_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_number(NULL), RT4.rec_val) rec_val_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_number(NULL), RT5.rec_val) rec_val_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_number(NULL), RT1.rec_max_val) rec_max_val_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_number(NULL), RT2.rec_max_val) rec_max_val_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_number(NULL), RT3.rec_max_val) rec_max_val_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_number(NULL), RT4.rec_max_val) rec_max_val_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_number(NULL), RT5.rec_max_val) rec_max_val_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_number(NULL), RT1.rec_min_val) rec_min_val_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_number(NULL), RT2.rec_min_val) rec_min_val_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_number(NULL), RT3.rec_min_val) rec_min_val_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_number(NULL), RT4.rec_min_val) rec_min_val_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_number(NULL), RT5.rec_min_val) rec_min_val_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_date(NULL), RT1.ws_val_last_upd_date) ws_val_last_upd_date_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_date(NULL), RT2.ws_val_last_upd_date) ws_val_last_upd_date_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_date(NULL), RT3.ws_val_last_upd_date) ws_val_last_upd_date_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_date(NULL), RT4.ws_val_last_upd_date) ws_val_last_upd_date_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_date(NULL), RT5.ws_val_last_upd_date) ws_val_last_upd_date_c5 ,</p>
+                        <p class="p">DECODE(RT1.component_id, -1, to_date(NULL), RT1.comp_posting_date) comp_posting_date_c1 ,</p>
+                        <p class="p">DECODE(RT2.component_id, -1, to_date(NULL), RT2.comp_posting_date) comp_posting_date_c2 ,</p>
+                        <p class="p">DECODE(RT3.component_id, -1, to_date(NULL), RT3.comp_posting_date) comp_posting_date_c3 ,</p>
+                        <p class="p">DECODE(RT4.component_id, -1, to_date(NULL), RT4.comp_posting_date) comp_posting_date_c4 ,</p>
+                        <p class="p">DECODE(RT5.component_id, -1, to_date(NULL), RT5.comp_posting_date) comp_posting_date_c5 ,</p>
+                        <p class="p">PI.person_number,</p>
+                        <p class="p">PI.salary_basis_type</p>
+                        <p class="p">FROM cmp_cwb_person_info PI ,</p>
+                        <p class="p">cmp_plans_b PL ,</p>
+                        <p class="p">cmp_plan_periods PP,</p>
+                        <p class="p">cmp_cwb_person_rates RT ,</p>
+                        <p class="p">cmp_cwb_person_rates RT1 ,</p>
+                        <p class="p">cmp_cwb_person_rates RT2 ,</p>
+                        <p class="p">cmp_cwb_person_rates RT3 ,</p>
+                        <p class="p">cmp_cwb_person_rates RT4 ,</p>
+                        <p class="p">cmp_cwb_person_rates RT5 ,</p>
+                        <p class="p">cmp_cwb_perf_ratings CR ,</p>
+                        <p class="p">cmp_cwb_promotions PR</p>
+                        <p class="p">WHERE NVL(PI.do_not_post_flag,'N') = 'N'</p>
+                        <p class="p">AND NOT EXISTS</p>
+                        <p class="p">(SELECT 1</p>
+                        <p class="p">FROM cmp_cwb_post_person x</p>
+                        <p class="p">WHERE x.plan_id = PI.plan_id</p>
+                        <p class="p">AND x.period_id = PI.period_id</p>
+                        <p class="p">AND x.person_event_id = PI.person_event_id</p>
+                        <p class="p">AND x.status_person = 'POSTED'</p>
+                        <p class="p">)</p>
+                        <p class="p">AND PI.plan_id = PL.plan_id</p>
+                        <p class="p">AND PI.plan_id = PP.plan_id</p>
+                        <p class="p">AND PI.period_id = PP.period_id</p>
+                        <p class="p">AND PI.plan_id = RT.plan_id</p>
+                        <p class="p">AND PI.period_id = RT.period_id</p>
+                        <p class="p">AND PI.person_event_id = RT.person_event_id</p>
+                        <p class="p">AND RT.component_id = -1</p>
+                        <p class="p">AND PI.person_event_id = RT1.person_event_id (+)</p>
+                        <p class="p">AND RT1.component_id = NVL(</p>
+                        <p class="p">(SELECT component_id</p>
+                        <p class="p">FROM cmp_components_b c1</p>
+                        <p class="p">WHERE c1.plan_id = PI.plan_id</p>
+                        <p class="p">AND c1.system_order_num = 1</p>
+                        <p class="p">), -1)</p>
+                        <p class="p">AND PI.person_event_id = RT2.person_event_id (+)</p>
+                        <p class="p">AND RT2.component_id = NVL(</p>
+                        <p class="p">(SELECT component_id</p>
+                        <p class="p">FROM cmp_components_b c2</p>
+                        <p class="p">WHERE c2.plan_id = PI.plan_id</p>
+                        <p class="p">AND c2.system_order_num = 2</p>
+                        <p class="p">), -1)</p>
+                        <p class="p">AND PI.person_event_id = RT3.person_event_id (+)</p>
+                        <p class="p">AND RT3.component_id = NVL(</p>
+                        <p class="p">(SELECT component_id</p>
+                        <p class="p">FROM cmp_components_b c3</p>
+                        <p class="p">WHERE c3.plan_id = PI.plan_id</p>
+                        <p class="p">AND c3.system_order_num = 3</p>
+                        <p class="p">), -1)</p>
+                        <p class="p">AND PI.person_event_id = RT4.person_event_id (+)</p>
+                        <p class="p">AND RT4.component_id = NVL(</p>
+                        <p class="p">(SELECT component_id</p>
+                        <p class="p">FROM cmp_components_b c4</p>
+                        <p class="p">WHERE c4.plan_id = PI.plan_id</p>
+                        <p class="p">AND c4.system_order_num = 4</p>
+                        <p class="p">), -1)</p>
+                        <p class="p">AND PI.person_event_id = RT5.person_event_id (+)</p>
+                        <p class="p">AND RT5.component_id = NVL(</p>
+                        <p class="p">(SELECT component_id</p>
+                        <p class="p">FROM cmp_components_b c5</p>
+                        <p class="p">WHERE c5.plan_id = PI.plan_id</p>
+                        <p class="p">AND c5.system_order_num = 5</p>
+                        <p class="p">), -1)</p>
+                        <p class="p">AND PI.assignment_id = CR.assignment_id(+)</p>
+                        <p class="p">AND CR.perf_date(+) = PP.performance_date</p>
+                        <p class="p">AND PI.assignment_id = PR.assignment_id(+)</p>
+                        <p class="p">AND PR.asg_change_date(+) = PP.assignment_change_date</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

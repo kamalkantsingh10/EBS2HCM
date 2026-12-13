@@ -1,0 +1,1196 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="hracheckinmeetings-9643.html" title="Previous" type="text/html"><link rel="next" href="hracheckintmplstl-20287.html" title="Next" type="text/html"><meta name="description" content="This table will store UI field values for creating Check-In Template like Check-In from date, to date, status etc."><meta property="og:description" content="This table will store UI field values for creating Check-In Template like Check-In from date, to date, status etc."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:18:19 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>HRA_CHECK_IN_TMPLS_B</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"HRA_CHECK_IN_TMPLS_B","description":"This table will store UI field values for creating Check-In Template like Check-In from date, to date, status etc.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="hracheckinmeetings-9643.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="hracheckintmplstl-20287.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">HRA_CHECK_IN_TMPLS_B<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="hracheckintmplsb-22436"></span><span id="OEDMHhracheckintmplsb-22436" data-help-type="cloud-saas-docid"></span><span id="HRA_CHECK_IN_TMPLS_B" data-help-type="cloud-saas"></span><span class="chapterstart" id="hracheckintmplsb-22436">HRA_CHECK_IN_TMPLS_B</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">This table will store UI field values for creating Check-In Template like Check-In from date, to date, status etc.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: HRA</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: Default</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hracheckintmplsb-22436__entry__1">Name </th>
+                     <th class="entry" id="hracheckintmplsb-22436__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__1">
+                        <p class="p">HRA_CHECK_IN_TMPLS_B_PK</p>
+                     </td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__2">
+                        <p class="p">CHECK_IN_TEMPLATE_ID, BUSINESS_GROUP_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hracheckintmplsb-22436__entry__5">Name</th>
+                     <th class="entry" id="hracheckintmplsb-22436__entry__6">Datatype</th>
+                     <th class="entry" id="hracheckintmplsb-22436__entry__7">Length</th>
+                     <th class="entry" id="hracheckintmplsb-22436__entry__8">Precision</th>
+                     <th class="entry" id="hracheckintmplsb-22436__entry__9">Not-null</th>
+                     <th class="entry" id="hracheckintmplsb-22436__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">CHECK_IN_TEMPLATE_ID</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8">18</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9">Yes</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Primary Key of Check-In Template</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8">18</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9">Yes</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Foreign Key to HR_ALL_ORGANIZATION_UNITS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">TEMPLATE_TYPE_CODE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Identifies template type of the CheckIn template.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">WORKER_QUESTIONNAIRE_ID</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8">18</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Foreign Key to Questionnaire table</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">MANAGER_QUESTIONNAIRE_ID</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8">18</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Foreign Key to Questionnaire table</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">DATE_FROM</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9">Yes</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Date from which the Check-In Template is valid</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">DATE_TO</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9">Yes</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Date till the Check-In Template is valid</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">STATUS_CODE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Status of the Check-In Template</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">FREE_FORM_NOTES_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">This column is not in use.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">PERFORMANCE_GOALS_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the Check-In Template can add Performance Goals</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">DEVELOPMENT_GOALS_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the Check-In Template can add Development Goals</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">GENERAL_DISCUSSION_TOPIC_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the Check-In Template can have General discussion topic</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">QUESTIONNAIRE_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the Check-In Template can add Questionnaire</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">PERF_GOALS_AUTO_POPULATE_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether check-in meeting will auto populate all performance goals with in a review period if set to yes</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">DEV_GOALS_AUTO_POPULATE_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether check-in meeting will auto populate all development goals with in a review period if set to yes</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: structure definition of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE1</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE3</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE4</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE5</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE6</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE7</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE8</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE9</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE10</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE11</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE12</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE13</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE14</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE15</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE16</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE17</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE18</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE19</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE20</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE21</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE22</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE23</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE24</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE25</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE26</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE27</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE28</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE29</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">150</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER6</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER7</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER8</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER9</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER10</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER11</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER12</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER13</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER14</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER15</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER16</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER17</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER18</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER19</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_NUMBER20</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE1</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE3</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE4</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE5</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE6</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE7</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE8</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE9</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE10</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE11</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE12</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE13</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE14</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ATTRIBUTE_DATE15</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8">9</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9">Yes</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">64</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9">Yes</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9">Yes</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">64</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9">Yes</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9">Yes</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">32</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">INCLUDE_IN_PERF_DOC_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates if the CheckIn Template can be displayed in performance document.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ALL_REVIEW_PERIODS_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates if the Checkin Template is available to all review periods</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ANYTIME_FEEDBACK_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the Check-In Template can add Anytime Feedback.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">REQUESTED_FEEDBACK_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the Check-In Template can add Requested Feedback.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">COMPETENCY_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether to include Competencies as discussion topics.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">DEVELOPING_SKILL_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether to include skills the employee is developing as discussion topics.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">DEVELOPED_SKILL_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether to include skills the employee developed as discussion topics.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ALL_MANAGER_TYPES_CODE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Specify all manager types that can access check-in templates.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">MANAGER_TYPES</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">4000</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Specify manager types that can access check-in templates.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">WKR_QSTNR_SCORING_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether the worker questionnaire is scored.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">WKR_CAN_VIEW_WKR_SCORES_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether the worker questionnaire score can be viewed by worker.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">WKR_CAN_VIEW_MGR_SCORES_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether the manager questionnaire score can be viewed by worker.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">MGR_QSTNR_SCORING_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether the manager questionnaire is scored.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">MGR_CAN_VIEW_WKR_SCORES_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether the worker questionnaire score can be viewed by manager.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">MGR_CAN_VIEW_MGR_SCORES_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether the manager questionnaire score can be viewed by manager.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">CALENDAR_INVITE_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Identify if the create meeting invite is enabled or not.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">NUDGES_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether to include nudges as suggestion in check-in
+template.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">OPEN_TOPICS_NO_OF_MONTHS</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">NUMBER</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8">3</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores how many months of open discussion topics to be included as
+suggestion in check-in template.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">SUGGEST_DISCUSSION_TOPICS_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether to include AI generated general discussion topics as
+suggestion in check-in template.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">SUGGEST_LEARNING_ACTIONS_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether to display learning actions in
+check-in template.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">SUGGEST_PERF_GOAL_ACTIONS_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether to display performance goal
+actions in check-in template.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">SUGGEST_DEV_GOAL_ACTIONS_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether to display development goal
+actions in check-in template.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">TOPICS_PRIOR_CHECK_INS_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether to include open discussion topics
+as suggestion in check-in template.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">MANAGER_CAN_CREATE_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the manager can create a check-in.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">MANAGER_CAN_UPDATE_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the manager can update a check-in.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">MANAGER_CAN_CLOSE_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the manager can close a check-in.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">MANAGER_CAN_REOPEN_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the manager can reopen a check-in.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">WORKER_CAN_CREATE_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the worker can create a check-in.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">WORKER_CAN_UPDATE_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the worker can update a check-in.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">WORKER_CAN_CLOSE_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the worker can close a check-in.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">WORKER_CAN_REOPEN_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the worker can reopen a check-in.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">SUGGESTED_COMPETENCY_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether to display learning actions in
+check-in template.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">MANAGER_CAN_DELETE_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the manager can delete a check-in.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">WORKER_CAN_DELETE_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the worker can delete a check-in.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">POSITION_PROFILE_COMP_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether to include position profile competency as discussion topics.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">JOB_PROFILE_COMP_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether to include job profile competency as discussion topics.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">WKR_CAN_VIEW_MGR_QSTNR_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether the manager questionnaire can be viewed by worker.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">MGR_CAN_VIEW_WKR_QSTNR_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether the worker questionnaire can be viewed by manager.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">SHOW_DONE_FOR_WKR_QSTNR_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether to show mark as done switch for worker.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">SHOW_DONE_FOR_MGR_QSTNR_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether to show mark as done switch for manager.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">HIDE_MGR_QSTNR_UNTIL_DONE_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether to hide manager questionnaire until manager marks it as done.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">HIDE_WKR_QSTNR_UNTIL_DONE_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether to hide worker questionnaire until worker marks it as done.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">WKR_QSTNR_SUBSCRIBER_CODE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores the worker questionnaire subscriber code.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">MGR_QSTNR_SUBSCRIBER_CODE</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores the manager questionnaire subscriber code.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">SHOW_ATTACHMENTS_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether to include attachments in checkins or not.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">SUGGEST_LEARN_ITEMS_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether to display learn items in
+check-in template.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">ALLOW_TRANSCRIPT_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Stores whether to allow transcript in
+check-in template.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__5">TEAM_SYNC_FLAG</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__7">30</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__8"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__9"></td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__10">Indicates whether the check-in template is a team sync template</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hracheckintmplsb-22436__entry__821">Index</th>
+                     <th class="entry" id="hracheckintmplsb-22436__entry__822">Uniqueness</th>
+                     <th class="entry" id="hracheckintmplsb-22436__entry__823">Tablespace</th>
+                     <th class="entry" id="hracheckintmplsb-22436__entry__824">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__821">HRA_CHECK_IN_TMPLS_B_PK</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__822">Unique</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__823">Default</td>
+                     <td class="entry" headers="hracheckintmplsb-22436__entry__824">CHECK_IN_TEMPLATE_ID, BUSINESS_GROUP_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

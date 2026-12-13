@@ -1,0 +1,591 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="bencrdtpoolspndrlvroptf-22128.html" title="Previous" type="text/html"><link rel="next" href="bencrtordrcvrdper-17313.html" title="Next" type="text/html"><meta name="description" content="BEN_CRT_ORDR identifies orders issued by legislative bodies for a person and a plan or a plan type. A person may have multiple orders for the same plan covering different related persons."><meta property="og:description" content="BEN_CRT_ORDR identifies orders issued by legislative bodies for a person and a plan or a plan type. A person may have multiple orders for the same plan covering different related persons."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:37:40 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>BEN_CRT_ORDR</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"BEN_CRT_ORDR","description":"BEN_CRT_ORDR identifies orders issued by legislative bodies for a person and a plan or a plan type. A person may have multiple orders for the same plan covering different related persons.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="bencrdtpoolspndrlvroptf-22128.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="bencrtordrcvrdper-17313.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">BEN_CRT_ORDR<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="bencrtordr-8697"></span><span id="OEDMHbencrtordr-8697" data-help-type="cloud-saas-docid"></span><span id="BEN_CRT_ORDR" data-help-type="cloud-saas"></span><span class="chapterstart" id="bencrtordr-8697">BEN_CRT_ORDR</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">BEN_CRT_ORDR  identifies orders issued by legislative bodies for a person and a plan or  a plan type.  A person may have multiple orders for the same plan covering different  related persons.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: BEN</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: APPS_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="bencrtordr-8697__entry__1">Name </th>
+                     <th class="entry" id="bencrtordr-8697__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__1">
+                        <p class="p">BEN_CRT_ORDR_PK</p>
+                     </td>
+                     <td class="entry" headers="bencrtordr-8697__entry__2">
+                        <p class="p">CRT_ORDR_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="bencrtordr-8697__entry__5">Name</th>
+                     <th class="entry" id="bencrtordr-8697__entry__6">Datatype</th>
+                     <th class="entry" id="bencrtordr-8697__entry__7">Length</th>
+                     <th class="entry" id="bencrtordr-8697__entry__8">Precision</th>
+                     <th class="entry" id="bencrtordr-8697__entry__9">Not-null</th>
+                     <th class="entry" id="bencrtordr-8697__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ORDR_ID</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8">18</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9">Yes</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">System generated primary key column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ORDR_TYP_CD</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">30</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9">Yes</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Court order type.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">BUSINESS_GROUP_ID</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8">18</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9">Yes</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Foreign Key to HR_ORGANIZATION_UNITS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">APLS_PERD_ENDG_DT</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">DATE</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Applies period ending date.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">APLS_PERD_STRTG_DT</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">DATE</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Applies period starting date.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_IDENT</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">90</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Court identifier.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">DESCRIPTION</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">600</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Description.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">DETD_QLFD_ORDR_DT</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">DATE</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Determined qualified court order date.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">ISSUE_DT</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">DATE</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Issue date.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">QDRO_AMT</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Qualified Domestic Relations Order amount.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">QDRO_DSTR_MTHD_CD</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">30</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Qualified Domestic Relations Order distribution method.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">QDRO_PCT</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8">18</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Qualified Domestic Relations Order percent.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">QDRO_NUM_PYMT_VAL</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8">18</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Qualified Domestic Relations Order  payment value.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">PERSON_ID</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8">18</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9">Yes</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Foreign Key to PER_PEOPLE_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">QDRO_PER_PERD_CD</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">30</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Qualified Domestic Relations Order person period.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">RCVD_DT</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">DATE</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Received date.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">UOM</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">30</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Unit of measure.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">PL_ID</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8">18</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Foreign Key to BEN_PL_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ISSNG</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">180</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Issuing court.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">30</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield structure defining column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE1</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE3</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE4</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE5</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE6</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE7</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE8</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE9</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE10</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE11</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE12</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE13</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE14</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE15</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE16</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE17</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE18</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE19</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE20</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE21</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE22</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE23</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE24</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE25</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE26</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE27</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE28</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE29</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CRT_ATTRIBUTE30</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">150</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Descriptive Flexfield segment column.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9">Yes</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">64</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9">Yes</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">32</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7">64</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9">Yes</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9">Yes</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8">9</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9">Yes</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__5">PL_TYP_ID</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__6">NUMBER</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__7"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__8">18</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__9"></td>
+                     <td class="entry" headers="bencrtordr-8697__entry__10">Foreign key to BEN_PL_TYP_F.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="bencrtordr-8697__entry__353">Table</th>
+                     <th class="entry" id="bencrtordr-8697__entry__354">Foreign Table</th>
+                     <th class="entry" id="bencrtordr-8697__entry__355">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__353">ben_crt_ordr_cvrd_per</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__354">ben_crt_ordr</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__355">CRT_ORDR_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="bencrtordr-8697__entry__359">Index</th>
+                     <th class="entry" id="bencrtordr-8697__entry__360">Uniqueness</th>
+                     <th class="entry" id="bencrtordr-8697__entry__361">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__359">BEN_CRT_ORDR_N1</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__360">Non Unique</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__361">PERSON_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__359">BEN_CRT_ORDR_N2</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__360">Non Unique</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__361">PL_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__359">BEN_CRT_ORDR_N3</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__360">Non Unique</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__361">PL_TYP_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="bencrtordr-8697__entry__359">BEN_CRT_ORDR_PK1</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__360">Unique</td>
+                     <td class="entry" headers="bencrtordr-8697__entry__361">CRT_ORDR_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

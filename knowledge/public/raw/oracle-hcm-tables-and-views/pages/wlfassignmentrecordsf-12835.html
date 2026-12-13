@@ -1,0 +1,1569 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="wlfassignmentdestattachment-8815.html" title="Previous" type="text/html"><link rel="next" href="wlfassignmentrules-19156.html" title="Next" type="text/html"><meta name="description" content="Table to store Assignment Records."><meta property="og:description" content="Table to store Assignment Records."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:22:26 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>WLF_ASSIGNMENT_RECORDS_F</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"WLF_ASSIGNMENT_RECORDS_F","description":"Table to store Assignment Records.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="wlfassignmentdestattachment-8815.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="wlfassignmentrules-19156.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">WLF_ASSIGNMENT_RECORDS_F<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="wlfassignmentrecordsf-12835"></span><span id="OEDMHwlfassignmentrecordsf-12835" data-help-type="cloud-saas-docid"></span><span id="WLF_ASSIGNMENT_RECORDS_F" data-help-type="cloud-saas"></span><span class="chapterstart" id="wlfassignmentrecordsf-12835">WLF_ASSIGNMENT_RECORDS_F</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Table to store Assignment Records.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: WLF</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: FUSION_TS_TX_DATA</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="wlfassignmentrecordsf-12835__entry__1">Name </th>
+                     <th class="entry" id="wlfassignmentrecordsf-12835__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__1">
+                        <p class="p">WLF_ASSIGNMENT_RECS_F_PK</p>
+                     </td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__2">
+                        <p class="p">ASSIGNMENT_RECORD_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="wlfassignmentrecordsf-12835__entry__5">Name</th>
+                     <th class="entry" id="wlfassignmentrecordsf-12835__entry__6">Datatype</th>
+                     <th class="entry" id="wlfassignmentrecordsf-12835__entry__7">Length</th>
+                     <th class="entry" id="wlfassignmentrecordsf-12835__entry__8">Precision</th>
+                     <th class="entry" id="wlfassignmentrecordsf-12835__entry__9">Not-null</th>
+                     <th class="entry" id="wlfassignmentrecordsf-12835__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ASSIGNMENT_RECORD_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9">Yes</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">System generated unique identifier.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ASSIGNMENT_RECORD_NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">ASSIGNMENT_RECORD_NUMBER</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ACCESS_PERMISSION_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Learner level access permission id to the learning item.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">PRE_ASSIGNMENT_RECORD_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Predecessor assignment record id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SUCC_ASSIGNMENT_RECORD_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Successor assignment record id</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">REASON_CODE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Reason for assignment status change</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">EFFECTIVE_START_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9">Yes</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Date Effective Entity: indicates the date at the beginning of the date range within which the row is effective.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">EFFECTIVE_END_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9">Yes</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Date Effective Entity: indicates the date at the end of the date range within which the row is effective.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">EVENT_ASSIGNMENT_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">EVENT_ASSIGNMENT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">EVENT_CREATED_BY_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">EVENT_CREATED_BY_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">VALIDITY_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">The date from which the completed assignment is valid</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">EXPIRATION_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">The date that the assignment will expire.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ASSIGNMENT_RULE_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">ASSIGNMENT_RULE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">LEARNER_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">LEARNER_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ATTACHMENT_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">ATTACHMENT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">DATE_STATUS_CHANGED</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">DATE_STATUS_CHANGED</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">TOTAL_LEARNING_TIME</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">TOTAL_LEARNING_TIME</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">STATUS</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">32</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9">Yes</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Current status of the share {ACTIVE, COMPLETED, EXPIRED, REVOKED, DELETED}.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">NOTIFICATION_STATUS</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">32</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9">Yes</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Current status of the share's notification {START, ..., END}.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">CALCULATED_DUE_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">The due date which is calculated based on the rules for the assignment.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">COMPLETION_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">The date and time of the completion of the share.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">IS_HISTORY_FLAG</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">1</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">IS_HISTORY_FLAG</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SOURCE_INFO</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">240</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Intended for customers to track where their imported records came from.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SOURCE_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Intended for customers to track where their imported records came from.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SOURCE_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Intended for customers to track where their imported records came from.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">LEARNING_ITEM_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Associated content object. Denormalized from WLF_EVENTS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">LEARNING_ITEM_CATEGORY</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Learning Item Category to differentiate same learning item type objects</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">EVENT_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Polymorphic discriminator column. Denormalized from WLF_EVENTS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">EVENT_SUB_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">EVENT_SUB_TYPE. Denormalized from WLF_EVENTS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ATTRIBUTION_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">ATTRIBUTION_ID. Denormalized from WLF_EVENTS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ATTRIBUTION_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">ATTRIBUTION_TYPE. Denormalized from WLF_EVENTS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ATTRIBUTION_LOOKUP_CODE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">ATTRIBUTION_LOOKUP_CODE. Denormalized from WLF_EVENTS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ASSIGNED_ON_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">The date that the assignment is assigned and visible to the learner.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">STATUS_CHANGE_COMMENT</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">4000</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Comments to be captured during status change. For example during Withdrawal or Completion.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">STATUS_CHANGE_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">To capture the change in status like Withdrawal or Completion either by Specialist, Self or Auto.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">64</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9">Yes</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9">Yes</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">64</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9">Yes</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9">Yes</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">32</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ENTERPRISE_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9">Yes</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Identifier of Enterprise, used for multi-tenancy partitioning. Foreign key to HR_ORGANIZATION_UNITS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">9</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9">Yes</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">LI_EFFECTIVE_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">indicates the date combined with learning item id  to be referenced with learning item table.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_CATEGORY</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE1</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE3</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE4</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE5</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE6</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE7</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE8</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE9</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE10</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE11</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE12</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE13</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE14</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE15</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE16</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE17</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE19</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE20</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE21</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE22</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE23</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE24</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE25</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE26</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE27</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE28</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE29</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">150</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER1</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER3</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER4</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER5</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER6</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER7</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER8</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER9</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER10</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER11</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER12</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER13</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER14</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER15</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER16</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER17</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER19</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_NUMBER20</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE1</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE3</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE4</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE5</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE6</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE7</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE8</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE9</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE10</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE11</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE12</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE13</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE14</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SH_ATTRIBUTE_DATE15</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Descriptive Flexfield: segment of the user descriptive flexfield.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">REQUEST_DETAIL_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Identifier of request detail. Foreign key to WLF_REQUEST_DETAILS.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">TOTAL_ACTUAL_EFFORT</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">9</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Actual effort learner has spent on an assignment.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">SUB_STATUS</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Substatus of assignment record.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">EFFORT_UOM</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">EFFORT_UOM</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">PRICING_RULE_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Identifier of pricing rule. Foreign key to WLF_PRICING_RULES_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">PRICE_LOCK_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Indicates date when price is locked.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">TRANSACTION_DETAILS_RULE_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Identifier of pricing rule which is specific for assignment. Foreign key to WLF_PRICING_RULES_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">PEND_PREREQ_CUTOFF_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Cutoff date when prereq has to evaluated</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">PH_DESTINATION_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Placeholder destination id from WLF_PH_DESTINATION_F table</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">REQUESTED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">The date on which assignment was requested</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">REQUEST_APPROVED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">The date on which assignment request was approved</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">REQUEST_REJECTED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">The date on which assignment request was rejected</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">WAITLISTED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">The date on which learner was placed on waitlist</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">DELETED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">The date on which assignment record status was changed to deleted</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">WITHDRAWN_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">The date on which assignment for a learner has been withdrawn</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">WAITLIST_POSITION</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">This columns indicates the waitlisting position for a learner on an offering</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ADMIN_ACCESS_PERMISSION_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Admin access permission identifier</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">PENDING_PREREQ_ENTERED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Date on which assignment is entered into the pending prerequisite status</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">PENDING_PREREQ_EXITED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Date on which assignment is exited out of the pending prerequisite status</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">WAITLIST_EXITED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Date on which learner was confirmed with a seat</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ASSIGNMENT_STARTED_ON_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Date on which learner started working on the learning assignment</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">CONTENT_COMPLETION_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Date on which learner moved into the content completion status</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">EVALUATION_SUBMITTED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Date on which learner submitted the evaluation</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">PENDING_PAY_ENTERED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Date on which assignment record entered to pending payment.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">STATUS_EXPIRATION_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Date on which current assignment status expires.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">IS_COURSE_SUBORDINATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Indicates master assignment</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">PAYMENT_RULE_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Identifier for pricing rule Payment Type.Foreign key to WLF_PAYMENT_RULES_F.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">BPM_TASK_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">64</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">BPM Task Identifier for the approval record</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">WITHDRAW_REQUESTED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">this column is used to store date of when withdraw requested</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">CPE_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">This column stores continued professional education type. This column accepts values for lookup ORA_WLF_CPE_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">CPE_POINTS</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">This column stores continued professional education points for the given continued professional education type stored in CPE_TYPE column</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">CATEGORY_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">This column stores the category id of the assignment</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">CATEGORY</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">This column stores the category of the assignment, this is applicable mainly for recommendations to categorize recommendations</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ACTUAL_SCORE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8">9</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">This column represents actual score rolled up from completion engine or user populates for external learning assignments</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">USE_COMPLETED_ATTEMPTS_FLAG</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">1</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">This column will be used in the context of assignments auto completion. Assignments will not be auto completed when this flag is set with 'N' value.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">LI_DEF_USED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Represents the timestamp of the learning item change used for this assignment record creation/update</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">LAST_RECONCILE_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Represents the time when the reconcile is completed for assignment record.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">LEARNING_ITEM_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">32</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Polymorphic discriminator column { DOCUMENT, VIDEO, TUTORIAL ... }.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">LEARNING_ITEM_SUB_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Learning Item sub type for the learning item type like ELearning. eg: Tutorial, Video etc.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ORIGINAL_EVENT_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Column to populate original denormalized event type when error assginment is created.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">AC_EXPIRE_OLD_ON_COMPLETION</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">1</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Option to expire all completed assignments on current assignment completion</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">IN_ELASTIC</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">1</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Indicates if access is processed to security index or not</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">IS_FORCE_RETAKE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">1</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Admin controlled force retake assignment flag</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">EXEMPTED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">The date on which assignment for a learner has been exempted</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">PENDING_SEAT_ACPT_ENTERED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Represents the date on which assignment is entered into the pending seat acceptance status</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">PENDING_SEAT_ACPT_EXITED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Represents the date on which assignment is exited out of the pending seat acceptance status</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ASSIGNMENT_ACTIVATED_ON_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Represents the date when assignment entered to Active status</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">ASSIGNMENT_COMPLETED_BY</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">30</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">This column stores how the assignment got completed</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">INCOMPLETE_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Represents the date when assignment entered to Incomplete status</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__5">UPDATE_STATUS_ON_COURSE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__7">1</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__8"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__9"></td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__10">Indicates whether the course status needs to be updated when the activity is marked as Didn't Attend</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="wlfassignmentrecordsf-12835__entry__965">Index</th>
+                     <th class="entry" id="wlfassignmentrecordsf-12835__entry__966">Uniqueness</th>
+                     <th class="entry" id="wlfassignmentrecordsf-12835__entry__967">Tablespace</th>
+                     <th class="entry" id="wlfassignmentrecordsf-12835__entry__968">Columns</th>
+                     <th class="entry" id="wlfassignmentrecordsf-12835__entry__969">Status</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECORDS_F_N10</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">SUB_STATUS, STATUS</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECORDS_F_N12</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">REQUEST_DETAIL_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECORDS_F_N13</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">LEARNER_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE, STATUS, EVENT_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECORDS_F_N14</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">ATTRIBUTION_ID, ATTRIBUTION_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECORDS_F_N15</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">ASSIGNED_ON_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECORDS_F_N16</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">LEARNING_ITEM_TYPE, LEARNING_ITEM_SUB_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECORDS_F_N17</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">ORIGINAL_EVENT_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECORDS_F_N21</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">TRUNC("ASSIGNED_ON_DATE")</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECORDS_F_N27</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">WLF_ASSIGNMENT_RECORDS_F_N27</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">LEARNING_ITEM_CATEGORY</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECS_F_N1</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">EVENT_ASSIGNMENT_ID, EFFECTIVE_END_DATE, LEARNER_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECS_F_N11</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">ASSIGNMENT_RECORD_NUMBER</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECS_F_N18</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">LEARNING_ITEM_ID, LEARNER_ID, ASSIGNMENT_RECORD_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECS_F_N2</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">LEARNER_ID, LEARNING_ITEM_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE, STATUS</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECS_F_N3</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">STATUS, SUB_STATUS</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECS_F_N4</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">EVENT_CREATED_BY_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECS_F_N5</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">COMPLETION_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECS_F_N7</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">NOTIFICATION_STATUS</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECS_F_N8</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">EVENT_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECS_F_N9</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">LEARNING_ITEM_ID, LEARNER_ID, EFFECTIVE_END_DATE, ACCESS_PERMISSION_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECS_F_U1</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">ASSIGNMENT_RECORD_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_REC_F_N19</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">TRUNC("LAST_UPDATE_DATE"), EVENT_TYPE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_REC_F_N20</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">CAST("CALCULATED_DUE_DATE" AS TIMESTAMP)</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969">Obsolete</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_RECORDS_F_N22</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">CREATION_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_REC_F_N23</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">IN_ELASTIC</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_REC_F_N24</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">LI_DEF_USED_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_REC_F_N25</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">EVENT_ASSIGNMENT_ID, LEARNER_ID</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_REC_F_N26</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">CAST("CALCULATED_DUE_DATE" AS TIMESTAMP), STATUS, EVENT_TYPE, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__965">WLF_ASSIGNMENT_REC_F_N27</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__966">Non Unique</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__967">Default</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__968">EVENT_ASSIGNMENT_ID, EVENT_TYPE, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</td>
+                     <td class="entry" headers="wlfassignmentrecordsf-12835__entry__969"></td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

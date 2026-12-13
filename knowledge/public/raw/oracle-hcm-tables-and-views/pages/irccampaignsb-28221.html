@@ -1,0 +1,591 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="ircbulkactionitems-3806.html" title="Previous" type="text/html"><link rel="next" href="irccampaignstl-21720.html" title="Next" type="text/html"><meta name="description" content="Base table for Campaign Management. Stores the basic properties of a Campaign"><meta property="og:description" content="Base table for Campaign Management. Stores the basic properties of a Campaign"><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 04:15:06 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>IRC_CAMPAIGNS_B</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"IRC_CAMPAIGNS_B","description":"Base table for Campaign Management. Stores the basic properties of a Campaign","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="ircbulkactionitems-3806.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="irccampaignstl-21720.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">IRC_CAMPAIGNS_B<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="irccampaignsb-28221"></span><span id="OEDMHirccampaignsb-28221" data-help-type="cloud-saas-docid"></span><span id="IRC_CAMPAIGNS_B" data-help-type="cloud-saas"></span><span class="chapterstart" id="irccampaignsb-28221">IRC_CAMPAIGNS_B</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">Base table for Campaign Management. Stores the basic properties of a Campaign</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: IRC</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: Default</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="irccampaignsb-28221__entry__1">Name </th>
+                     <th class="entry" id="irccampaignsb-28221__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__1">
+                        <p class="p">IRC_CAMPAIGNS_B_PK</p>
+                     </td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__2">
+                        <p class="p">CAMPAIGN_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="irccampaignsb-28221__entry__5">Name</th>
+                     <th class="entry" id="irccampaignsb-28221__entry__6">Datatype</th>
+                     <th class="entry" id="irccampaignsb-28221__entry__7">Length</th>
+                     <th class="entry" id="irccampaignsb-28221__entry__8">Precision</th>
+                     <th class="entry" id="irccampaignsb-28221__entry__9">Not-null</th>
+                     <th class="entry" id="irccampaignsb-28221__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">CAMPAIGN_ID</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">NUMBER</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8">18</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9">Yes</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Primary key for this table. System generated.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">HCM_LIST_ID</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">NUMBER</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8">18</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Identifier of HCM Audience List.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">HCM_LIST_EXTRACTION_DATE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the date and time on which the HCM List was extracted.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">RESPONSE_OPTION</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">30</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the response option of the get response purpose code of a campaign. Lookup type - ORA_IRC_CAMP_RESPONSE_OPTIONS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">ELIG_OBJ_ID</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">NUMBER</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8">18</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the eligibility Object Id. Foreign Key to ben_elig_obj_f table</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">ELIG_PRFL_ID</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">NUMBER</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8">18</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Foreign key to IRC_CAMP_ELIG_MAPPING table. Stores the Eligibility Profile id.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">CAMPAIGN_CODE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">30</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9">Yes</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Unique code to determine a campaign for a campaign type.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">CAMPAIGN_STATUS_CODE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">30</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9">Yes</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the status of the campaign. Lookup type - ORA_IRC_CAMP_STATUS</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">PURPOSE_CODE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">30</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the purpose of the campaign. Lookup type - ORA_IRC_CAMP_PURPOSE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">TARGET_GOAL_VALUE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">NUMBER</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8">10</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the target metric for the campaign to compare against the outcome i.e responses or conversions</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">CAMPAIGN_LANGUAGE_CODE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">30</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the language in which the campaign will be run i.e when deriving names of the objects like Requisitions etc while sending emails. Will be defaulted to the language of the creator of the campaign.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">CAMPAIGN_TYPE_CODE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">30</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the type of Campaign as lookup code. Lookup type - ORA_IRC_CAMPAIGN_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">SEARCH_REQUISITIONS_FLAG</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">1</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Indicates whether to use saved search for deriving requisitions or getting the static list from IRC_CAMP_REQUISITIONS table. Default value 'N'</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">REQ_SAVED_SEARCH_ID</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">NUMBER</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8">18</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Foreign key to IRC_SAVED_SEARCHES table. Stores the saved search criteria for deriving requisitions associated for a campaign.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">AUDIENCE_SAVED_SEARCH_ID</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">NUMBER</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8">18</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Foreign key to IRC_SAVED_SEARCHES table. Stores the saved search criteria for deriving audience.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">AUDIENCE_POPULATED_FLAG</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">1</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Indicates if audience is generated for this campaign. Default value 'N'</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">AUD_REHIRE_ELIG_ENABLED_FLAG</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">1</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Specifies if the candidates who are not eligible to be re-hired are ignored for this campaign audience</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">AUD_EMAIL_LIMIT_ENABLED_FLAG</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">1</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Specifies if email cap is enabled on this campaign audience</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">ACTIVATED_ON_DATE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the date and time on which the campaign was activated</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">CANCELLED_ON_DATE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the date and time on which the campaign was cancelled</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">CLOSED_ON_DATE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the date and time on which the campaign was closed</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">REFRESH_UNTIL_DATE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the date and time until which the campaign audience will be refreshed.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">VANITY_CONFIG_ID</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">NUMBER</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8">18</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Vanity Config Id. Foreign Key to IRC_CAMP_VANITY_CONFIG table</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">TEAM_ID</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">NUMBER</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8">18</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Identifier of communications teams table. Foreign key to irc_camp_comm_teams_b</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">JOURNEY_ID</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">NUMBER</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8">18</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Value that uniquely identifies the journey.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">EXCLUDE_JOURNEY_AUD_FLAG</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">1</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Indicates to filter out from final audience, if person has already been assigned to bussiness object item (Journey or Learn).</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">JOURNEY_COMMUNICATION_GOAL</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">30</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the communication goal of journey campaign. Lookup type - ORA_HCO_CAMP_JOURNEY_COMM_GOAL</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">JOURNEY_ASSIGNED_DATE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Date on which the journey was assigned</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">AUDIENCE_COUNT</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">NUMBER</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8">18</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the audience count of the campaign</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">CAMPAIGN_MEDIUM_CODE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">32</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9">Yes</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Stores the medium of the campaign. Lookup type - ORA_HCO_CAMP_MEDIUM_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">NUMBER</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8">9</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9">Yes</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">64</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9">Yes</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9">Yes</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">64</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9">Yes</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9">Yes</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">32</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__5">CAMPAIGN_DURATION_CODE</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__7">30</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__8"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__9"></td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__10">This value is coming from the lookup type: ORA_HCO_CAMPAIGN_DURATION_CODE.</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="irccampaignsb-28221__entry__233">Table</th>
+                     <th class="entry" id="irccampaignsb-28221__entry__234">Foreign Table</th>
+                     <th class="entry" id="irccampaignsb-28221__entry__235">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">IRC_CAMPAIGNS_B</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_saved_searches</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">REQ_SAVED_SEARCH_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">IRC_CAMPAIGNS_B</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_saved_searches</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">AUDIENCE_SAVED_SEARCH_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">IRC_CAMPAIGNS_B</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_camp_vanity_config</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">VANITY_CONFIG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">IRC_CAMPAIGNS_B</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_camp_elig_mapping</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">ELIG_PRFL_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">IRC_CAMPAIGNS_B</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_camp_comm_teams_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">TEAM_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_audience_status</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_audience_source</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_elig_bu_metrics</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_category_mapping</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_bo_associations</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_journey_metrics</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_conversions</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_elig_loc_metrics</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_track_response</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_goals_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_person_journey_status</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_elig_mapping</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_audience_upload</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_assets_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_saved_searches</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_external_workspaces</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_campaigns_tl</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_requisitions</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_audience</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_properties</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__233">irc_camp_languages</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__234">irc_campaigns_b</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__235">CAMPAIGN_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="irccampaignsb-28221__entry__314">Index</th>
+                     <th class="entry" id="irccampaignsb-28221__entry__315">Uniqueness</th>
+                     <th class="entry" id="irccampaignsb-28221__entry__316">Tablespace</th>
+                     <th class="entry" id="irccampaignsb-28221__entry__317">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__314">IRC_CAMPAIGNS_B_FK1</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__315">Non Unique</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__316">Default</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__317">REQ_SAVED_SEARCH_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__314">IRC_CAMPAIGNS_B_FK2</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__315">Non Unique</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__316">Default</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__317">AUDIENCE_SAVED_SEARCH_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__314">IRC_CAMPAIGNS_B_FK3</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__315">Non Unique</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__316">Default</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__317">VANITY_CONFIG_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__314">IRC_CAMPAIGNS_B_FK4</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__315">Non Unique</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__316">Default</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__317">ELIG_PRFL_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__314">IRC_CAMPAIGNS_B_FK5</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__315">Non Unique</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__316">Default</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__317">TEAM_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__314">IRC_CAMPAIGNS_B_FK6</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__315">Non Unique</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__316">Default</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__317">ELIG_OBJ_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__314">IRC_CAMPAIGNS_B_FK7</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__315">Non Unique</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__316">Default</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__317">HCM_LIST_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__314">IRC_CAMPAIGNS_B_N1</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__315">Non Unique</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__316">Default</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__317">CAMPAIGN_TYPE_CODE, CAMPAIGN_CODE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="irccampaignsb-28221__entry__314">IRC_CAMPAIGNS_B_PK</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__315">Unique</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__316">Default</td>
+                     <td class="entry" headers="irccampaignsb-28221__entry__317">CAMPAIGN_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

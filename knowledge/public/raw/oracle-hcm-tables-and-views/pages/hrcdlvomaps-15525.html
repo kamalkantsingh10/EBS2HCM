@@ -1,0 +1,322 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="hrcdlvoflexmaps-26357.html" title="Previous" type="text/html"><link rel="next" href="hrcdlvotables-30370.html" title="Next" type="text/html"><meta name="description" content="HRC_DL_VO_MAPS is used to record the View Objects mapped at import time so that they may be referenced at load time to ensure the appropriate VO data is located from the Data Loader stage table columns. When data is imported for a business object, Metadata manager analyses the ADF View Object to determine the names and types of Data Loader eligible attributes used in the View Object."><meta property="og:description" content="HRC_DL_VO_MAPS is used to record the View Objects mapped at import time so that they may be referenced at load time to ensure the appropriate VO data is located from the Data Loader stage table columns. When data is imported for a business object, Metadata manager analyses the ADF View Object to determine the names and types of Data Loader eligible attributes used in the View Object."><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:08:19 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>HRC_DL_VO_MAPS</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"HRC_DL_VO_MAPS","description":"HRC_DL_VO_MAPS is used to record the View Objects mapped at import time so that they may be referenced at load time to ensure the appropriate VO data is located from the Data Loader stage table columns. When data is imported for a business object, Metadata manager analyses the ADF View Object to determine the names and types of Data Loader eligible attributes used in the View Object.","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="hrcdlvoflexmaps-26357.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="hrcdlvotables-30370.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">HRC_DL_VO_MAPS<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="hrcdlvomaps-15525"></span><span id="OEDMHhrcdlvomaps-15525" data-help-type="cloud-saas-docid"></span><span id="HRC_DL_VO_MAPS" data-help-type="cloud-saas"></span><span class="chapterstart" id="hrcdlvomaps-15525">HRC_DL_VO_MAPS</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p">HRC_DL_VO_MAPS is used to record the View Objects mapped at import time so that they may be referenced at load time to ensure the appropriate VO data is located from the Data Loader stage table columns.
+When data is imported for a business object, Metadata manager analyses the ADF View Object to determine the names and types of Data Loader eligible attributes used in the View Object.</p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: HRC</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: TABLE</p>
+            </li>
+            <li class="li">
+               <p class="p">Tablespace: Default</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Primary Key</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Primary Key"><colgroup><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcdlvomaps-15525__entry__1">Name </th>
+                     <th class="entry" id="hrcdlvomaps-15525__entry__2">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__1">
+                        <p class="p">HRC_DL_VO_MAPS_PK</p>
+                     </td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__2">
+                        <p class="p">VO_MAPPING_ID</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col><col><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcdlvomaps-15525__entry__5">Name</th>
+                     <th class="entry" id="hrcdlvomaps-15525__entry__6">Datatype</th>
+                     <th class="entry" id="hrcdlvomaps-15525__entry__7">Length</th>
+                     <th class="entry" id="hrcdlvomaps-15525__entry__8">Precision</th>
+                     <th class="entry" id="hrcdlvomaps-15525__entry__9">Not-null</th>
+                     <th class="entry" id="hrcdlvomaps-15525__entry__10">Comments</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">VO_MAPPING_ID</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8">18</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">VO_MAPPING_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">FLEX_AVAILABLE</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7">3</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">FLEX_AVAILABLE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">BUSINESS_OBJECT_ID</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8">18</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">BUSINESS_OBJECT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">VO_MAPPING_HASH</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7">100</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">VO_MAPPING_HASH</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">IS_TRANSIENT_FLAG</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7">1</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">Provides information about a VO's transient nature. The default value is set to 'N', indicating NO</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">IS_MULTIPLE_UK</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7">1</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">Indicates if the LOCAL Surrogate Key (and if a child object the PARENT Surrogate Key), has multiple User Key Lists mapped within this VO Map. The default value is set to 'N', indicating NO</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">CREATED_BY</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7">64</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">Who column: indicates the user who created the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">CREATION_DATE</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">Who column: indicates the date and time of the creation of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">LAST_UPDATED_BY</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7">64</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">Who column: indicates the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">LAST_UPDATE_DATE</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">TIMESTAMP</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">Who column: indicates the date and time of the last update of the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">LAST_UPDATE_LOGIN</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7">32</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">Who column: indicates the session login associated to the user who last updated the row.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">OBJECT_VERSION_NUMBER</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8">9</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">Used to implement optimistic locking. This number is incremented every time that the row is updated. The number is compared at the start and end of a transaction to detect whether another session has updated the row since it was queried.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">ENTERPRISE_ID</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8">18</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">ENTERPRISE_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">BUS_OBJ_DATE_TYPE</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7">50</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9">Yes</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">BUS_OBJ_DATE_TYPE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">UK_DEO_OVERRIDE</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7">1</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">UK_DEO_OVERRIDE</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">TRANSLATION_BUSINESS_OBJECT_ID</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">NUMBER</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8">18</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">Stores the Translation Business Object ID value</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">TRANSLATION_FLAG</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7">1</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">Value will be "Y" for Translation Entities else will be "N".  For Existing rows value will be NULL</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">LESD_CHANGE_RESTRICTED</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7">1</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">For a Date Effective object, Y indicates that change to the Least Effective Start Date is restricted.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">LEED_CHANGE_RESTRICTED</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7">1</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">For a Date Effective object, Y indicates that change to the Last Effective End Date is restricted.</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">ORA_SEARCH_ENABLED</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7">1</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">If OS custom property exists on TopLevel VO then Y else blank</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__5">RESTRICT_FLEX_FIELD_CONTEXTS</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__6">VARCHAR2</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__7">1</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__8"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__9"></td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__10">If flex field contexts are restricted on TopLevel VO then Y else blank</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Foreign Keys</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Foreign Keys"><colgroup><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcdlvomaps-15525__entry__137">Table</th>
+                     <th class="entry" id="hrcdlvomaps-15525__entry__138">Foreign Table</th>
+                     <th class="entry" id="hrcdlvomaps-15525__entry__139">Foreign Key Column</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__137">HRC_DL_VO_MAPS</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__138">hrc_dl_business_objects</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__139">BUSINESS_OBJECT_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__137">hrc_dl_rollback_log_lines</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__138">hrc_dl_vo_maps</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__139">VO_MAPPING_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__137">hrc_dl_stg_logical_lines</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__138">hrc_dl_vo_maps</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__139">VO_MAPPING_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__137">hrc_dl_vo_user_key_sql</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__138">hrc_dl_vo_maps</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__139">VO_MAPPING_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__137">hrc_dl_logical_lines</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__138">hrc_dl_vo_maps</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__139">VO_MAPPING_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__137">hrc_dl_audit_headers</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__138">hrc_dl_vo_maps</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__139">VO_MAPPING_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Indexes</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Indexes"><colgroup><col><col><col><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="hrcdlvomaps-15525__entry__158">Index</th>
+                     <th class="entry" id="hrcdlvomaps-15525__entry__159">Uniqueness</th>
+                     <th class="entry" id="hrcdlvomaps-15525__entry__160">Tablespace</th>
+                     <th class="entry" id="hrcdlvomaps-15525__entry__161">Columns</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__158">HRC_DL_VO_MAPS_PK</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__159">Unique</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__160">Default</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__161">VO_MAPPING_ID</td>
+                  </tr>
+                  <tr class="row">
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__158">HRC_DL_VO_MAPS_U1</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__159">Unique</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__160">Default</td>
+                     <td class="entry" headers="hrcdlvomaps-15525__entry__161">VO_MAPPING_HASH, ENTERPRISE_ID</td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>

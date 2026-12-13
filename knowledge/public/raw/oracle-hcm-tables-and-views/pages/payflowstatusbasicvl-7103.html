@@ -1,0 +1,724 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns:table="http://dita-ot.sourceforge.net/ns/201007/dita-ot/table" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta charset="UTF-8"><link rel="prev" href="payflowsearchvl-6977.html" title="Previous" type="text/html"><link rel="next" href="payflowstatussummaryvl-8412.html" title="Next" type="text/html"><meta name="description" content><meta property="og:description" content><meta property="og:title" content="Tables and Views for HCM"><meta name="application-name" content="Tables and Views for HCM"><meta name="dcterms:title" content="Tables and Views for HCM"><meta name="dcterms.title" content="Tables and Views for HCM"><meta name="doctitle" content="Tables and Views for HCM"><meta name="dcterms.created" content="Wed Jul 08 03:46:33 PDT 2026"><meta name="dcterms.dateCopyrighted" content="2026"><meta name="dcterms.category" content="cloud"><meta name="dcterms.isVersionOf" content="OEDMH"><meta name="dcterms.alternative" content="oedmh"><meta name="dcterms.product" content="en/cloud/saas/human-resources"><script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"cloud","element_name":"Cloud","display_in_url":true},"suite":{"short_name":"saas","element_name":"Cloud Applications","display_in_url":true},"product_group":{"short_name":"human-capital-management","element_name":"Human Capital Management","display_in_url":false},"product":{"short_name":"human-resources","element_name":"Human Resources","display_in_url":true},"release":{"short_name":"latest","element_name":"FA Latest","display_in_url":false}}}</script><title>PAY_FLOW_STATUS_BASIC_VL</title>
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--saved from url=(0023)https://docs.oracle.com-->
+  <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+  <script>
+	document.write('<style type="text/css">');
+	document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+	document.write('</style>');
+  </script>
+  <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+
+  <script>
+	if (window.require === undefined) {
+		document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+		document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet">');
+	}
+  </script>
+
+  <meta name="generator" content="Fusion Publishing Server, UAE Ditamap Publisher">
+  <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+  <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+
+
+    <meta name="dcterms.identifier" content="G34735-06">
+    <meta name="dcterms.release" content="FA Latest">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PAY_FLOW_STATUS_BASIC_VL","description":"","datePublished":"2026-07-08 CST","dateModified":"2026-07-08 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head><body><div class="noscript alert alert-danger text-center" role="alert"><a class="pull-left" href="payflowsearchvl-6977.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a><a class="pull-right" href="payflowstatussummaryvl-8412.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a><span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+		</div><article><header><style>table:not(.fsModule) th,table:not(.fsModule) td{width:auto !important;}</style><ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList"><li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Tables and Views for HCM</span></a><meta property="position" content="0"></li><li class="active" property="itemListElement" typeof="ListItem">PAY_FLOW_STATUS_BASIC_VL<meta property="position" content="1"></li></ol><h1 class="fa-chapter topic_link"><span id="payflowstatusbasicvl-7103"></span><span id="OEDMHpayflowstatusbasicvl-7103" data-help-type="cloud-saas-docid"></span><span id="PAY_FLOW_STATUS_BASIC_VL" data-help-type="cloud-saas"></span><span class="chapterstart" id="payflowstatusbasicvl-7103">PAY_FLOW_STATUS_BASIC_VL</span></h1></header><div>
+   <p></p>
+   
+   
+   <div class="body"><p class="shortdesc"></p>
+      <p class="p"></p>
+      <section class="section"><h2 class="title sectiontitle">Details</h2>
+         
+         <ul class="ul">
+            <li class="li">
+               <p class="p">Schema: FUSION</p>
+            </li>
+            <li class="li">
+               <p class="p">Object owner: PAY</p>
+            </li>
+            <li class="li">
+               <p class="p">Object type: VIEW</p>
+            </li>
+         </ul>
+      </section>
+      <section class="section"></section>
+      <section class="section"><h2 class="title sectiontitle">Columns</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Columns"><colgroup><col></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry" id="payflowstatusbasicvl-7103__entry__1">Name</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry" headers="payflowstatusbasicvl-7103__entry__1">
+                        <p class="p">FLOW_INSTANCE_ID</p>
+                        <p class="p">BASE_FLOW_ID</p>
+                        <p class="p">FLOW_NAME</p>
+                        <p class="p">FLOW_PATTERN</p>
+                        <p class="p">SUBMITTED_BY</p>
+                        <p class="p">SUBMITTED_ON</p>
+                        <p class="p">SCHEDULED_DATE</p>
+                        <p class="p">FLOW_STATUS</p>
+                        <p class="p">WITH_ERROR</p>
+                        <p class="p">OVERDUE</p>
+                        <p class="p">TAKING_LONGER</p>
+                        <p class="p">EXPECTED_TIME_LEFT</p>
+                        <p class="p">FLOW_STATUS_MEANING</p>
+                        <p class="p">STATUS_CODE</p>
+                        <p class="p">STATUS</p>
+                        <p class="p">TASK_STATUS_CODE</p>
+                        <p class="p">LDG_NAME</p>
+                        <p class="p">LDG_ID</p>
+                        <p class="p">LC_CODE</p>
+                        <p class="p">SUMMARY_TYPE</p>
+                        <p class="p">SUMMARY_BREAKDOWN</p>
+                        <p class="p">PAYROLL</p>
+                        <p class="p">LOCATION</p>
+                        <p class="p">TRU</p>
+                        <p class="p">PSU</p>
+                        <p class="p">EXTRACT_TYPE</p>
+                        <p class="p">EXTRACT_GROUP</p>
+                        <p class="p">EXTRACT_AREA</p>
+                        <p class="p">REPORT_CATEGORY_ID</p>
+                        <p class="p">BASE_CHECKLIST_ID</p>
+                        <p class="p">BASE_TASK_ID</p>
+                        <p class="p">TASK_TYPE</p>
+                        <p class="p">CHECKLIST_NAME</p>
+                        <p class="p">TASK_NAME</p>
+                        <p class="p">BASE_TASK_NAME</p>
+                        <p class="p">PT_TASK_TYPE</p>
+                        <p class="p">TASK_SUBMITTED_BY</p>
+                        <p class="p">TASK_SUBMITTED_ON</p>
+                        <p class="p">TASK_SCHEDULED_DATE</p>
+                        <p class="p">TASK_LAST_UPDATE_DATE</p>
+                        <p class="p">TASK_INSTANCE_ID</p>
+                        <p class="p">BASE_TASK_ACTION_ID</p>
+                        <p class="p">BASE_FLOW_TASK_ID</p>
+                        <p class="p">FLOW_DESC</p>
+                        <p class="p">SCHEDULE_END_DATE</p>
+                        <p class="p">RECURRING_FLAG</p>
+                        <p class="p">RECUR_SCH_FORMULA_ID</p>
+                        <p class="p">RECUR_TIME_COMPONENT</p>
+                        <p class="p">RECUR_SCH_TIME_DEF_ID</p>
+                        <p class="p">RUN_SEQUENCE</p>
+                        <p class="p">TARGET_URI</p>
+                        <p class="p">TASK_CHK_INST_ID</p>
+                        <p class="p">CHECKLIST_DESCRIPTION</p>
+                        <p class="p">TASK_DESCRIPTION</p>
+                        <p class="p">INT_TASK_CODE</p>
+                        <p class="p">DEFAULT_FLOW_FLAG</p>
+                        <p class="p">SKIP_FLOW_FLAG</p>
+                        <p class="p">SKIP_TASK_FLAG</p>
+                        <p class="p">FORCE_SUBMIT_FLAG</p>
+                        <p class="p">BATCH_LOADER</p>
+                        <p class="p">ACTION_ALLOWED</p>
+                        <p class="p">MODULE_NAME</p>
+                        <p class="p">ARCHIVED_INFORMATION</p>
+                        <p class="p">NUMBER_OF_OBJECTS_PROGRESS</p>
+                        <p class="p">ERROR_MESSAGE_COUNT</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+      <section class="section"><h2 class="title sectiontitle">Query</h2>
+         
+         <table class="customlayout" style="table-layout: auto; width: 95%" summary="Query"><colgroup><col style="width:100%"></colgroup><thead class="thead">
+                  <tr class="row">
+                     <th class="entry colsep-0 rowsep-0" id="payflowstatusbasicvl-7103__entry__3">SQL_Statement</th>
+                  </tr>
+               </thead><tbody class="tbody">
+                  <tr class="row rowsep-0">
+                     <td class="entry colsep-0 rowsep-0" headers="payflowstatusbasicvl-7103__entry__3">
+                        <p class="p">select FLOW_INSTANCE_ID,</p>
+                        <p class="p">BASE_FLOW_ID,</p>
+                        <p class="p">FLOW_NAME,</p>
+                        <p class="p">FLOW_PATTERN,</p>
+                        <p class="p">SUBMITTED_BY,</p>
+                        <p class="p">SUBMITTED_ON,</p>
+                        <p class="p">SCHEDULED_DATE,</p>
+                        <p class="p">FLOW_STATUS,</p>
+                        <p class="p">WITH_ERROR,</p>
+                        <p class="p">OVERDUE,</p>
+                        <p class="p">TAKING_LONGER,</p>
+                        <p class="p">EXPECTED_TIME_LEFT,</p>
+                        <p class="p">FLOW_STATUS_MEANING,</p>
+                        <p class="p">STATUS_CODE,</p>
+                        <p class="p">STATUS,</p>
+                        <p class="p">TASK_STATUS_CODE,</p>
+                        <p class="p">LDG_NAME,</p>
+                        <p class="p">LDG_ID,</p>
+                        <p class="p">LC_CODE,</p>
+                        <p class="p">SUMMARY_TYPE,</p>
+                        <p class="p">SUMMARY_BREAKDOWN,</p>
+                        <p class="p">PAYROLL,</p>
+                        <p class="p">LOCATION,</p>
+                        <p class="p">TRU,</p>
+                        <p class="p">PSU,</p>
+                        <p class="p">EXTRACT_TYPE,</p>
+                        <p class="p">EXTRACT_GROUP,</p>
+                        <p class="p">EXTRACT_AREA,</p>
+                        <p class="p">REPORT_CATEGORY_ID,</p>
+                        <p class="p">BASE_CHECKLIST_ID,</p>
+                        <p class="p">BASE_TASK_ID,</p>
+                        <p class="p">TASK_TYPE,</p>
+                        <p class="p">CHECKLIST_NAME,</p>
+                        <p class="p">TASK_NAME,</p>
+                        <p class="p">BASE_TASK_NAME,</p>
+                        <p class="p">PT_TASK_TYPE,</p>
+                        <p class="p">TASK_SUBMITTED_BY,</p>
+                        <p class="p">TASK_SUBMITTED_ON,</p>
+                        <p class="p">TASK_SCHEDULED_DATE,</p>
+                        <p class="p">TASK_LAST_UPDATE_DATE,</p>
+                        <p class="p">TASK_INSTANCE_ID,</p>
+                        <p class="p">BASE_TASK_ACTION_ID,</p>
+                        <p class="p">BASE_FLOW_TASK_ID,</p>
+                        <p class="p">FLOW_DESC,</p>
+                        <p class="p">SCHEDULE_END_DATE,</p>
+                        <p class="p">RECURRING_FLAG,</p>
+                        <p class="p">RECUR_SCH_FORMULA_ID,</p>
+                        <p class="p">RECUR_TIME_COMPONENT,</p>
+                        <p class="p">RECUR_SCH_TIME_DEF_ID,</p>
+                        <p class="p">RUN_SEQUENCE,</p>
+                        <p class="p">TARGET_URI,</p>
+                        <p class="p">TASK_CHK_INST_ID,</p>
+                        <p class="p">CHECKLIST_DESCRIPTION,</p>
+                        <p class="p">TASK_DESCRIPTION,</p>
+                        <p class="p">INT_TASK_CODE,</p>
+                        <p class="p">DEFAULT_FLOW_FLAG,</p>
+                        <p class="p">SKIP_FLOW_FLAG,</p>
+                        <p class="p">SKIP_TASK_FLAG,</p>
+                        <p class="p">FORCE_SUBMIT_FLAG,</p>
+                        <p class="p">BATCH_LOADER,</p>
+                        <p class="p">ACTION_ALLOWED,</p>
+                        <p class="p">MODULE_NAME,</p>
+                        <p class="p">ARCHIVED_INFORMATION,</p>
+                        <p class="p">TOTAL_COMPLETED||'#'|| UNPROCESSED as NUMBER_OF_OBJECTS_PROGRESS,</p>
+                        <p class="p">ERROR_MESSAGE_COUNT</p>
+                        <p class="p">from</p>
+                        <p class="p">(</p>
+                        <p class="p">select Flow_Instance_Id,base_Flow_id,Flow_Name Flow_Name,Flow_Pattern,Submitted_By,Submitted_On,</p>
+                        <p class="p">Scheduled_Date,Flow_Status,With_Error,Overdue,</p>
+                        <p class="p">(case when Expected_Time_Left &lt; sysdate then 1 else null end) Taking_Longer,</p>
+                        <p class="p">decode(status_code,'PROCESSING',Expected_Time_Left-systimestamp,null) Expected_Time_Left,</p>
+                        <p class="p">FLOW_STATUS_MEANING,status_code,</p>
+                        <p class="p">status,</p>
+                        <p class="p">Task_Status_code,</p>
+                        <p class="p">ldg_name,ldg_id,lc_code,summary_type,summary_breakdown,Payroll ,Location, TRU,PSU,</p>
+                        <p class="p">Extract_Type,report_category_id,Extract_Group,Extract_Area,</p>
+                        <p class="p">base_checklist_id,base_task_id, Task_Type,Checklist_Name, Task_Name,BASE_TASK_NAME,pt_task_type,</p>
+                        <p class="p">task_Submitted_By,Task_Submitted_On,Task_Scheduled_Date,task_last_update_Date,task_instance_id,base_task_action_id,base_flow_task_id,</p>
+                        <p class="p">flow_desc,</p>
+                        <p class="p">SCHEDULE_END_DATE,RECURRING_FLAG,RECUR_SCH_FORMULA_ID,RECUR_TIME_COMPONENT,RECUR_SCH_TIME_DEF_ID,RUN_SEQUENCE,TARGET_URI,TASK_CHK_INST_ID,</p>
+                        <p class="p">checklist_description,</p>
+                        <p class="p">task_description,int_task_code,default_flow_flag,skip_flow_flag,skip_task_flag,force_submit_flag,PBL as BATCH_LOADER,action_allowed,module_name,</p>
+                        <p class="p">0 ARCHIVED_INFORMATION,</p>
+                        <p class="p">null TOTAL_COMPLETED,</p>
+                        <p class="p">null UNPROCESSED,</p>
+                        <p class="p">null ERROR_MESSAGE_COUNT</p>
+                        <p class="p">from ( select Flow_Instance_Id,Flow_Name Flow_Name,Flow_Pattern,Submitted_By,Submitted_On,</p>
+                        <p class="p">Scheduled_Date,Flow_Status,With_Error,Overdue,</p>
+                        <p class="p">decode(status_code,'PROCESSING',</p>
+                        <p class="p">pay_statistics_utility_pkg.get_estimated_time (flowtaskid =&gt; BASE_FLOW_TASK_ID,</p>
+                        <p class="p">status_code =&gt; status_code,</p>
+                        <p class="p">taskintanceid =&gt;task_instance_id) +</p>
+                        <p class="p">(select max(lll.creation_date) from pay_requests lll where lll.FLOW_TASK_INSTANCE_ID = task_instance_id),</p>
+                        <p class="p">null) Expected_Time_Left,</p>
+                        <p class="p">FLOW_STATUS_MEANING,status_code,</p>
+                        <p class="p">jjj.meaning status,</p>
+                        <p class="p">Task_Status_code,</p>
+                        <p class="p">ldg_name,ldg_id,lc_code,</p>
+                        <p class="p">decode(nvl(ctx_summary_context,'STATUS'),</p>
+                        <p class="p">'FLOWSTATUS',flow_status_meaning,</p>
+                        <p class="p">'STATUS',jjj.meaning,</p>
+                        <p class="p">'PAYROLL',payroll,</p>
+                        <p class="p">'LOCATION',Location,</p>
+                        <p class="p">'TRU',TRU,</p>
+                        <p class="p">'PSU',PSU,</p>
+                        <p class="p">'EXTTYPE',decode(Extract_type,null,null,substrb(Extract_type,1,instrb(Extract_type,'[#]')-1)),</p>
+                        <p class="p">'EXTGRP',decode(Extract_type,null,null,substrb(Extract_type,instrb(Extract_type,'[#]',1,2)+3)),</p>
+                        <p class="p">'EXTAREA',decode(Extract_type,null,null,Extract_Area)) summary_type,</p>
+                        <p class="p">nvl(ctx_summary_context,'STATUS') summary_breakdown,Payroll ,Location, TRU,PSU,</p>
+                        <p class="p">decode(Extract_type,null,null,substrb(Extract_type,1,instrb(Extract_type,'[#]')-1)) Extract_Type,</p>
+                        <p class="p">decode(Extract_type,null,null,substrb(Extract_type,instrb(Extract_type,'[#]')+3,instrb(Extract_type,'[#]',1,2)-instrb(Extract_type,'[#]',1,1)-3)) report_category_id,</p>
+                        <p class="p">decode(Extract_type,null,null,substrb(Extract_type,instrb(Extract_type,'[#]',1,2)+3)) Extract_Group,</p>
+                        <p class="p">decode(Extract_type,null,null,'[#][#]',null,Extract_Area) Extract_Area,</p>
+                        <p class="p">base_checklist_id,base_task_id, Task_Type,Checklist_Name, Task_Name,BASE_TASK_NAME,pt_task_type,</p>
+                        <p class="p">task_Submitted_By,Task_Submitted_On,Task_Scheduled_Date,task_last_update_Date,task_instance_id,base_task_action_id,base_flow_task_id,</p>
+                        <p class="p">flow_desc,</p>
+                        <p class="p">SCHEDULE_END_DATE,RECURRING_FLAG,RECUR_SCH_FORMULA_ID,RECUR_TIME_COMPONENT,RECUR_SCH_TIME_DEF_ID,RUN_SEQUENCE,TARGET_URI,TASK_CHK_INST_ID,</p>
+                        <p class="p">checklist_description,</p>
+                        <p class="p">task_description,int_task_code ,default_flow_flag,skip_flow_flag,skip_task_flag,force_submit_flag,base_flow_id,PBL,action_allowed,MODULE_NAME,ctx_submitted_from,ctx_completed_from,ctx_summary_context</p>
+                        <p class="p">from (</p>
+                        <p class="p">select distinct pft.base_flow_task_name,</p>
+                        <p class="p">pfi.flow_instance_id Flow_Instance_Id,pfi.instance_name Flow_Name,pf.flow_name Flow_Pattern,</p>
+                        <p class="p">pu.username Submitted_By,pfi.creation_date Submitted_On,pfi.scheduled_date Scheduled_Date,</p>
+                        <p class="p">tpu.username task_Submitted_By,</p>
+                        <p class="p">pfti.creation_date Task_Submitted_On,</p>
+                        <p class="p">pfti.scheduled_date Task_Scheduled_Date,</p>
+                        <p class="p">decode(pfi.status,'COMPLETED','COMPLETE','CREATED','NOT_STARTED',pfi.status) Flow_Status,</p>
+                        <p class="p">(select decode(count(distinct ppti.base_flow_task_id),0,to_number(null),count(distinct ppti.base_flow_task_id))</p>
+                        <p class="p">from pay_flow_task_instances ppti</p>
+                        <p class="p">where ppti.flow_instance_id = pfi.flow_instance_id</p>
+                        <p class="p">and ppti.status in ('ERRORED','ESS_CHILD_JOB_SUB_ERROR','ESS_MT_SERV_NOT_FOUND','ESS_PARENT_JOB_SUB_ERROR','ESS_RT_SERV_NOT_FOUND','FUNCTIONAL_ERROR')</p>
+                        <p class="p">and ppti.flow_task_instance_id=pfti.flow_task_instance_id) With_Error,</p>
+                        <p class="p">(select 1</p>
+                        <p class="p">from PAY_CHECKLIST_INSTANCES pcl</p>
+                        <p class="p">where pcl.flow_task_instance_id=pfti.flow_task_instance_id</p>
+                        <p class="p">and sysdate&gt;pcl.due_date</p>
+                        <p class="p">and pfti.status not in ('COMPLETED','SKIPPED')) Overdue,</p>
+                        <p class="p">ldg.name ldg_name,</p>
+                        <p class="p">ldg.legislative_data_group_id ldg_id,</p>
+                        <p class="p">ldg.legislation_code lc_code,</p>
+                        <p class="p">decode(pfti.status,'COMPLETED','RECENTLY_COMPLETED','ERRORED','REQUIRES_ATTENTION',</p>
+                        <p class="p">'ESS_CHILD_JOB_COMPLETED','PROCESSING','ESS_CHILD_JOB_NOT_FOUND','REQUIRES_ATTENTION',</p>
+                        <p class="p">'ESS_CHILD_JOB_SUBMITTED','PROCESSING','ESS_CHILD_JOB_SUB_ERROR','REQUIRES_ATTENTION',</p>
+                        <p class="p">'ESS_MT_SERV_NOT_FOUND','REQUIRES_ATTENTION',</p>
+                        <p class="p">'ESS_PARENT_JOB_SUBMITTED','PROCESSING','ESS_PARENT_JOB_SUB_ERROR','REQUIRES_ATTENTION',</p>
+                        <p class="p">'ESS_RT_SERV_NOT_FOUND','REQUIRES_ATTENTION',</p>
+                        <p class="p">'EXECUTION_STARTED',decode(pc.checklist_type,'MAN_CHECKLIST','TO_DO','PROCESSING'),</p>
+                        <p class="p">'FUNCTIONAL_ERROR','REQUIRES_ATTENTION',</p>
+                        <p class="p">'IN_PROGRESS',decode(pc.checklist_type,'MAN_CHECKLIST','TO_DO','PROCESSING'),</p>
+                        <p class="p">'IN_PROGRESS_IDLE','TO_DO','MARKED_FOR_RETRY','REQUIRES_ATTENTION','NOT_STARTED','NOT_STARTED',</p>
+                        <p class="p">'PUBLISHED',decode(pc.checklist_type,'MAN_CHECKLIST','TO_DO','PROCESSING'),</p>
+                        <p class="p">'ROLLEDBACK','REQUIRES_ATTENTION',</p>
+                        <p class="p">'SCHEDULED','NOT_STARTED','SKIPPED','RECENTLY_COMPLETED',</p>
+                        <p class="p">pfti.status) status_code,</p>
+                        <p class="p">decode(pfti.status,'COMPLETED','COMPLETE',</p>
+                        <p class="p">'ERRORED','COMPLETE_WITH_ISSUES',</p>
+                        <p class="p">'ESS_CHILD_JOB_COMPLETED','IN_PROCESSING',</p>
+                        <p class="p">'ESS_CHILD_JOB_NOT_FOUND','COMPLETE_WITH_ISSUES',</p>
+                        <p class="p">'ESS_CHILD_JOB_SUBMITTED','IN_PROCESSING',</p>
+                        <p class="p">'ESS_CHILD_JOB_SUB_ERROR','COMPLETE_WITH_ISSUES',</p>
+                        <p class="p">'ESS_MT_SERV_NOT_FOUND','COMPLETE_WITH_ISSUES',</p>
+                        <p class="p">'ESS_PARENT_JOB_SUBMITTED','INITIALIZING',</p>
+                        <p class="p">'ESS_PARENT_JOB_SUB_ERROR','COMPLETE_WITH_ISSUES',</p>
+                        <p class="p">'ESS_RT_SERV_NOT_FOUND','COMPLETE_WITH_ISSUES',</p>
+                        <p class="p">'EXECUTION_STARTED','IN_PROGRESS',</p>
+                        <p class="p">'FUNCTIONAL_ERROR','COMPLETE_WITH_ISSUES',</p>
+                        <p class="p">'IN_PROGRESS',decode(pc.checklist_type,'MAN_CHECKLIST','IN_PROGRESS','IN_PROCESSING'),</p>
+                        <p class="p">'IN_PROGRESS_IDLE','IN_PROGRESS',</p>
+                        <p class="p">'MARKED_FOR_RETRY','MARKED_FOR_RETRY',</p>
+                        <p class="p">'NOT_STARTED','NOT_STARTED',</p>
+                        <p class="p">'PUBLISHED','INITIALIZING',</p>
+                        <p class="p">'ROLLEDBACK','ROLLED_BACK',</p>
+                        <p class="p">'SCHEDULED','SCHEDULED',</p>
+                        <p class="p">'SKIPPED','SKIPPED',</p>
+                        <p class="p">pfti.status) Task_Status_code,</p>
+                        <p class="p">decode(pfi.status,'COMPLETED','N','SKIPPED','N','Y') skip_flow_flag,</p>
+                        <p class="p">decode(pfti.status,'COMPLETED','N','SKIPPED','N','Y') skip_task_flag,</p>
+                        <p class="p">'N' force_submit_flag,</p>
+                        <p class="p">/* This needs to stored in the flow instance attributes */</p>
+                        <p class="p">(select max(ppp.payroll_name)</p>
+                        <p class="p">from pay_all_payrolls_f ppp</p>
+                        <p class="p">where ppp.payroll_id = pfi.attribute1</p>
+                        <p class="p">and pfi.attribute1 is not null) Payroll,</p>
+                        <p class="p">/* This needs to stored in the flow instance attributes or cached*/</p>
+                        <p class="p">null Location,null TRU,null PSU,</p>
+                        <p class="p">/* This needs to stored in the flow instance attributes or cached*/</p>
+                        <p class="p">(select /*+ ORDERED */ max(extt.TYPE_NAME)||'[#]'||max(prg.report_category_id)||'[#]'||max((select max(hhh.meaning) from hcm_lookups hhh where hhh.lookup_type='ORA_PER_EXT_EXTRACT_CATEGORY' and hhh.lookup_code=ext.attribute27))</p>
+                        <p class="p">from PAY_FLOW_TASK_PARAM_VALS fpv,</p>
+                        <p class="p">PAY_FLOW_TASK_PARAMETERS_VL fp,</p>
+                        <p class="p">PAY_REPORT_CATEGORIES prg,</p>
+                        <p class="p">PAY_REPORT_DEFINITIONS prd,</p>
+                        <p class="p">PER_EXT_DEFINITIONS_VL ext,</p>
+                        <p class="p">PER_EXT_TYPES_VL extt</p>
+                        <p class="p">where pfti.flow_task_instance_id = fpv.flow_task_instance_id</p>
+                        <p class="p">and fpv.flow_task_param_value is not null</p>
+                        <p class="p">and fp.flow_task_param_id = fpv.base_flow_task_param_id</p>
+                        <p class="p">and fp.base_parameter_name='REPORT_CATEGORY'</p>
+                        <p class="p">and fpv.flow_task_param_value = prg.report_category_id</p>
+                        <p class="p">and prg.REPORT_GROUP_ID=prd.REPORT_GROUP_ID</p>
+                        <p class="p">and prd.EXT_DEFINITION_ID=ext.EXT_DEFINITION_ID</p>
+                        <p class="p">and extt.EXT_TYPE_CODE=ext.EXT_TYPE_CODE) Extract_Type,</p>
+                        <p class="p">null Extract_Group,pt.task_name Extract_Area,</p>
+                        <p class="p">pfis.meaning flow_status_meaning,</p>
+                        <p class="p">pc.base_checklist_id,</p>
+                        <p class="p">pt.base_task_id,</p>
+                        <p class="p">decode(pc.checklist_type,'MAN_CHECKLIST','MANUAL','AUTOMATIC') Task_Type,pc.checklist_name Checklist_Name,</p>
+                        <p class="p">pt.task_name Task_Name,pt.BASE_TASK_NAME,pt.task_type pt_task_type,pfti.last_update_Date task_last_update_Date,</p>
+                        <p class="p">pfti.flow_task_instance_id task_instance_id,pfti.base_task_action_id,pft.base_flow_task_id,</p>
+                        <p class="p">pf.description flow_desc,</p>
+                        <p class="p">pfi.SCHEDULE_END_DATE,pfi.RECURRING_FLAG,pfi.RECUR_SCH_FORMULA_ID,pfi.RECUR_TIME_COMPONENT,pfi.RECUR_SCH_TIME_DEF_ID,to_char(pfi.creation_date,'YYYYMMDDHHMISS')+pc.RUN_SEQUENCE RUN_SEQUENCE,</p>
+                        <p class="p">decode(trim(pc.dest_UI_URL),null,decode(trim(pft.dest_ui_url),null,pt.dest_ui_url,pft.dest_ui_url),pc.dest_UI_URL) as TARGET_URI,</p>
+                        <p class="p">pc.description checklist_description,</p>
+                        <p class="p">pt.description task_description,</p>
+                        <p class="p">pfti.status int_task_code,</p>
+                        <p class="p">pf.default_flow_flag,</p>
+                        <p class="p">pf.base_flow_id,</p>
+                        <p class="p">pci.CHECKLIST_INSTANCE_ID TASK_CHK_INST_ID,</p>
+                        <p class="p">pci.owner_id,pci.owner_type,session_contexts.user_id,</p>
+                        <p class="p">decode(pci.owner_id,session_contexts.user_id,'Y',decode(pu.username,session_contexts.username,'Y','N')) action_allowed,</p>
+                        <p class="p">decode(pt.base_task_name,'ORA_PAY_HDL_LOAD','X','CREATE_BATCH','Y','ENTER_BATCH','Y','PURGE_BATCH','Y','TRANSFER_BATCH','Y','LOAD_BATCH','Y','CREATE_BATCH_FROM_FILE','Y','ROLLBACK_PBL_BATCH','Y','FILE_UPLOAD_BATCH','Y','N') PBL,</p>
+                        <p class="p">MODULE_NAME,ctx_submitted_from,ctx_completed_from,ctx_summary_context</p>
+                        <p class="p">from pay_flow_instances pfi,</p>
+                        <p class="p">pay_flows_vl pf,</p>
+                        <p class="p">per_legislative_data_groups_vl ldg,</p>
+                        <p class="p">per_users pu,</p>
+                        <p class="p">hcm_lookups pfis,</p>
+                        <p class="p">pay_flow_task_instances pfti,</p>
+                        <p class="p">pay_flow_tasks pft,</p>
+                        <p class="p">per_users tpu,</p>
+                        <p class="p">PAY_CHECKLISTS_vl pc,</p>
+                        <p class="p">pay_tasks_vl pt,</p>
+                        <p class="p">PAY_CHECKLIST_INSTANCES pci,</p>
+                        <p class="p">PAY_CHECKLISTS pfcat,</p>
+                        <p class="p">(select max(decode(fup.PREFERENCE_NAME,'DEF_RECENTLY_COMP_FROM',decode(fup.preference_value,'LAST_24_HOURS',1,'LAST_WEEK',7,'LAST_MONTH',sysdate-add_months(sysdate,-1),'LAST_3_MONTHS',sysdate-add_months(sysdate,-3),'LAST_6_MONTHS',sysdate-add_months(sysdate,-6),'LAST_YEAR',sysdate-add_months(sysdate,-12),'FOREVER',999999,null),null)) ctx_completed_from,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'DEF_SEARCH_BACK_FROM',decode(fup.preference_value,'LAST_24_HOURS',1,'LAST_WEEK',7,'LAST_MONTH',sysdate-add_months(sysdate,-1),'LAST_3_MONTHS',sysdate-add_months(sysdate,-3),'LAST_6_MONTHS',sysdate-add_months(sysdate,-6),'LAST_YEAR',sysdate-add_months(sysdate,-12),'FOREVER',999999,null),null)) ctx_submitted_from,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'DEF_SUMMARY_TYPE',fup.preference_value,null)) ctx_summary_context,</p>
+                        <p class="p">max(FND_GLOBAL.get_session_attribute('HCM_USER_ID')) user_id,</p>
+                        <p class="p">max(fup.USER_NAME) username,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'USER_IN_PREF',fup.preference_value,null)) ctx_username,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'USER_IN_PREF',decode(fup.preference_value,null,null,(select max(ppp.user_id) from per_users ppp where ppp.username=fup.preference_value)),null)) ctx_user_id,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'CATEGORY',fup.preference_value,null)) ctx_flow_category,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'SUB_CATEGORY',fup.preference_value,null)) ctx_flow_sub_category,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'FLOW_PATTERN',fup.preference_value,null)) ctx_flow_pattern,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'DEFAULT_FLOW',fup.preference_value,null)) ctx_default_flow,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'LDG',fup.preference_value,null)) ctx_ldg,</p>
+                        <p class="p">fup.MODULE_NAME</p>
+                        <p class="p">from FND_USER_PREFERENCES fup</p>
+                        <p class="p">where fup.user_name=fnd_session_ns.get_namespace_attr(FND_GLOBAL.session_id,'FND$SECURITY', 'USER_NAME')</p>
+                        <p class="p">and fup.MODULE_NAME like 'ORA_DX%'</p>
+                        <p class="p">group by fup.MODULE_NAME) session_contexts</p>
+                        <p class="p">where pfi.base_flow_id = pf.base_flow_id</p>
+                        <p class="p">and pfcat.base_flow_id = pfi.base_flow_id</p>
+                        <p class="p">AND pf.default_flow_flag IN('Y','N')</p>
+                        <p class="p">and (PAY_FLOW_COMMON_UTIL_PKG.check_security(pf.base_flow_id,'PAY_FLOWS','BASE_FLOW_ID','PAY_VIEW_PAYROLL_FLOW_DATA') ='Y'</p>
+                        <p class="p">and (PAY_FLOW_COMMON_UTIL_PKG.check_security(pfi.LEGISLATIVE_DATA_GROUP_ID,'PER_LEGISLATIVE_DATA_GROUPS','LEGISLATIVE_DATA_GROUP_ID','PER_CHOOSE_LEGISLATIVE_DATA_GROUP_DATA') ='Y'</p>
+                        <p class="p">OR pfi.LEGISLATIVE_DATA_GROUP_ID is null))</p>
+                        <p class="p">and nvl(pfcat.category_type,'#')=nvl(session_contexts.ctx_flow_category, nvl(pfcat.category_type,'#'))</p>
+                        <p class="p">and nvl(pfcat.sub_category_type,'#')=nvl(session_contexts.ctx_flow_sub_category, nvl(pfcat.sub_category_type,'#'))</p>
+                        <p class="p">and ldg.legislative_data_group_id (+) = pfi.legislative_data_group_id</p>
+                        <p class="p">and pu.user_id = pfi.instantiated_by</p>
+                        <p class="p">and pfis.lookup_type='PAY_FLOW_INSTANCE_STATUS'</p>
+                        <p class="p">and pfis.lookup_code=decode(pfi.status,'CREATED','NOT_STARTED',pfi.status)</p>
+                        <p class="p">and pfi.creation_date &gt;= (sysdate-nvl(greatest(session_contexts.ctx_submitted_from,session_contexts.ctx_completed_from),'30'))</p>
+                        <p class="p">and ((pfi.instantiated_by=session_contexts.ctx_user_id or session_contexts.ctx_user_id is null)</p>
+                        <p class="p">or (pci.owner_id=session_contexts.ctx_user_id or session_contexts.ctx_user_id is null))</p>
+                        <p class="p">and pf.base_flow_name=nvl(session_contexts.ctx_flow_pattern,pf.base_flow_name)</p>
+                        <p class="p">and pfti.flow_instance_id = pfi.flow_instance_id</p>
+                        <p class="p">and pft.base_flow_task_id = pfti.base_flow_task_id</p>
+                        <p class="p">and pft.basE_task_id=pt.base_task_id</p>
+                        <p class="p">and pf.default_flow_flag=nvl(session_contexts.ctx_default_flow,pf.default_flow_flag)</p>
+                        <p class="p">and pci.flow_task_instance_id (+) = pfti.flow_task_instance_id</p>
+                        <p class="p">and ( (pfti.status in ('ESS_PARENT_JOB_SUBMITTED','ESS_CHILD_JOB_COMPLETED','ESS_CHILD_JOB_SUBMITTED','IN_PROGRESS','EXECUTION_STARTED','IN_PROGRESS_IDLE','NOT_STARTED','PUBLISHED','SCHEDULED')</p>
+                        <p class="p">and pfti.creation_date &gt; ( SYSDATE - 7 ))</p>
+                        <p class="p">or ( not exists (select null from PAY_STATS_FLOW_ACTIONS bbb where pfti.flow_task_instance_id = bbb.FLOW_TASK_INSTANCE_ID and bbb.TASK_STATUS not in ('IN_PROGRESS','EXECUTION_STARTED','NOT_STARTED'))and pc.checklist_type !='MAN_CHECKLIST'))</p>
+                        <p class="p">and pc.base_checklist_id (+) = pci.base_checklist_id</p>
+                        <p class="p">and tpu.user_id (+) = decode(pci.owner_type,null,pci.owner_id,'USER',pci.owner_id,-1)</p>
+                        <p class="p">and ((nvl(session_contexts.ctx_summary_context,'STATUS')='FLOWSTATUS' and pt.base_task_name = 'START_FLOW')</p>
+                        <p class="p">or (nvl(session_contexts.ctx_summary_context,'STATUS')!='FLOWSTATUS' and pt.base_task_name not in ('START_FLOW','END_FLOW')))</p>
+                        <p class="p">and nvl(pfi.legislative_data_group_id,-9999)=to_number(nvl(session_contexts.ctx_ldg, nvl(pfi.legislative_data_group_id,-9999)))</p>
+                        <p class="p">and (pc.legislative_data_group_id = ldg.legislative_data_group_id</p>
+                        <p class="p">or pc.legislation_code = ldg.legislation_code</p>
+                        <p class="p">or (pc.legislative_data_group_id is null and pc.legislation_code is null))</p>
+                        <p class="p">and (pft.legislative_data_group_id = ldg.legislative_data_group_id</p>
+                        <p class="p">or pft.legislation_code = ldg.legislation_code</p>
+                        <p class="p">or (pft.legislative_data_group_id is null and pft.legislation_code is null))</p>
+                        <p class="p">and (pf.legislative_data_group_id = ldg.legislative_data_group_id</p>
+                        <p class="p">or pf.legislation_code = ldg.legislation_code</p>
+                        <p class="p">or (pf.legislative_data_group_id is null and pf.legislation_code is null))</p>
+                        <p class="p">and (pt.legislative_data_group_id = ldg.legislative_data_group_id</p>
+                        <p class="p">or pt.legislation_code = ldg.legislation_code</p>
+                        <p class="p">or (pt.legislative_data_group_id is null and pt.legislation_code is null))</p>
+                        <p class="p">) ddd, hcm_lookups jjj</p>
+                        <p class="p">where jjj.lookup_type ='ORA_PAY_UX_TASK_STATUS'</p>
+                        <p class="p">and jjj.lookup_code(+) =ddd.status_code) aaa where ((Submitted_On&gt;= (sysdate-nvl(ctx_submitted_from,'30')) and Flow_Status!='COMPLETE')</p>
+                        <p class="p">or (Submitted_On&gt;= (sysdate-nvl(ctx_completed_from,'7')) and Flow_Status='COMPLETE'))</p>
+                        <p class="p">and (nvl(ctx_summary_context,'STATUS')='FLOWSTATUS' or base_checklist_id is not null)</p>
+                        <p class="p">union all</p>
+                        <p class="p">select</p>
+                        <p class="p">FLOW_INSTANCE_ID,</p>
+                        <p class="p">BASE_FLOW_ID,</p>
+                        <p class="p">FLOW_NAME,</p>
+                        <p class="p">FLOW_PATTERN,</p>
+                        <p class="p">SUBMITTED_BY,</p>
+                        <p class="p">SUBMITTED_ON,</p>
+                        <p class="p">SCHEDULED_DATE,</p>
+                        <p class="p">FLOW_STATUS,</p>
+                        <p class="p">WITH_ERROR,</p>
+                        <p class="p">null OVERDUE,</p>
+                        <p class="p">null TAKING_LONGER,</p>
+                        <p class="p">EXPECTED_TIME_LEFT,</p>
+                        <p class="p">FLOW_STATUS_MEANING,</p>
+                        <p class="p">STATUS_CODE,</p>
+                        <p class="p">jjj.meaning STATUS,</p>
+                        <p class="p">TASK_STATUS_CODE,</p>
+                        <p class="p">LDG_NAME,</p>
+                        <p class="p">LDG_ID,</p>
+                        <p class="p">LC_CODE,</p>
+                        <p class="p">decode(nvl(ctx_summary_context,'STATUS'),</p>
+                        <p class="p">'FLOWSTATUS',flow_status_meaning,</p>
+                        <p class="p">'STATUS',jjj.meaning,</p>
+                        <p class="p">'PAYROLL',payroll,</p>
+                        <p class="p">'LOCATION',Location,</p>
+                        <p class="p">'TRU',TRU,</p>
+                        <p class="p">'PSU',PSU,</p>
+                        <p class="p">'EXTTYPE',decode(Extract_type,null,null,substrb(Extract_type,1,instrb(Extract_type,'[#]')-1)),</p>
+                        <p class="p">'EXTGRP',decode(Extract_type,null,null,substrb(Extract_type,instrb(Extract_type,'[#]',1,2)+3)),</p>
+                        <p class="p">'EXTAREA',decode(Extract_type,null,null,Extract_Area)) SUMMARY_TYPE,</p>
+                        <p class="p">SUMMARY_BREAKDOWN,</p>
+                        <p class="p">PAYROLL,</p>
+                        <p class="p">LOCATION,</p>
+                        <p class="p">TRU,</p>
+                        <p class="p">PSU,</p>
+                        <p class="p">decode(Extract_type,null,null,substrb(Extract_type,1,instrb(Extract_type,'[#]')-1)) Extract_Type,</p>
+                        <p class="p">decode(Extract_type,null,null,substrb(Extract_type,instrb(Extract_type,'[#]')+3,instrb(Extract_type,'[#]',1,2)-instrb(Extract_type,'[#]',1,1)-3)) report_category_id,</p>
+                        <p class="p">decode(Extract_type,null,null,substrb(Extract_type,instrb(Extract_type,'[#]',1,2)+3)) Extract_Group,</p>
+                        <p class="p">decode(Extract_type,null,null,'[#][#]',null,Extract_Area) Extract_Area,</p>
+                        <p class="p">BASE_CHECKLIST_ID,</p>
+                        <p class="p">BASE_TASK_ID,</p>
+                        <p class="p">TASK_TYPE,</p>
+                        <p class="p">CHECKLIST_NAME,</p>
+                        <p class="p">TASK_NAME,</p>
+                        <p class="p">BASE_TASK_NAME,</p>
+                        <p class="p">PT_TASK_TYPE,</p>
+                        <p class="p">TASK_SUBMITTED_BY,</p>
+                        <p class="p">TASK_SUBMITTED_ON,</p>
+                        <p class="p">TASK_SCHEDULED_DATE,</p>
+                        <p class="p">TASK_LAST_UPDATE_DATE,</p>
+                        <p class="p">TASK_INSTANCE_ID,</p>
+                        <p class="p">BASE_TASK_ACTION_ID,</p>
+                        <p class="p">BASE_FLOW_TASK_ID,</p>
+                        <p class="p">FLOW_DESC,</p>
+                        <p class="p">SCHEDULE_END_DATE,</p>
+                        <p class="p">RECURRING_FLAG,</p>
+                        <p class="p">RECUR_SCH_FORMULA_ID,</p>
+                        <p class="p">RECUR_TIME_COMPONENT,</p>
+                        <p class="p">RECUR_SCH_TIME_DEF_ID,</p>
+                        <p class="p">RUN_SEQUENCE,</p>
+                        <p class="p">TARGET_URI,</p>
+                        <p class="p">TASK_CHK_INST_ID,</p>
+                        <p class="p">CHECKLIST_DESCRIPTION,</p>
+                        <p class="p">TASK_DESCRIPTION,</p>
+                        <p class="p">INT_TASK_CODE,</p>
+                        <p class="p">DEFAULT_FLOW_FLAG,</p>
+                        <p class="p">SKIP_FLOW_FLAG,</p>
+                        <p class="p">SKIP_TASK_FLAG,</p>
+                        <p class="p">FORCE_SUBMIT_FLAG,</p>
+                        <p class="p">BATCH_LOADER,</p>
+                        <p class="p">ACTION_ALLOWED,</p>
+                        <p class="p">MODULE_NAME,</p>
+                        <p class="p">ARCHIVED_INFORMATION,</p>
+                        <p class="p">TOTAL_COMPLETED,</p>
+                        <p class="p">UNPROCESSED,</p>
+                        <p class="p">ERROR_MESSAGE_COUNT</p>
+                        <p class="p">from(</p>
+                        <p class="p">SELECT</p>
+                        <p class="p">LDG_ID,ldg.name LDG_NAME, pf.base_flow_id,sfa.FLOW_NAME, FLOW_PATTERN_ID,pf.flow_name FLOW_PATTERN,pf.DESCRIPTION FLOW_DESC, flowStatus.meaning FLOW_STATUS_MEANING,</p>
+                        <p class="p">(select distinct listagg( fp.parameter_name||':'||</p>
+                        <p class="p">decode(fp.param_disp_type,'D',fnd_date.date_to_displaydate(to_Date(fpv.flow_param_value,'YYYY-MM-DD HH24:MI:SS')),</p>
+                        <p class="p">'T',fpv.flow_param_value,</p>
+                        <p class="p">'N',fpv.flow_param_value,</p>
+                        <p class="p">PAY_FLOW_COMMON_UTIL_PKG.convert_value (to_char(sysdate,'YYYYMMDDHHMISS'),sysdate,</p>
+                        <p class="p">pfi.LEGISLATION_CODE, sfa.ldg_id,</p>
+                        <p class="p">decode(fp.param_disp_type,'LK','LOOKUP','LOV','VO','L','VO','ORA_VALUESET','VALUESET'),</p>
+                        <p class="p">fp.param_lookup,fpv.flow_param_value,'Y'))</p>
+                        <p class="p">,' | ') within group (order by param_sequence)</p>
+                        <p class="p">from pay_flow_param_values fpv,</p>
+                        <p class="p">pay_flow_parameters_vl fp</p>
+                        <p class="p">where sfa.flow_instance_id = fpv.flow_instance_id</p>
+                        <p class="p">and fp.flow_parameter_id = fpv.base_flow_parameter_id</p>
+                        <p class="p">and fpv.flow_param_value is not null</p>
+                        <p class="p">and fp.display_flag!='N'</p>
+                        <p class="p">) FLOW_PARAM_FULL,FLOW_SUBMITTED_ON, FLOW_SUBMITTED_BY,pfi.SCHEDULED_DATE SCHEDULED_DATE,pfi.SCHEDULE_END_DATE SCHEDULE_END_DATE,</p>
+                        <p class="p">sfa.TASK_ID BASE_TASK_ID,pt.task_name TASK_NAME,pt.BASE_TASK_NAME,sfa.FLOW_TASK_ID BASE_FLOW_TASK_ID,sfa.CHECKLIST_ID BASE_CHECKLIST_ID,decode(pt.TASK_TYPE,'MANUAL_TASK','MANUAL','AUTOMATIC') TASK_TYPE,</p>
+                        <p class="p">pct.CHECKLIST_NAME,pct.DESCRIPTION CHECKLIST_DESCRIPTION, pt.DESCRIPTION TASK_DESCRIPTION,</p>
+                        <p class="p">decode(PROCESS_STATUS_CODE,'REQUIRES_ATTENTION','N','RECENTLY_COMPLETED','N','Y') ACTIVE_FLAG,</p>
+                        <p class="p">TASK_SUBMITTED_ON SUBMITTED_ON,TASK_SUBMITTED_BY,pfti.scheduled_date TASK_SCHEDULED_DATE,</p>
+                        <p class="p">pcit.due_date DUE_DATE,decode(PROCESS_STATUS_CODE,'RECENTLY_COMPLETED',pfti.last_update_Date,'SKIPPED',pfti.last_update_Date,null) COMPLETION_DATE,</p>
+                        <p class="p">sfa.FLOW_INSTANCE_ID, sfa.FLOW_TASK_INSTANCE_ID TASK_INSTANCE_ID,pcit.checklist_instance_id TASK_CHK_INST_ID,</p>
+                        <p class="p">to_char(pfi.creation_date,'YYYYMMDDHHMISS')+pct.RUN_SEQUENCE RUN_SEQUENCE, pfi.instantiated_by SUBMITTED_BY,</p>
+                        <p class="p">decode(pfi.status,'COMPLETED','COMPLETE','CREATED','NOT_STARTED',pfi.status) Flow_Status,</p>
+                        <p class="p">(select decode(count(distinct ppti.base_flow_task_id),0,to_number(null),count(distinct ppti.base_flow_task_id))</p>
+                        <p class="p">from pay_flow_task_instances ppti</p>
+                        <p class="p">where ppti.flow_instance_id = pfi.flow_instance_id</p>
+                        <p class="p">and ppti.status in ('ERRORED','ESS_CHILD_JOB_SUB_ERROR','ESS_MT_SERV_NOT_FOUND','ESS_PARENT_JOB_SUB_ERROR','ESS_RT_SERV_NOT_FOUND','FUNCTIONAL_ERROR')</p>
+                        <p class="p">and ppti.flow_task_instance_id=pfti.flow_task_instance_id) With_Error,</p>
+                        <p class="p">PROCESS_STATUS_CODE status_code,</p>
+                        <p class="p">decode(TASK_STATUS,'COMPLETED','COMPLETE',</p>
+                        <p class="p">'ERRORED','COMPLETE_WITH_ISSUES',</p>
+                        <p class="p">'ESS_CHILD_JOB_COMPLETED','IN_PROCESSING',</p>
+                        <p class="p">'ESS_CHILD_JOB_NOT_FOUND','COMPLETE_WITH_ISSUES',</p>
+                        <p class="p">'ESS_CHILD_JOB_SUBMITTED','IN_PROCESSING',</p>
+                        <p class="p">'ESS_CHILD_JOB_SUB_ERROR','COMPLETE_WITH_ISSUES',</p>
+                        <p class="p">'ESS_MT_SERV_NOT_FOUND','COMPLETE_WITH_ISSUES',</p>
+                        <p class="p">'ESS_PARENT_JOB_SUBMITTED','INITIALIZING',</p>
+                        <p class="p">'ESS_PARENT_JOB_SUB_ERROR','COMPLETE_WITH_ISSUES',</p>
+                        <p class="p">'ESS_RT_SERV_NOT_FOUND','COMPLETE_WITH_ISSUES',</p>
+                        <p class="p">'EXECUTION_STARTED','IN_PROGRESS',</p>
+                        <p class="p">'FUNCTIONAL_ERROR','COMPLETE_WITH_ISSUES',</p>
+                        <p class="p">'IN_PROGRESS',decode(pct.checklist_type,'MAN_CHECKLIST','IN_PROGRESS','IN_PROCESSING'),</p>
+                        <p class="p">'IN_PROGRESS_IDLE','IN_PROGRESS',</p>
+                        <p class="p">'MARKED_FOR_RETRY','MARKED_FOR_RETRY',</p>
+                        <p class="p">'NOT_STARTED','NOT_STARTED',</p>
+                        <p class="p">'PUBLISHED','INITIALIZING',</p>
+                        <p class="p">'ROLLEDBACK','ROLLED_BACK',</p>
+                        <p class="p">'SCHEDULED','SCHEDULED',</p>
+                        <p class="p">'SKIPPED','SKIPPED',</p>
+                        <p class="p">TASK_STATUS) TASK_STATUS_CODE,</p>
+                        <p class="p">PROCESS_STATUS_CODE,</p>
+                        <p class="p">PROCESS_DATE, sfa.PAYROLL_ID,payroll.payroll_name PAYROLL, sfa.CONSOLIDATION_SET_ID, BATCH_NAME, FILE_NAME, PSU_ID,null PSU, TRU_ID,null TRU, LOCATION_ID,null LOCATION, LEGAL_EMPLOYER_ID, ORGANIZATION_ID,</p>
+                        <p class="p">DATA_SET_ID,</p>
+                        <p class="p">null EXPECTED_TIME_LEFT, BATCH_ID,BATCH_ID HDL_BATCH_ID,</p>
+                        <p class="p">pf.DEFAULT_FLOW_FLAG,decode(pfi.status,'COMPLETED','N','SKIPPED','N','Y') SKIP_FLOW_FLAG, 'N' FORCE_SUBMIT_FLAG,pf.DEFAULT_FLOW_FLAG SUBMIT_SIMILAR_FLAG,</p>
+                        <p class="p">decode(pfti.status,'COMPLETED','N','SKIPPED','N','Y') SKIP_TASK_FLAG,decode(Task_status,'COMPLETED','Y','N') EXPORT,</p>
+                        <p class="p">(select /*+ ORDERED */ max(extt.TYPE_NAME)||'[#]'||max(prg.report_category_id)||'[#]'||max((select max(hhh.meaning) from hcm_lookups hhh where hhh.lookup_type='ORA_PER_EXT_EXTRACT_CATEGORY' and hhh.lookup_code=ext.attribute27))</p>
+                        <p class="p">from PAY_FLOW_TASK_PARAM_VALS fpv,</p>
+                        <p class="p">PAY_FLOW_TASK_PARAMETERS_VL fp,</p>
+                        <p class="p">PAY_REPORT_CATEGORIES prg,</p>
+                        <p class="p">PAY_REPORT_DEFINITIONS prd,</p>
+                        <p class="p">PER_EXT_DEFINITIONS_VL ext,</p>
+                        <p class="p">PER_EXT_TYPES_VL extt</p>
+                        <p class="p">where pfti.flow_task_instance_id = fpv.flow_task_instance_id</p>
+                        <p class="p">and fpv.flow_task_param_value is not null</p>
+                        <p class="p">and fp.flow_task_param_id = fpv.base_flow_task_param_id</p>
+                        <p class="p">and fp.base_parameter_name='REPORT_CATEGORY'</p>
+                        <p class="p">and fpv.flow_task_param_value = prg.report_category_id</p>
+                        <p class="p">and prg.REPORT_GROUP_ID=prd.REPORT_GROUP_ID</p>
+                        <p class="p">and prd.EXT_DEFINITION_ID=ext.EXT_DEFINITION_ID</p>
+                        <p class="p">and extt.EXT_TYPE_CODE=ext.EXT_TYPE_CODE) EXTRACT_TYPE,null EXTRACT_GROUP, pt.task_name EXTRACT_AREA,null REPORT_CATEGORY_ID,</p>
+                        <p class="p">nvl(ctx_summary_context,'STATUS') SUMMARY_BREAKDOWN,</p>
+                        <p class="p">'Y' action_allowed,</p>
+                        <p class="p">pfti.status int_task_code,</p>
+                        <p class="p">pfti.base_task_action_id,</p>
+                        <p class="p">ldg.legislation_code lc_code,</p>
+                        <p class="p">pt.task_type pt_task_type,</p>
+                        <p class="p">pfti.last_update_Date task_last_update_Date,</p>
+                        <p class="p">pfti.creation_date Task_Submitted_On,</p>
+                        <p class="p">decode(trim(pct.dest_UI_URL),null,decode(trim(pft.dest_ui_url),null,pt.dest_ui_url,pft.dest_ui_url),pct.dest_UI_URL) TARGET_URI,</p>
+                        <p class="p">pfi.RECUR_SCH_TIME_DEF_ID,</p>
+                        <p class="p">pfi.RECURRING_FLAG,pfi.RECUR_SCH_FORMULA_ID,pfi.RECUR_TIME_COMPONENT,</p>
+                        <p class="p">decode(pt.base_task_name,'ORA_PAY_HDL_LOAD','X','CREATE_BATCH','Y','ENTER_BATCH','Y','PURGE_BATCH','Y','TRANSFER_BATCH','Y','LOAD_BATCH','Y','CREATE_BATCH_FROM_FILE','Y','ROLLBACK_PBL_BATCH','Y','FILE_UPLOAD_BATCH','Y','N') BATCH_LOADER,</p>
+                        <p class="p">MODULE_NAME,</p>
+                        <p class="p">ctx_submitted_from,ctx_completed_from,ctx_summary_context,</p>
+                        <p class="p">ARCHIVED_INFORMATION,</p>
+                        <p class="p">TOTAL_COMPLETED,</p>
+                        <p class="p">UNPROCESSED,</p>
+                        <p class="p">ERROR_MESSAGE_COUNT</p>
+                        <p class="p">FROM (SELECT LDG_ID ,</p>
+                        <p class="p">FLOW_NAME ,</p>
+                        <p class="p">FLOW_PATTERN_ID ,</p>
+                        <p class="p">FLOW_TATUS ,</p>
+                        <p class="p">FLOW_SUBMITTED_ON ,</p>
+                        <p class="p">FLOW_SUBMITTED_BY ,</p>
+                        <p class="p">TASK_ID ,</p>
+                        <p class="p">FLOW_TASK_ID ,</p>
+                        <p class="p">CHECKLIST_ID ,</p>
+                        <p class="p">TASK_STATUS ,</p>
+                        <p class="p">TASK_SUBMITTED_ON ,</p>
+                        <p class="p">TASK_SUBMITTED_BY ,</p>
+                        <p class="p">FLOW_INSTANCE_ID ,</p>
+                        <p class="p">FLOW_TASK_INSTANCE_ID ,</p>
+                        <p class="p">PROCESS_STATUS_CODE ,</p>
+                        <p class="p">PROCESS_DATE ,</p>
+                        <p class="p">PAYROLL_ID ,</p>
+                        <p class="p">CONSOLIDATION_SET_ID ,</p>
+                        <p class="p">BATCH_ID ,</p>
+                        <p class="p">BATCH_NAME ,</p>
+                        <p class="p">FILE_NAME ,</p>
+                        <p class="p">PSU_ID ,</p>
+                        <p class="p">TRU_ID ,</p>
+                        <p class="p">LOCATION_ID ,</p>
+                        <p class="p">LEGAL_EMPLOYER_ID ,</p>
+                        <p class="p">ORGANIZATION_ID ,</p>
+                        <p class="p">DATA_SET_ID ,</p>
+                        <p class="p">ARCHIVED_INFORMATION ,</p>
+                        <p class="p">TOTAL_COMPLETED,</p>
+                        <p class="p">UNPROCESSED,</p>
+                        <p class="p">ERROR_MESSAGE_COUNT</p>
+                        <p class="p">FROM fusion.PAY_STATS_FLOW_ACTIONS sfa</p>
+                        <p class="p">WHERE TASK_STATUS NOT in ('ESS_PARENT_JOB_SUBMITTED','ESS_CHILD_JOB_COMPLETED','ESS_CHILD_JOB_SUBMITTED','IN_PROGRESS','EXECUTION_STARTED','IN_PROGRESS_IDLE','NOT_STARTED','PUBLISHED','SCHEDULED')</p>
+                        <p class="p">and (sfa.active_flag = 'Y'</p>
+                        <p class="p">or</p>
+                        <p class="p">(not exists (select null from PAY_STATS_FLOW_ACTIONS aaa where aaa.flow_task_instance_id=sfa.flow_task_instance_id and aaa.active_flag = 'Y')</p>
+                        <p class="p">and sfa.TI_REQUEST_ID||sfa.REQUEST_ID = (select max(aaa.TI_REQUEST_ID||aaa.REQUEST_ID)</p>
+                        <p class="p">from PAY_STATS_FLOW_ACTIONS aaa</p>
+                        <p class="p">where aaa.flow_task_instance_id=sfa.flow_task_instance_id</p>
+                        <p class="p">and nvl(aaa.active_flag,'N') != 'Y' )))</p>
+                        <p class="p">) sfa</p>
+                        <p class="p">, per_legislative_data_groups_vl ldg, pay_flows_vl pf, pay_flow_instances pfi, hcm_lookups flowStatus, pay_tasks_vl pt, PAY_CHECKLISTS_VL pct</p>
+                        <p class="p">, pay_flow_task_instances pfti, PAY_CHECKLIST_INSTANCES pcit, pay_flow_tasks_vl pft,</p>
+                        <p class="p">pay_all_payrolls_f payroll,</p>
+                        <p class="p">(select max(decode(yyy.lookup_code,'INITIALIZING',yyy.meaning)) XXINITIALIZING,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'PERCENTAGE_COMPLETE',yyy.meaning)) XXPERCENTAGE_COMPLETE,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'TO_DO',yyy.meaning)) XXTO_DO,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'PROCESSING',yyy.meaning)) XXPROCESSING,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'STATUS',yyy.meaning)) XXSTATUS,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'PROC_ARC_XML',yyy.meaning)) XXPROC_ARC_XML,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'PROC_BIP_JOBS',yyy.meaning)) XXPROC_BIP_JOBS,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'PROC_DEL_XML',yyy.meaning)) XXPROC_DEL_XML,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'PROC_DEL_ATTACHMENT',yyy.meaning)) XXPROC_DEL_ATTACHMENT,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'PROC_DEL_UCM_DOR',yyy.meaning)) XXPROC_DEL_UCM_DOR,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'COMPLETE',yyy.meaning)) XXCOMPLETE,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'LAPSED',yyy.meaning)) XXLAPSED,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'REMAINING',yyy.meaning)) XXREMAINING,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'OVERDUE',yyy.meaning)) XXOVERDUE,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'MINUTES',yyy.meaning)) XXMINUTES,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'HOURS',yyy.meaning)) XXHOURS,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'COMPLETE_WITH_ISSUES',yyy.meaning)) XXCOMPLETE_WITH_ISSUES,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'RECORDS',yyy.meaning)) XXRECORDS,</p>
+                        <p class="p">max(decode(yyy.lookup_code,'NOT_STARTED',yyy.meaning)) XXNOT_STARTED,</p>
+                        <p class="p">max((select max(decode(PARAMETER_VALUE,null,null,'Y')) from pay_action_parameters where parameter_name='FLOW_UX_SHOW_ZERO')) XXHIDEZERO</p>
+                        <p class="p">from hcm_lookups yyy</p>
+                        <p class="p">where yyy.lookup_type = 'ORA_PAY_UX_TASK_PHASE') text</p>
+                        <p class="p">,(select max(decode(fup.PREFERENCE_NAME,'DEF_RECENTLY_COMP_FROM',decode(fup.preference_value,'LAST_24_HOURS',1,'LAST_WEEK',7,'LAST_MONTH',sysdate-add_months(sysdate,-1),'LAST_3_MONTHS',sysdate-add_months(sysdate,-3),'LAST_6_MONTHS',sysdate-add_months(sysdate,-6),'LAST_YEAR',sysdate-add_months(sysdate,-12),'FOREVER',999999,null),null)) ctx_completed_from,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'DEF_SEARCH_BACK_FROM',decode(fup.preference_value,'LAST_24_HOURS',1,'LAST_WEEK',7,'LAST_MONTH',sysdate-add_months(sysdate,-1),'LAST_3_MONTHS',sysdate-add_months(sysdate,-3),'LAST_6_MONTHS',sysdate-add_months(sysdate,-6),'LAST_YEAR',sysdate-add_months(sysdate,-12),'FOREVER',999999,null),null)) ctx_submitted_from,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'DEF_SUMMARY_TYPE',fup.preference_value,null)) ctx_summary_context,</p>
+                        <p class="p">max(FND_GLOBAL.get_session_attribute('HCM_USER_ID')) user_id,</p>
+                        <p class="p">max(fup.USER_NAME) username,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'USER_IN_PREF',fup.preference_value,null)) ctx_username,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'USER_IN_PREF',decode(fup.preference_value,null,null,(select max(ppp.user_id) from per_users ppp where ppp.username=fup.preference_value)),null)) ctx_user_id,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'CATEGORY',fup.preference_value,null)) ctx_flow_category,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'SUB_CATEGORY',fup.preference_value,null)) ctx_flow_sub_category,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'FLOW_PATTERN',fup.preference_value,null)) ctx_flow_pattern,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'DEFAULT_FLOW',fup.preference_value,null)) ctx_default_flow,</p>
+                        <p class="p">max(decode(fup.PREFERENCE_NAME,'LDG',fup.preference_value,null)) ctx_ldg,</p>
+                        <p class="p">fup.MODULE_NAME</p>
+                        <p class="p">from FND_USER_PREFERENCES fup</p>
+                        <p class="p">where fup.user_name=fnd_session_ns.get_namespace_attr(FND_GLOBAL.session_id,'FND$SECURITY', 'USER_NAME')</p>
+                        <p class="p">and fup.MODULE_NAME like 'ORA_DX%'</p>
+                        <p class="p">group by fup.MODULE_NAME) session_contexts</p>
+                        <p class="p">where sfa.LDG_ID=ldg.legislative_data_group_id(+)</p>
+                        <p class="p">and sfa.FLOW_PATTERN_ID=pf.flow_id</p>
+                        <p class="p">and sfa.flow_instance_id= pfi.flow_instance_id</p>
+                        <p class="p">and flowStatus.lookup_type='PAY_FLOW_INSTANCE_STATUS'</p>
+                        <p class="p">and flowStatus.lookup_code=pfi.STATUS</p>
+                        <p class="p">and sfa.TASK_ID=pt.TASK_ID</p>
+                        <p class="p">and sfa.CHECKLIST_ID=pct.CHECKLIST_ID</p>
+                        <p class="p">and sfa.FLOW_TASK_INSTANCE_ID= pfti.FLOW_TASK_INSTANCE_ID</p>
+                        <p class="p">and sfa.FLOW_TASK_INSTANCE_ID=pcit.FLOW_TASK_INSTANCE_ID</p>
+                        <p class="p">and sfa.FLOW_TASK_ID=pft.flow_task_id</p>
+                        <p class="p">and sfa.payroll_id =payroll.payroll_id(+)</p>
+                        <p class="p">and nvl(sfa.process_date,sfa.task_submitted_on) between payroll.effective_start_date(+) and payroll.effective_end_date(+)</p>
+                        <p class="p">and decode(pt.BASE_TASK_NAME,'QUICK_PAY_SIMPLIFIED','AUTOMATIC', pt.Task_Type)!='MANUAL_TASK'</p>
+                        <p class="p">and (PAY_FLOW_COMMON_UTIL_PKG.check_security(pf.base_flow_id,'PAY_FLOWS','BASE_FLOW_ID','PAY_VIEW_PAYROLL_FLOW_DATA') ='Y'</p>
+                        <p class="p">and (PAY_FLOW_COMMON_UTIL_PKG.check_security(pfi.LEGISLATIVE_DATA_GROUP_ID,'PER_LEGISLATIVE_DATA_GROUPS','LEGISLATIVE_DATA_GROUP_ID','PER_CHOOSE_LEGISLATIVE_DATA_GROUP_DATA') ='Y'</p>
+                        <p class="p">OR pfi.LEGISLATIVE_DATA_GROUP_ID is null))</p>
+                        <p class="p">and ((pfi.instantiated_by=session_contexts.ctx_user_id or session_contexts.ctx_user_id is null)</p>
+                        <p class="p">or (pcit.owner_id=session_contexts.ctx_user_id or session_contexts.ctx_user_id is null))</p>
+                        <p class="p">and pf.default_flow_flag=nvl(session_contexts.ctx_default_flow,pf.default_flow_flag)</p>
+                        <p class="p">and pfi.creation_date &gt;= (sysdate-nvl(greatest(session_contexts.ctx_submitted_from,session_contexts.ctx_completed_from),'30'))</p>
+                        <p class="p">AND EXISTS( SELECT 1 FROM PAY_CHECKLISTS pfcat</p>
+                        <p class="p">WHERE nvl(pfcat.category_type,'#') = nvl(session_contexts.ctx_flow_category, nvl(pfcat.category_type,'#'))</p>
+                        <p class="p">and nvl(pfcat.sub_category_type,'#')=nvl(session_contexts.ctx_flow_sub_category, nvl(pfcat.sub_category_type,'#')))</p>
+                        <p class="p">and nvl(sfa.LDG_ID,-9999)=to_number(nvl(session_contexts.ctx_ldg, nvl(sfa.LDG_ID,-9999)))</p>
+                        <p class="p">) ddd</p>
+                        <p class="p">, hcm_lookups jjj</p>
+                        <p class="p">where jjj.lookup_type ='ORA_PAY_UX_TASK_STATUS'</p>
+                        <p class="p">and jjj.lookup_code (+) =ddd.PROCESS_STATUS_CODE</p>
+                        <p class="p">)</p>
+                        <p class="p">order by Submitted_On desc</p>
+                     </td>
+                  </tr>
+               </tbody></table>
+      </section>
+   </div>
+</div></article></body></html>
