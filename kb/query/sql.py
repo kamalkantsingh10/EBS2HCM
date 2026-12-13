@@ -10,6 +10,7 @@ points to `kb show`) and the whole output at MAX_OUTPUT characters (whole rows o
 
 from __future__ import annotations
 
+import re
 import sqlite3
 import urllib.parse
 from pathlib import Path
@@ -82,6 +83,8 @@ def run_sql(query: str, max_rows: int = MAX_ROWS,
             msg = str(exc)
             if "not authorized" in msg or "readonly" in msg or "read-only" in msg:
                 raise QueryError(f"refused: kb sql is read-only ({msg})") from None
+            if msg.startswith("no such column"):
+                msg += _columns_hint(con, query)
             raise QueryError(f"error: {msg}") from None
         if cur.description is None:
             raise QueryError("refused: kb sql runs SELECT statements only")
@@ -94,6 +97,23 @@ def run_sql(query: str, max_rows: int = MAX_ROWS,
         return cols, rows[:max_rows], truncated
     finally:
         con.close()
+
+
+_TABLE_REF = re.compile(r"\b(?:from|join)\s+(?:(\w+)\.)?(\w+)", re.IGNORECASE)
+
+
+def _columns_hint(con: sqlite3.Connection, query: str) -> str:
+    """The real columns of each table or view the query names, so a wrong guess costs one call."""
+    hints = []
+    for alias, table in dict.fromkeys(_TABLE_REF.findall(query)):
+        try:
+            cols = [r[1] for r in con.execute(
+                f"PRAGMA {alias + '.' if alias else ''}table_info({table})")]
+        except sqlite3.DatabaseError:
+            continue
+        if cols:
+            hints.append(f"{alias + '.' if alias else ''}{table}: {', '.join(cols)}")
+    return "".join(f"\n  columns of {h}" for h in hints)
 
 
 def zone_label(databases: dict[str, tuple[Path, str]] | None = None) -> str:

@@ -311,6 +311,14 @@ class TestSqlLimits(BuiltDBTest):
         self.assertLessEqual(len(out), MAX_OUTPUT)
         self.assertIn("-- truncated:", out.splitlines()[-1])
 
+    def test_wrong_column_lists_real_columns(self):
+        code, out, err = kb_cli("sql", "select heading from pub_guides.sections s "
+                                       "join pub_guides.hdl_examples h using (section_id)")
+        self.assertEqual(code, 2)
+        self.assertIn("no such column: heading", err)
+        self.assertIn("columns of pub_guides.sections: section_no, section_id,", err)
+        self.assertIn("columns of pub_guides.hdl_examples: section_id, position,", err)
+
     def test_formatters(self):
         long = "x" * (MAX_CELL + 5)
         out = format_tsv(["a"], [(long,)], False)
