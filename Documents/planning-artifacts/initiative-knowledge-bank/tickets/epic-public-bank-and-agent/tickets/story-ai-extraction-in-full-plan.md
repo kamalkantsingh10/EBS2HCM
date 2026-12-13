@@ -106,6 +106,7 @@ context:
 - **One hand edit**: p3-fahbo:888 Number row re-added with `extra={}` after the collector rejected `null` values; the job later went to the larger tier.
 - **Plan corrections**: the p.409 table's section is `p3-fahbo#load-involuntary-deduction-cards-for-canada`; P3 METADATA lines name 404 objects (201 was a narrower count).
 - `object` is set only where the discriminator is printed on the page, so many AI rows have it NULL.
+- **OKR-3 spot check (Kamal, 2026-12-13):** passed. Kamal checked the 20 rows from `tests/okr3_sample.py` (seed 3) against the PDF pages; the script now cites each as `(file, section, page)`.
 
 ## Plan Change Log
 
