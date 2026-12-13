@@ -3,9 +3,9 @@
     python3 tests/okr3_sample.py [--seed 3] [--n 20]
 
 Prints each sampled row's table, document, physical PDF page, section, key and the text the
-row states, then its citation: document title, part number and release, the printed page
-label, the `kb cite-check` result for (section_id, key name), and a link that opens the PDF
-at that page, so Kamal can open the PDF at that page and mark each row match / no match
+row states, then its citation as `(file: <path>, section: <section title>, page: <PDF page>
+(printed <label>))` and the `kb cite-check` result for (section_id, key name), so Kamal can
+open the PDF at that page and mark each row match / no match
 (OKR-3: at least 19 of 20 shall match). Rows are drawn from every ai-parsed row of
 public-guides.db, sorted by id, with a fixed seed, so the same build gives the same sample.
 """
@@ -70,6 +70,8 @@ def main(argv: list[str] | None = None) -> int:
     docs = {d: (t, pn, rel, path) for d, t, pn, rel, path in run_sql(
         "SELECT doc_id, title, part_number, release, raw_path FROM pub_guides.documents "
         "ORDER BY doc_id")[1]}
+    titles = dict(run_sql("SELECT section_id, title FROM pub_guides.sections ORDER BY section_id",
+                          max_rows=10**7)[1])
     cites = [(r["section_id"], r[KEY[t]]) for t, r in sample]
     out, _ok = cite.check(cites)
     verdicts = [ln.split(" ", 1)[0] for ln in out.splitlines() if ln.startswith(("PASS", "FAIL"))]
@@ -87,11 +89,11 @@ def main(argv: list[str] | None = None) -> int:
             print(f"     {k}: {v}")
         label = printed_label(REPO / path, r["page"])
         key = r[KEY[table]]
-        print(f"     cite: {title} ({part}, {release}), PDF page {r['page']}"
-              + (f" (printed page {label})" if label else "") + f", section {r['section_id']}")
+        page = f"{r['page']}" + (f" (printed {label})" if label else "")
+        print(f"     cite: (file: {path}, section: {titles.get(r['section_id'], '?')}, "
+              f"page: {page})")
         print(f"     cite-check: {verdicts[n - 1]}  kb cite-check '{r['section_id']}' "
               f"{json.dumps(key, ensure_ascii=False)}")
-        print(f"     open: file://{(REPO / path).as_posix()}#page={r['page']}")
         print("     match? [ ]")
         print()
     return 0
