@@ -9,3 +9,6 @@ knowledge/public/parked/
 # Build temp files (AD-2: renamed into place only after checks pass)
 knowledge/public/index/*.tmp
 __pycache__/
+
+# Guides build: AI queue temp file (renamed into place after checks)
+knowledge/public/work/*.tmp

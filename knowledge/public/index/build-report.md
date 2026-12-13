@@ -1,10 +1,15 @@
 # Build report — public zone
 
+- `knowledge/public/index/public-fusion-model.db`: **ok**
+- `knowledge/public/index/public-guides.db`: **ok**
+
+## public-fusion-model.db
+
 - Status: **ok**
-- Database: `knowledge/public/index/public-fusion-model.db` (35,999,744 bytes, limit 45,000,000)
+- Database: `knowledge/public/index/public-fusion-model.db` (36,257,792 bytes, limit 45,000,000)
 - AI queue: 0 jobs
 
-## P1 — Tables and Views for HCM (p1-oedmh)
+### P1 — Tables and Views for HCM (p1-oedmh)
 
 Raw folder: `knowledge/public/raw/oracle-hcm-tables-and-views`. Part number G34735-06, release FA Latest.
 
@@ -29,17 +34,17 @@ Raw folder: `knowledge/public/raw/oracle-hcm-tables-and-views`. Part number G347
 | fusion_indexes | 11,739 |
 | fusion_view_sql | 1,405 |
 
-### Failures (0)
+#### Failures (0)
 
 None.
 
-### No facts (3)
+#### No facts (3)
 
 - `get-help-FA.html` — Get Help: no facts
 - `hcm-tables-and-views.html` — HCM Tables and Views: no facts
 - `index.html` — Tables and Views for HCM: no facts
 
-### Audit tables skipped (345)
+#### Audit tables skipped (345)
 
 | Page | Audit table | Base twin |
 |---|---|---|
@@ -389,12 +394,12 @@ None.
 | pervisaspermitsf-29325.html | PER_VISAS_PERMITS_F_ | PER_VISAS_PERMITS_F |
 | perworkinghourpatternsf-27607.html | PER_WORKING_HOUR_PATTERNS_F_ | PER_WORKING_HOUR_PATTERNS_F |
 
-### Notes
+#### Notes
 
 - 198 Foreign Keys row(s) name a table that has no page (or only an audit page): kept in fusion_keys, no foreign_key edge
 - 3,875 mentions_fk edge(s) from column comments ('Foreign key to <loaded object>')
 
-## Checks
+### Checks
 
 - PASS — integrity_check: ok
 - PASS — method/zone on fact rows: 0 row(s) not parsed/public
@@ -403,6 +408,79 @@ None.
 - PASS — node ids unique: 0 duplicate node id(s)
 - PASS — stored edges join nodes: 0 edge(s) with a missing end
 - PASS — every section has text: 0 section(s) without text
-- PASS — size: 35,999,744 bytes (limit 45,000,000)
+- PASS — area on every section and fact row: no NULL area
+- PASS — size: 36,257,792 bytes (limit 45,000,000)
 - PASS — every page accounted for: 5,719 of 5,719
 - PASS — no failed pages: 0 failure(s)
+
+## public-guides.db
+
+- Status: **ok**
+- Database: `knowledge/public/index/public-guides.db` (22,372,352 bytes, limit 45,000,000)
+- AI queue: 273 jobs (section-split 264, section-start 9) in `knowledge/public/work/ai-queue.jsonl`
+
+### Pages per PDF
+
+| Source | Document | File | In sections | Blank | Queued | Total | pdfinfo | Sections | HDL lines | Heading not found |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| P2 | p2-fahdl | hcm-data-loader.pdf | 230 | 14 | 0 | 244 | 244 | 196 | 162 | 0 |
+| P3 | p3-fahbo | hcm-data-loading-business-objects.pdf | 1,217 | 29 | 0 | 1,246 | 1,246 | 903 | 4,510 | 1 |
+| P4 | p4-faigh | implementing-global-human-resources.pdf | 420 | 0 | 0 | 420 | 420 | 359 | 0 | 0 |
+| P5 | p5-e59055 | e59055.pdf | 953 | 9 | 0 | 962 | 962 | 508 | 0 | 2 |
+| P5 | p5-e59056 | e59056.pdf | 693 | 5 | 0 | 698 | 698 | 268 | 0 | 1 |
+| P5 | p5-e59057 | e59057.pdf | 483 | 9 | 0 | 492 | 492 | 267 | 0 | 1 |
+| P5 | p5-e59058 | e59058.pdf | 411 | 5 | 0 | 416 | 416 | 84 | 0 | 1 |
+| P5 | p5-e59059 | e59059.pdf | 728 | 10 | 0 | 738 | 738 | 283 | 0 | 1 |
+| P5 | p5-e59060 | e59060.pdf | 246 | 8 | 0 | 254 | 254 | 146 | 0 | 1 |
+| P5 | p5-e59061 | e59061.pdf | 0 | 0 | 264 | 264 | 264 | 4 | 0 | 0 |
+| P5 | p5-e59062 | e59062.pdf | 468 | 10 | 0 | 478 | 478 | 224 | 0 | 1 |
+| P6 | p6-e20378 | e20378.pdf | 210 | 14 | 0 | 224 | 224 | 139 | 0 | 0 |
+| P7 | p7-fahex | hcm-extracts.pdf | 140 | 6 | 0 | 146 | 146 | 133 | 0 | 0 |
+| **all** | | | **6,199** | **119** | **264** | **6,582** | **6,582** | | | |
+
+Each physical page is counted once: queued (whole page sent to the AI queue), else blank (no text once running headers and footers are dropped), else in sections. *Heading not found*: sections that start at the page top, each with a `section-start` job in the AI queue.
+
+| Table | Rows |
+|---|---:|
+| documents | 13 |
+| sections | 3,514 |
+| hdl_examples | 4,672 |
+
+### Documents
+
+| Doc id | Title | Part number | Release |
+|---|---|---|---|
+| p2-fahdl | HCM Data Loader | G34704-05 | FA Latest |
+| p3-fahbo | HCM Data Loading Business Objects | G34705-18 | FA Latest |
+| p4-faigh | Implementing Global Human Resources | G34712-13 | FA Latest |
+| p5-e59055 | Oracle HRMS Compensation and Benefits Management Guide | E59055-13 | 12.2 |
+| p5-e59056 | Oracle HRMS Configuring, Reporting, and System Administration Guide | E59056-13 | 12.2 |
+| p5-e59057 | Oracle HRMS Enterprise and Workforce Management Guide | E59057-16 | 12.2 |
+| p5-e59058 | Oracle HRMS FastFormula User Guide | E59058-08 | 12.2 |
+| p5-e59059 | Oracle HRMS Implementation Guide | E59059-24 | 12.2 |
+| p5-e59060 | Oracle HRMS Payroll Processing Management Guide | E59060-18 | 12.2 |
+| p5-e59061 | Oracle HRMS Window Navigation and Reports Guide | E59061-11 | 12.2 |
+| p5-e59062 | Oracle HRMS Workforce Sourcing, Deployment, and Talent Management Guide | E59062-19 | 12.2 |
+| p6-e20378 | Oracle Fusion Applications Coexistence for HCM Implementation Guide | E20378-05 | 11.1.7 |
+| p7-fahex | HCM Extracts | G34706-06 | FA Latest |
+
+### Failures (0)
+
+None.
+
+### Notes
+
+- p5-e59061: every page queued (section-split): 4 bookmarks for 264 pages: split by window heading
+
+### Checks
+
+- PASS — integrity_check: ok
+- PASS — method/zone on fact rows: 0 row(s) not parsed/public
+- PASS — every fact row cites a section: 0 row(s) with an unknown section_id
+- PASS — node ids unique: 0 duplicate node id(s)
+- PASS — stored edges join nodes: 0 edge(s) with a missing end
+- PASS — every section has text: 0 section(s) without text
+- PASS — area on every section and fact row: no NULL area
+- PASS — size: 22,372,352 bytes (limit 45,000,000)
+- PASS — every page accounted for: 6,582 of 6,582 pages in 13 PDF(s)
+- PASS — no failed PDFs: 0 failure(s)

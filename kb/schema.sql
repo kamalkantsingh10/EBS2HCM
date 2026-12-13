@@ -1,7 +1,7 @@
 -- Knowledge bank schema (AD-3): one file, every zone database is created from it.
 -- Tables a database does not use stay empty.
 -- Every fact row carries section_id, method ('parsed' | 'ai-parsed') and zone ('public' | 'internal').
--- area is assigned by code from kb/config/areas.toml (AD-10); NULL until that story lands.
+-- area is assigned by code from kb/config/areas.toml (AD-10); the builds fail on a NULL area.
 --
 -- Size (INV-5, 45 MB per database): facts are stored once. `sections`, `nodes`, `edges` and
 -- `fusion_columns` are views: rows that only restate fact rows (P1 page text, table/column
@@ -141,6 +141,23 @@ CREATE TABLE fusion_view_sql (
     area       TEXT
 );
 
+-- ---------------------------------------------------------------- P2–P7 facts (PDF guides)
+
+-- HDL example lines printed in the guides (P2, P3 …), one row per logical line: a line the
+-- PDF wrapped (over lines or a page break) is rejoined, running headers dropped.
+CREATE TABLE hdl_examples (
+    section_id TEXT NOT NULL,              -- section that prints the line
+    position   INTEGER NOT NULL,           -- 1-based order within the section
+    object     TEXT,                       -- METADATA/MERGE/DELETE: the discriminator; NULL for SET, COMMENT
+    line_kind  TEXT NOT NULL CHECK (line_kind IN ('METADATA', 'MERGE', 'DELETE', 'SET', 'COMMENT')),
+    line_text  TEXT NOT NULL,
+    method     TEXT NOT NULL CHECK (method IN ('parsed', 'ai-parsed')),
+    zone       TEXT NOT NULL CHECK (zone IN ('public', 'internal')),
+    area       TEXT,
+    PRIMARY KEY (section_id, position)
+);
+CREATE INDEX hdl_examples_object ON hdl_examples(object, line_kind);
+
 -- ---------------------------------------------------------------- derived views
 
 -- Query this, not fusion_column_rows: every row carries section_id, method, zone and area.
@@ -221,10 +238,16 @@ SELECT s.section_no, s.section_id, s.doc_id, s.anchor, s.title, s.heading_path,
 FROM section_rows s
 LEFT JOIN p1_section_text p ON p.section_id = s.section_id;
 
--- External-content FTS5 index over the sections view (no second copy of the text).
+-- External-content FTS5 index over the sections view (no second copy of the text). Its
+-- columns carry an fts_ prefix so a join with `sections` leaves section column names
+-- (title, heading_path, text) unambiguous; join on sections_fts.rowid = sections.section_no.
+CREATE VIEW sections_fts_content AS
+SELECT section_no, title AS fts_title, heading_path AS fts_heading_path, text AS fts_text
+FROM sections;
+
 CREATE VIRTUAL TABLE sections_fts USING fts5(
-    title, heading_path, text,
-    content = 'sections', content_rowid = 'section_no',
+    fts_title, fts_heading_path, fts_text,
+    content = 'sections_fts_content', content_rowid = 'section_no',
     tokenize = 'unicode61'
 );
 

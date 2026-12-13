@@ -352,8 +352,12 @@ def classify(pages: list[Page]) -> tuple[list[Page], LoadStats, dict[str, str]]:
     return to_load, stats, meta
 
 
-def load(con: sqlite3.Connection, to_load: list[Page], stats: LoadStats, meta: dict[str, str]) -> None:
+def load(con: sqlite3.Connection, to_load: list[Page], stats: LoadStats, meta: dict[str, str],
+         owner_areas: dict[str, str]) -> None:
     """Write documents, section rows, fact rows and mentions_fk edges for the pages to load.
+
+    Every row's area comes from its table owner through `owner_areas` (areas.toml, AD-10);
+    an owner missing from the map is a failure and leaves the area NULL (the checks fail).
 
     Page text, table/column nodes, has_column and foreign_key edges are views over the
     fact rows (see kb/schema.sql), so they are not written twice.
@@ -369,17 +373,23 @@ def load(con: sqlite3.Connection, to_load: list[Page], stats: LoadStats, meta: d
         sid = section_id(pg.stem)
         name = pg.title
         otype = pg.details["Object type"]
+        owner = pg.details.get("Object owner")
+        area = owner_areas.get(owner or "")
+        if area is None:
+            stats.failures.append(
+                {"source": SOURCE_ID, "file": f"{RAW_REL}/pages/{pg.file}", "page": pg.stem,
+                 "reason": f"owner {owner!r} has no area in kb/config/areas.toml"})
         con.execute(
             "INSERT INTO section_rows (section_no, section_id, doc_id, anchor, title, heading_path,"
             " page_from, page_to, source_file, text, method, zone, area)"
             " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
             (section_no, sid, DOC_ID, pg.stem, name, f"Tables and Views for HCM > {name}", None,
-             None, f"{RAW_REL}/pages/{pg.file}", None, METHOD, ZONE, None),
+             None, f"{RAW_REL}/pages/{pg.file}", None, METHOD, ZONE, area),
         )
         con.execute(
             "INSERT INTO fusion_tables VALUES (?,?,?,?,?,?,?,?,?,?)",
-            (name, otype, pg.details.get("Schema"), pg.details.get("Object owner"),
-             pg.details.get("Tablespace"), pg.description or None, sid, METHOD, ZONE, None),
+            (name, otype, pg.details.get("Schema"), owner,
+             pg.details.get("Tablespace"), pg.description or None, sid, METHOD, ZONE, area),
         )
         for g in pg.grids:
             if g.summary == "Columns":
@@ -421,7 +431,7 @@ def load(con: sqlite3.Connection, to_load: list[Page], stats: LoadStats, meta: d
                     con.execute(
                         "INSERT INTO fusion_keys VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                         (name, "PK", pos, r.get("Name"), r.get("Columns") or "", None, None,
-                         sid, METHOD, ZONE, None),
+                         sid, METHOD, ZONE, area),
                     )
             elif g.summary == "Foreign Keys":
                 for pos, r in enumerate(grid_dicts(g), 1):
@@ -430,7 +440,7 @@ def load(con: sqlite3.Connection, to_load: list[Page], stats: LoadStats, meta: d
                     column = (r.get("Foreign Key Column") or "").upper()
                     con.execute(
                         "INSERT INTO fusion_keys VALUES (?,?,?,?,?,?,?,?,?,?,?)",
-                        (name, "FK", pos, None, column, child, parent, sid, METHOD, ZONE, None),
+                        (name, "FK", pos, None, column, child, parent, sid, METHOD, ZONE, area),
                     )
                     if child not in objects or parent not in objects:
                         stats.fk_edges_skipped += 1
@@ -439,12 +449,12 @@ def load(con: sqlite3.Connection, to_load: list[Page], stats: LoadStats, meta: d
                     con.execute(
                         "INSERT INTO fusion_indexes VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                         (name, pos, r.get("Index") or "", r.get("Uniqueness"), r.get("Tablespace"),
-                         r.get("Columns") or "", r.get("Status"), sid, METHOD, ZONE, None),
+                         r.get("Columns") or "", r.get("Status"), sid, METHOD, ZONE, area),
                     )
             elif g.summary == "Query":
                 lines = [line for row in g.rows for cell in row for line in cell]
                 con.execute(
                     "INSERT INTO fusion_view_sql VALUES (?,?,?,?,?,?)",
-                    (name, "\n".join(lines), sid, METHOD, ZONE, None),
+                    (name, "\n".join(lines), sid, METHOD, ZONE, area),
                 )
     stats.loaded = [pg.file for pg in to_load]

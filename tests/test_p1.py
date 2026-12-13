@@ -22,9 +22,10 @@ from contextlib import redirect_stdout
 from pathlib import Path
 
 from kb import cli
+from kb.build.report import entry_for
 from kb.paths import DATABASES, PUBLIC_INDEX, PUBLIC_RAW, REPO
 from kb.query.show import MAX_CHARS, show
-from kb.query.sql import MAX_ROWS, QueryError, run_sql
+from kb.query.sql import MAX_ROWS, QueryError, run_sql, zone_label
 
 P1_RAW = PUBLIC_RAW / "oracle-hcm-tables-and-views"
 PAGES = P1_RAW / "pages"
@@ -171,7 +172,8 @@ class TestFacts(BuiltDBTest):
         lines = out.splitlines()
         self.assertEqual(lines[0], "column_name\tdata_type\tsection_id")
         self.assertEqual(lines[1], "PERSON_ID\tNUMBER\tp1-oedmh#perallpeoplef-17159")
-        self.assertEqual(lines[-1], f"-- {len(lines) - 2} rows; zone: public (pub_model)")
+        self.assertEqual(lines[-1], f"-- {len(lines) - 2} rows; zone: {zone_label()}")
+        self.assertIn("public (pub_model)", lines[-1])
 
     def test_keys_and_indexes_match_page(self):
         stem, table = "perallpeoplef-17159", "PER_ALL_PEOPLE_F"
@@ -261,7 +263,8 @@ class TestReport(BuiltDBTest):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.report = json.loads(REPORT.read_text(encoding="utf-8"))
+        cls.report = entry_for(json.loads(REPORT.read_text(encoding="utf-8")),
+                               "public-fusion-model.db")
         cls.src = cls.report["sources"][0]
 
     def test_every_page_accounted_for(self):
@@ -330,7 +333,7 @@ class TestQueryBounds(BuiltDBTest):
         lines = buf.getvalue().splitlines()
         self.assertEqual(len(lines), 1 + MAX_ROWS + 1)
         self.assertIn("truncated", lines[-1])
-        self.assertTrue(lines[-1].endswith("; zone: public (pub_model)"))
+        self.assertTrue(lines[-1].endswith(f"; zone: {zone_label()}"))
 
     def test_show(self):
         out = show("p1-oedmh#perallpeoplef-17159")
@@ -371,6 +374,10 @@ class TestBuildBehaviour(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.tmp, ignore_errors=True)
 
+    def entry(self) -> dict:
+        return entry_for(json.loads((self.index / "build-report.json").read_text(encoding="utf-8")),
+                         "public-fusion-model.db")
+
     def build(self) -> tuple[int, str, str]:
         return kb_cli("build", "--source", "P1", "--jobs", "1", "--raw-dir", str(self.raw),
                       "--index-dir", str(self.index))
@@ -396,7 +403,7 @@ class TestBuildBehaviour(unittest.TestCase):
         code, out, err = self.build()
         self.assertEqual(code, 0, err)
         self.assertEqual(self.dump(), first)
-        report = json.loads((self.index / "build-report.json").read_text(encoding="utf-8"))
+        report = self.entry()
         c = report["sources"][0]["counts"]
         self.assertEqual((c["loaded"], c["audit_skipped"], c["no_facts"], c["failed"]), (3, 1, 1, 0))
         self.assertFalse(list(self.index.glob("*.tmp")))
@@ -415,7 +422,7 @@ class TestBuildBehaviour(unittest.TestCase):
         self.assertIn("missing headers ['Foreign Table']", err)
         self.assertEqual(sha256(db), before)
         self.assertFalse(list(self.index.glob("*.tmp")))
-        report = json.loads((self.index / "build-report.json").read_text(encoding="utf-8"))
+        report = self.entry()
         self.assertEqual(report["status"], "failed")
         (failure,) = report["sources"][0]["failures"]
         self.assertEqual(failure["source"], "P1")

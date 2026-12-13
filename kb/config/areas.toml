@@ -1,0 +1,209 @@
+# Area tags (AD-10). Every section and fact row gets exactly one area, assigned by code.
+#
+# [p1.owners]: P1 (Tables and Views for HCM) table owner -> area. Every owner found in P1
+#   must be listed; the P1 build fails on an owner that is not.
+# [documents."<doc_id>"]: PDF guides. `default` is the document's area; [... .chapters]
+#   maps a chapter (level-1 bookmark, or P6 Contents chapter) title, exactly as printed,
+#   to an area for that chapter and everything under it. A chapter rule naming a title the
+#   book does not have fails the build.
+
+areas = ["core-hr", "payroll", "benefits", "absence", "talent", "recruiting", "learning",
+         "compensation", "other"]
+
+[p1.owners]
+ANC = "absence"        # absence management
+BEN = "benefits"
+CEL = "talent"         # celebrate: recognition, company values, points
+CMP = "compensation"
+FAI = "other"          # AI agents and monitoring
+FF  = "payroll"        # fast formulas, database items, user tables
+HCO = "other"          # communications banners
+HEX = "other"          # HCM Extracts configuration and runs
+HHR = "other"          # volunteering
+HMO = "core-hr"        # workforce modeling plans
+HNS = "other"          # health and safety incidents
+HRA = "talent"         # performance documents, check-ins, feedback
+HRC = "core-hr"        # HCM common: lookups, integration keys, API hooks
+HRD = "talent"         # career development, intents
+HRE = "talent"         # touchpoints
+HRG = "talent"         # goals and performance cycles
+HRL = "other"          # connections, spotlight data feeds
+HRM = "talent"         # succession plans, talent pools
+HRQ = "talent"         # questionnaires
+HRR = "talent"         # talent review meetings
+HRS = "other"          # group spaces
+HRT = "talent"         # talent profiles, skills, qualifications
+HRW = "core-hr"        # enterprise structures configurator
+HRX = "payroll"        # localization payroll views (W-4, Canada)
+HRY = "payroll"        # payroll interface, extracts, purge
+HTS = "other"          # workforce scheduling
+HWM = "other"          # time and labor
+HWP = "talent"         # predictive workforce models (performance, attrition)
+HWR = "other"          # wellness, journeys, experience features
+HXT = "other"          # time and labor
+IRC = "recruiting"
+PAY = "payroll"
+PER = "core-hr"
+WLF = "learning"
+
+# ---------------------------------------------------------------------------- P2–P4, P7: Fusion
+
+[documents."p2-fahdl"]
+default = "other"      # HCM Data Loader: the loading tool, every domain
+
+[documents."p3-fahbo"]
+default = "core-hr"
+
+[documents."p3-fahbo".chapters]
+"Get Help" = "other"
+"Introduction to Loading Business Objects using HCM Data Loader" = "other"
+"Loading Market Data for Compensation" = "compensation"
+"Loading Stock and External Data for Compensation" = "compensation"
+"Loading Progression Grade Ladders, Rates, and Rules for Compensation" = "compensation"
+"Loading Salary Bases for Compensation" = "compensation"
+"Loading Salaries" = "compensation"
+"Examples of Loading Salaries" = "compensation"
+"Frequently Asked Questions about Loading Salaries" = "compensation"
+"Loading Salary Range Differentials" = "compensation"
+"Loading Enterprise Shifts for Workforce Scheduling" = "other"
+"Loading Work Patterns for Workforce Scheduling" = "other"
+"Loading Workload Plans for Workforce Scheduling" = "other"
+"Loading Third-Party Schedules" = "other"
+"Loading Third-Party Time Cards" = "other"
+"Loading Event Groups and Actions for Time Card Resubmission" = "other"
+"Loading Payroll Relationships" = "payroll"
+"Loading Payroll Setup Objects" = "payroll"
+"Loading Payroll Transactional Data" = "payroll"
+"Initializing and Adjusting Balances" = "payroll"
+"Loading Payment Methods" = "payroll"
+"Loading Payroll Costing" = "payroll"
+"Loading Payroll Data Using Transformation Formula" = "payroll"
+"Loading Payroll Interface Records" = "payroll"
+"Loading Payroll Localization Data for Canada" = "payroll"
+"Loading Payroll Localization Data for the United Kingdom" = "payroll"
+"Loading Payroll Localization Data for the United States" = "payroll"
+"Loading Payroll Localization Data for France" = "payroll"
+"Loading Payroll Localization Data for Netherlands" = "payroll"
+"Loading Payroll Localization Data for Mexico" = "payroll"
+"Loading Payroll Localization Data for Bahrain" = "payroll"
+"Loading Payroll Localization Data for Kuwait" = "payroll"
+"Loading Payroll Localization Data for Qatar" = "payroll"
+"Loading Payroll Localization Data for Saudi Arabia" = "payroll"
+"Loading Payroll Localization Data for United Arab Emirates" = "payroll"
+"Loading Payroll Localization Data for Oman" = "payroll"
+"Loading Payroll Localization Data for Australia" = "payroll"
+"Loading Payroll Localization Data for India" = "payroll"
+"Loading Payroll Localization Data for China" = "payroll"
+"Loading Talent Objects" = "talent"
+"Loading Questionnaire Objects" = "talent"
+"Loading courses and offerings to the Oracle Learning catalog" = "learning"
+"Loading offering activities and attempts to the learning catalog" = "learning"
+"Loading learning paths to the learning catalog" = "learning"
+"Loading default learning access" = "learning"
+"Managing section and activity changes in Oracle Learning offerings and specializations" = "learning"
+"Loading learning assignments and recommendations" = "learning"
+"Loading learning classroom and instructor resources" = "learning"
+"Loading learning prerequisites and outcomes" = "learning"
+"Loading learning access groups and community relations" = "learning"
+"Loading noncatalog and legacy learning" = "learning"
+"Loading Absences Objects" = "absence"
+"Loading Benefits Objects" = "benefits"
+"Loading Recruiting Objects" = "recruiting"
+
+[documents."p4-faigh"]
+default = "core-hr"
+
+[documents."p4-faigh".chapters]
+"Get Help" = "other"
+
+[documents."p7-fahex"]
+default = "other"      # HCM Extracts: the outbound tool, every domain
+
+[documents."p7-fahex".chapters]
+"Benefits Data Extract" = "benefits"
+"Salary Extracts" = "compensation"
+"Talent Review and Succession Management Data Extract" = "talent"
+
+# ---------------------------------------------------------------------------- P5: EBS 12.2 HRMS
+
+[documents."p5-e59055"]
+default = "compensation"
+
+[documents."p5-e59055".chapters]
+"Preface" = "other"
+"Leave and Absence Management" = "absence"
+"Setup for Health and Welfare Management" = "benefits"
+"Administration for Health and Welfare Management" = "benefits"
+"Payroll Earnings and Deductions" = "payroll"
+"HRMS Glossary" = "other"
+"Index" = "other"
+
+[documents."p5-e59056"]
+default = "core-hr"
+
+[documents."p5-e59056".chapters]
+"Preface" = "other"
+"Index" = "other"
+
+[documents."p5-e59057"]
+default = "core-hr"
+
+[documents."p5-e59057".chapters]
+"Preface" = "other"
+"HRMS Glossary" = "other"
+"Index" = "other"
+
+[documents."p5-e59058"]
+default = "payroll"    # FastFormula: mostly payroll formulas
+
+[documents."p5-e59058".chapters]
+"Preface" = "other"
+"HRMS Glossary" = "other"
+"Index" = "other"
+
+[documents."p5-e59059"]
+default = "core-hr"
+
+[documents."p5-e59059".chapters]
+"Preface" = "other"
+"Oracle Payroll Command Center Setup" = "payroll"
+"HRMS Glossary" = "other"
+"Index" = "other"
+
+[documents."p5-e59060"]
+default = "payroll"
+
+[documents."p5-e59060".chapters]
+"Preface" = "other"
+"HRMS Glossary" = "other"
+"Index" = "other"
+
+[documents."p5-e59061"]
+default = "core-hr"
+
+[documents."p5-e59061".chapters]
+"Preface" = "other"
+
+[documents."p5-e59062"]
+default = "talent"
+
+[documents."p5-e59062".chapters]
+"Preface" = "other"
+"Introduction to Oracle HRMS" = "core-hr"
+"Oracle Human Resources Command Center" = "core-hr"
+"Recruitment and Hiring" = "recruiting"
+"People Management" = "core-hr"
+"HRMS Glossary" = "other"
+"Index" = "other"
+
+# ---------------------------------------------------------------------------- P6: Fusion 11.1 coexistence
+
+[documents."p6-e20378"]
+default = "core-hr"
+
+[documents."p6-e20378".chapters]
+"Preface" = "other"
+"Load Coexistence Data for Workforce Compensation" = "compensation"
+"Run Post-Load Processes for HCM Workforce Compensation Data" = "compensation"
+"Load Coexistence Data for Talent and Profile Management" = "talent"
+"Glossary" = "other"
