@@ -3,7 +3,9 @@
     python3 tests/okr3_sample.py [--seed 3] [--n 20]
 
 Prints each sampled row's table, document, physical PDF page, section, key and the text the
-row states, so Kamal can open the PDF at that page and mark each row match / no match
+row states, then its citation: document title, part number and release, the printed page
+label, the `kb cite-check` result for (section_id, key name), and a link that opens the PDF
+at that page, so Kamal can open the PDF at that page and mark each row match / no match
 (OKR-3: at least 19 of 20 shall match). Rows are drawn from every ai-parsed row of
 public-guides.db, sorted by id, with a fixed seed, so the same build gives the same sample.
 """
@@ -13,12 +15,26 @@ from __future__ import annotations
 import argparse
 import json
 import random
+import re
+import subprocess
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from kb.query import cite  # noqa: E402
 from kb.query.sql import run_sql  # noqa: E402
+
+REPO = Path(__file__).resolve().parent.parent
+KEY = {"hdl_attributes": "attribute", "stated_mappings": "name", "glossary": "term"}
+
+
+def printed_label(pdf: Path, page: int) -> str | None:
+    """The page number printed in the footer (last line that is only a number or N-M)."""
+    text = subprocess.run(["pdftotext", "-layout", "-f", str(page), "-l", str(page), str(pdf),
+                           "-"], capture_output=True, text=True).stdout
+    labels = re.findall(r"^\s*(\d+(?:-\d+)?|[A-Za-z]+-\d+)\s*$", text, re.M)
+    return labels[-1] if labels else None
 
 QUERIES = {
     "hdl_attributes": "SELECT section_id, page, position, object, attribute, alt_user_keys, "
@@ -51,11 +67,17 @@ def main(argv: list[str] | None = None) -> int:
         print("no ai-parsed rows: run the extraction and `python3 -m kb build --source guides`")
         return 1
     sample = random.Random(a.seed).sample(pool, min(a.n, len(pool)))
-    docs = dict(run_sql("SELECT doc_id, raw_path FROM pub_guides.documents ORDER BY doc_id")[1])
+    docs = {d: (t, pn, rel, path) for d, t, pn, rel, path in run_sql(
+        "SELECT doc_id, title, part_number, release, raw_path FROM pub_guides.documents "
+        "ORDER BY doc_id")[1]}
+    cites = [(r["section_id"], r[KEY[t]]) for t, r in sample]
+    out, _ok = cite.check(cites)
+    verdicts = [ln.split(" ", 1)[0] for ln in out.splitlines() if ln.startswith(("PASS", "FAIL"))]
     print(f"OKR-3 sample: {len(sample)} of {len(pool):,} ai-parsed rows (seed {a.seed})\n")
     for n, (table, r) in enumerate(sample, 1):
         doc = r["section_id"].split("#")[0]
-        print(f"[{n:2}] {table}  doc {doc} ({docs.get(doc)})  page {r['page']}")
+        title, part, release, path = docs[doc]
+        print(f"[{n:2}] {table}  doc {doc} ({path})  page {r['page']}")
         print(f"     section: {r['section_id']}")
         for k, v in r.items():
             if k in ("section_id", "page", "position") or v is None:
@@ -63,6 +85,13 @@ def main(argv: list[str] | None = None) -> int:
             if k == "extra":
                 v = json.dumps(json.loads(v), ensure_ascii=False)
             print(f"     {k}: {v}")
+        label = printed_label(REPO / path, r["page"])
+        key = r[KEY[table]]
+        print(f"     cite: {title} ({part}, {release}), PDF page {r['page']}"
+              + (f" (printed page {label})" if label else "") + f", section {r['section_id']}")
+        print(f"     cite-check: {verdicts[n - 1]}  kb cite-check '{r['section_id']}' "
+              f"{json.dumps(key, ensure_ascii=False)}")
+        print(f"     open: file://{(REPO / path).as_posix()}#page={r['page']}")
         print("     match? [ ]")
         print()
     return 0
