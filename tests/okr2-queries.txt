@@ -1,0 +1,38 @@
+# OKR-2 fixed query set: 30 `kb` command lines (shlex syntax, without the leading `kb`).
+# Run: python3 -m tests.okr2 --runs 3   (blank lines and lines starting with # are skipped)
+#
+# search (8)
+search "source key"
+search "PER_ALL_PEOPLE_F.PERSON_ID"
+search "source key" --area payroll --page 2
+search "source key" --doc p2-fahdl
+search --fts 'NEAR(source key, 3)' --doc p2-fahdl
+search "element entry" --doc p5-e59060
+search zzqqxxnotaword
+search --fts 'source NEAR('
+# sql (6)
+sql "select column_name, data_type, section_id from fusion_columns where table_name = 'PER_ALL_PEOPLE_F' order by position"
+sql "select * from fusion_view_sql order by view_name"
+sql --blocks "select section_id, heading_path, page_from, page_to from pub_guides.sections where doc_id = 'p2-fahdl' order by section_id limit 20"
+sql "select doc_id, source_id, title, part_number, release from pub_guides.documents order by doc_id"
+sql "select line_kind, object, line_text, section_id from pub_guides.hdl_examples where object = 'Worker' order by section_id, position"
+sql "delete from fusion_tables"
+# show (6)
+show p2-fahdl#source-keys
+show p1-oedmh#perallpeoplef-17159
+show p1-oedmh#perallpeoplef-17159 --page 2
+show p5-e59060#payrolls-overview
+show p6-e20378#assignment-statuses-how-they-are-set-up
+show p1-oedmh#no-such-page
+# path (5)
+path PER_ALL_ASSIGNMENTS_M PER_ALL_PEOPLE_F
+path PER_ALL_PEOPLE_F.PERSON_ID fusion:table:PER_ALL_PEOPLE_F
+path BEN_PRTT_ENRT_ACTN BEN_POPL_ACTN_TYP_F
+path ANC_ABSENCE_AGREEMENTS_F PER_ALL_PEOPLE_F
+path NO_SUCH_TABLE PER_ALL_PEOPLE_F
+# cite-check (5)
+cite-check p2-fahdl#source-keys "A source key is the ID that identifies a business object in its source system."
+cite-check p2-fahdl#source-keys "A source key is the ID that identifies a business record in its source system."
+cite-check p2-fahdl#no-such-section "Source keys"
+cite-check p1-oedmh#perallpeoplef-17159
+cite-check p2-fahdl#source-keys "You’re recommended   to use source keys"

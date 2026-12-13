@@ -49,7 +49,7 @@ def find_section(section_id: str, databases: dict[str, tuple[Path, str]] | None 
             if row:
                 keys = ("section_id", "zone", "doc_title", "doc_id", "part_number", "release",
                         "heading_path", "source_file", "page_from", "page_to", "text")
-                return dict(zip(keys, row))
+                return {**dict(zip(keys, row)), "db": alias}
     finally:
         con.close()
     raise QueryError(f"no section {section_id!r}")

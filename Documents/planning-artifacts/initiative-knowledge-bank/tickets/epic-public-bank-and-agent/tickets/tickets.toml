@@ -69,4 +69,4 @@ after = [2, 3]
 hitl = true
 risk = "medium"
 refine = false
-notes = ["From 1.1: to fit 45 MB, sections, nodes, edges and fusion_columns are views over stored section_rows, node_rows, edge_rows, fusion_column_rows (see 1.1 plan, Plan Change Log). Source cards and AGENT.md must point agents at the views only, never the *_rows tables, and give example queries per table."]
+notes = ["From 1.1: to fit 45 MB, sections, nodes, edges and fusion_columns are views over stored section_rows, node_rows, edge_rows, fusion_column_rows (see 1.1 plan, Plan Change Log). Source cards and AGENT.md must point agents at the views only, never the *_rows tables, and give example queries per table.", "Decision (Kamal, 2026-12-13): consider a fan-out recipe: one subagent per source or zone with a fixed crisp reply format (fact, section_id, quote, zone, or not-found + where looked); main agent collates, batch cite-checks every citation (kb cite-check takes up to 50 per call), reports zone disagreements (INV-6c); keep a single-agent fallback for runtimes without subagents (INV-8d)."]

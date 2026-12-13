@@ -3,7 +3,9 @@
 Every existing zone database is attached read-only (`mode=ro` URI) as pub_model,
 pub_guides and int; an authorizer denies anything but reading. Unqualified table
 names resolve to the first attached database that has them (pub_model first).
-Output is capped at MAX_ROWS rows.
+Output is capped at MAX_ROWS rows; each cell at MAX_CELL characters (cut with a marker that
+points to `kb show`) and the whole output at MAX_OUTPUT characters (whole rows only, then a
+'truncated' line) (INV-8b).
 """
 
 from __future__ import annotations
@@ -15,6 +17,9 @@ from pathlib import Path
 from kb.paths import DATABASES
 
 MAX_ROWS = 200
+MAX_CELL = 1000      # characters per cell; longer values are cut with CUT_MARK
+MAX_OUTPUT = 48000   # characters of the whole output, footer included
+CUT_MARK = "…[+{n} chars; read it with kb show]"
 
 _ALLOWED = {
     sqlite3.SQLITE_SELECT,
@@ -98,18 +103,44 @@ def zone_label(databases: dict[str, tuple[Path, str]] | None = None) -> str:
                      if Path(path).exists())
 
 
+def _cut(value) -> str:
+    """A value as text, cut to MAX_CELL characters plus a marker naming what was left out."""
+    text = "" if value is None else str(value)
+    if len(text) > MAX_CELL:
+        return text[:MAX_CELL] + CUT_MARK.format(n=len(text) - MAX_CELL)
+    return text
+
+
 def _cell(value) -> str:
-    if value is None:
-        return ""
-    return str(value).replace("\\", "\\\\").replace("\t", "\\t").replace("\n", "\\n")
+    return _cut(value).replace("\\", "\\\\").replace("\t", "\\t").replace("\n", "\\n")
+
+
+def _fit(head: str, records: list[str], sep: str, truncated: bool, max_rows: int,
+         zones: str) -> str:
+    """head, then whole records while the output (footer included) fits in MAX_OUTPUT."""
+    def join(recs: list[str], footer: str) -> str:
+        return sep.join(([head] if head else []) + recs + [footer]) + "\n"
+
+    out = join(records, _footer(len(records), truncated, max_rows, zones))
+    if len(out) <= MAX_OUTPUT:
+        return out
+    size = len(head) + (len(sep) if head else 0)
+    shown = 0
+    for rec in records:
+        footer = _footer(shown + 1, truncated, max_rows, zones, cut_at=shown + 1)
+        if size + len(rec) + len(sep) + len(footer) + 1 > MAX_OUTPUT:
+            break
+        size += len(rec) + len(sep)
+        shown += 1
+    out = join(records[:shown], _footer(shown, truncated, max_rows, zones, cut_at=shown))
+    assert len(out) <= MAX_OUTPUT
+    return out
 
 
 def format_tsv(cols: list[str], rows: list[tuple], truncated: bool, max_rows: int = MAX_ROWS,
                zones: str = "") -> str:
-    out = ["\t".join(cols)]
-    out.extend("\t".join(_cell(v) for v in row) for row in rows)
-    out.append(_footer(len(rows), truncated, max_rows, zones))
-    return "\n".join(out) + "\n"
+    return _fit("\t".join(cols), ["\t".join(_cell(v) for v in row) for row in rows], "\n",
+                truncated, max_rows, zones)
 
 
 def format_blocks(cols: list[str], rows: list[tuple], truncated: bool,
@@ -118,18 +149,23 @@ def format_blocks(cols: list[str], rows: list[tuple], truncated: bool,
     for row in rows:
         lines = []
         for c, v in zip(cols, row):
-            text = "" if v is None else str(v)
+            text = _cut(v)
             if "\n" in text:
                 lines.append(f"{c}:")
                 lines.extend("    " + l for l in text.split("\n"))
             else:
                 lines.append(f"{c}: {text}")
         blocks.append("\n".join(lines))
-    return "\n\n".join(blocks + [_footer(len(rows), truncated, max_rows, zones)]) + "\n"
+    return _fit("", blocks, "\n\n", truncated, max_rows, zones)
 
 
-def _footer(n: int, truncated: bool, max_rows: int, zones: str = "") -> str:
+def _footer(n: int, truncated: bool, max_rows: int, zones: str = "",
+            cut_at: int | None = None) -> str:
     zone = f"; zone: {zones}" if zones else ""
+    if cut_at is not None:
+        return (f"-- truncated: first {cut_at} row{'s' if cut_at != 1 else ''} shown "
+                f"(output limit {MAX_OUTPUT:,} chars); narrow the query (columns, WHERE, "
+                f"LIMIT){zone}")
     if truncated:
         return f"-- truncated: first {max_rows} rows shown; narrow the query (WHERE / LIMIT){zone}"
     return f"-- {n} row{'s' if n != 1 else ''}{zone}"

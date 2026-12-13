@@ -1,6 +1,10 @@
 """Single entry point: python3 -m kb <command>.
 
-Commands so far: build (P1, guides, all), sql, show.
+Commands: build (P1, guides, all) and the read-only query side: search, show, sql, path,
+cite-check. Every query command opens the databases through kb.query.sql.connect() (read-only),
+has a fixed output limit and names the zone of every result (AD-7).
+
+Exit codes of the query commands: 0 ok, 1 not found or a failed check, 2 refused or invalid.
 """
 
 from __future__ import annotations
@@ -110,8 +114,61 @@ def _cmd_show(args) -> int:
         sys.stdout.write(show(args.section_id, page=args.page))
     except QueryError as exc:
         print(f"kb show: {exc}", file=sys.stderr)
-        return 1
+        return 1 if str(exc).startswith("no section ") else 2  # 2: refused or invalid
     return 0
+
+
+def _cmd_search(args) -> int:
+    from kb.query.search import search
+    from kb.query.sql import QueryError
+
+    try:
+        sys.stdout.write(search(args.query, area=args.area, doc=args.doc, page=args.page,
+                                raw=args.fts))
+    except QueryError as exc:
+        print(f"kb search: {exc}", file=sys.stderr)
+        return 2
+    return 0
+
+
+def _cmd_path(args) -> int:
+    from kb.query.path import NoPath, path
+    from kb.query.sql import QueryError
+
+    try:
+        sys.stdout.write(path(args.node_a, args.node_b))
+    except NoPath as exc:
+        print(str(exc))
+        return 1
+    except QueryError as exc:
+        print(f"kb path: {exc}", file=sys.stderr)
+        return 2
+    return 0
+
+
+def _cmd_cite_check(args) -> int:
+    from kb.query.cite import check, parse_lines
+    from kb.query.sql import QueryError
+
+    try:
+        if args.section_id is not None:
+            if args.file is not None:
+                raise QueryError("refused: give a section_id or --file, not both")
+            citations = [(args.section_id, args.quote or "")]
+        elif args.file is not None:
+            try:
+                with open(args.file, encoding="utf-8") as f:
+                    citations = parse_lines(f.read())
+            except OSError as exc:
+                raise QueryError(f"refused: cannot read --file: {exc}") from None
+        else:
+            citations = parse_lines(sys.stdin.read())
+        out, ok = check(citations)
+    except QueryError as exc:
+        print(f"kb cite-check: {exc}", file=sys.stderr)
+        return 2
+    sys.stdout.write(out)
+    return 0 if ok else 1
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -131,19 +188,58 @@ def build_parser() -> argparse.ArgumentParser:
     b.add_argument("--doc", action="append", default=None, help=argparse.SUPPRESS)  # tests
     b.set_defaults(func=_cmd_build)
 
-    s = sub.add_parser(
-        "sql", help="read-only SQL over the zone databases (max 200 rows)",
-        description="One read-only SELECT over pub_model (public-fusion-model.db) and any other "
-                    "zone database present (pub_guides, int). End ORDER BY in an id for stable "
-                    "output. Rows over 200 are cut with a 'truncated' line.")
-    s.add_argument("query")
-    s.add_argument("--blocks", action="store_true", help="one 'column: value' block per row")
-    s.set_defaults(func=_cmd_sql)
+    se = sub.add_parser(
+        "search", help="prose search over every section (max 10 hits, snippets ≤ 300 chars)",
+        description="FTS5 search over the sections of every zone database. Default input: words "
+                    "and \"quoted phrases\", all required. At most 10 hits per call (--page N for "
+                    "more), each with section_id, zone, area, document, pages, heading and a "
+                    "snippet of at most 300 characters. Each database is ranked by bm25 then "
+                    "section_id; the databases' lists are interleaved by rank.")
+    se.add_argument("query")
+    se.add_argument("--fts", action="store_true",
+                    help="pass the query through as an FTS5 expression (NEAR, OR, prefix*)")
+    se.add_argument("--area", default=None, help="only sections of this area (AD-10)")
+    se.add_argument("--doc", default=None, help="only sections of this document (e.g. p2-fahdl)")
+    se.add_argument("--page", type=int, default=1, help="hits 10(N-1)+1 to 10N")
+    se.set_defaults(func=_cmd_search)
 
     sh = sub.add_parser("show", help="show a section with its document, part number and release")
     sh.add_argument("section_id")
     sh.add_argument("--page", type=int, default=1, help="part N of a long section (8,000 chars each)")
     sh.set_defaults(func=_cmd_show)
+
+    s = sub.add_parser(
+        "sql", help="read-only SQL over the zone databases (max 200 rows, 48,000 chars)",
+        description="One read-only SELECT over pub_model (public-fusion-model.db) and any other "
+                    "zone database present (pub_guides, int). End ORDER BY in an id for stable "
+                    "output. Limits: 200 rows; each cell 1,000 characters (longer cells end in "
+                    "'…[+N chars; read it with kb show]'); the whole output 48,000 characters. "
+                    "Output past a limit ends with a 'truncated' line.")
+    s.add_argument("query")
+    s.add_argument("--blocks", action="store_true", help="one 'column: value' block per row")
+    s.set_defaults(func=_cmd_sql)
+
+    pa = sub.add_parser(
+        "path", help="one shortest path between two nodes over edges (max 6 hops)",
+        description="One shortest path (at most 6 hops) between two nodes, walking edges in "
+                    "either direction; each hop gives src, dst, kind, stored direction, detail, "
+                    "section_id and zone. Nodes: a node id (fusion:table:PER_ALL_PEOPLE_F), a "
+                    "table name or TABLE.COLUMN. Exit 1 when there is no path within 6 hops.")
+    pa.add_argument("node_a")
+    pa.add_argument("node_b")
+    pa.set_defaults(func=_cmd_path)
+
+    c = sub.add_parser(
+        "cite-check", help="check citations: section exists and quote is in it (max 50)",
+        description="Checks citations (AD-6): kb cite-check <section_id> [quote], or one "
+                    "'section_id<TAB>quote' per line from --file F or stdin. Whitespace is "
+                    "collapsed and curly quotes folded before matching. At most 50 citations "
+                    "per call. One PASS/FAIL line per citation in input order; exit 1 if any "
+                    "fails.")
+    c.add_argument("section_id", nargs="?", default=None)
+    c.add_argument("quote", nargs="?", default=None)
+    c.add_argument("--file", default=None, help="citations, one 'section_id<TAB>quote' per line")
+    c.set_defaults(func=_cmd_cite_check)
     return p
 
 
