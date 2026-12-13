@@ -1,6 +1,7 @@
 """Single entry point: python3 -m kb <command>.
 
-Commands: build (P1, guides, all) and the read-only query side: search, show, sql, path,
+Commands: build (P1, guides, all), ai-queue and ai-collect (AI extraction, AD-8; no model is
+called by any command), and the read-only query side: search, show, sql, path,
 cite-check. Every query command opens the databases through kb.query.sql.connect() (read-only),
 has a fixed output limit and names the zone of every result (AD-7).
 
@@ -11,6 +12,10 @@ from __future__ import annotations
 
 import argparse
 import sys
+
+
+# = kb.build.ai_jobs.KINDS (tests check); kept here so query commands do not load build code.
+AI_KINDS = ("p3-attributes", "p6-mappings", "table-column", "glossary")
 
 
 def _print_failures(entry: dict, index: str) -> None:
@@ -50,7 +55,7 @@ def _build_guides(args, raw_dir) -> int:
 
     try:
         report = build_guides(raw_dir=raw_dir, index_dir=args.index_dir, work_dir=args.work_dir,
-                              docs=args.doc)
+                              docs=args.doc, extracted_dir=args.extracted_dir)
     except ValueError as exc:
         print(f"kb build: {exc}", file=sys.stderr)
         return 2
@@ -66,6 +71,12 @@ def _build_guides(args, raw_dir) -> int:
     if report["status"] != "ok":
         _print_failures(report, index)
         return 1
+    ai = report.get("ai_extraction")
+    if ai:
+        print("AI extraction: " + "; ".join(
+            f"{k} {c['jobs']} jobs (loaded {c['loaded']}, empty {c['empty']}, failed "
+            f"{c['failed']}, pending {c['pending']}; {c['rows']} rows)"
+            for k, c in ai["by_kind"].items()))
     print(f"wrote {report['database']} ({report['database_bytes']:,} bytes); AI queue "
           f"{report['ai_queue']:,} jobs in {report['ai_queue_file']}; "
           f"report: {index}/build-report.md")
@@ -171,6 +182,33 @@ def _cmd_cite_check(args) -> int:
     return 0 if ok else 1
 
 
+def _cmd_ai_queue(args) -> int:
+    from kb.build.ai_cli import AiError, ai_queue
+
+    try:
+        sys.stdout.write(ai_queue(job_ids=args.job, kind=args.kind, tier=args.tier,
+                                  list_ids=args.list, limit=args.limit))
+    except (AiError, ValueError) as exc:
+        print(f"kb ai-queue: {exc}", file=sys.stderr)
+        return 2
+    return 0
+
+
+def _cmd_ai_collect(args) -> int:
+    from pathlib import Path
+
+    from kb.build.ai_cli import AiError, ai_collect
+
+    try:
+        out, ok = ai_collect(files=[Path(f) for f in args.files] or None, tier=args.tier,
+                             date=args.date, preview=not args.no_preview)
+    except (AiError, ValueError, OSError) as exc:
+        print(f"kb ai-collect: {exc}", file=sys.stderr)
+        return 2
+    sys.stdout.write(out)
+    return 0 if ok else 1
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="kb", description="EBS2HCM knowledge bank")
     sub = p.add_subparsers(dest="command", required=True)
@@ -186,7 +224,35 @@ def build_parser() -> argparse.ArgumentParser:
     b.add_argument("--index-dir", default=None, help=argparse.SUPPRESS)  # tests: scratch output
     b.add_argument("--work-dir", default=None, help=argparse.SUPPRESS)   # tests: scratch queue
     b.add_argument("--doc", action="append", default=None, help=argparse.SUPPRESS)  # tests
+    b.add_argument("--extracted-dir", default=None, help=argparse.SUPPRESS)  # tests
     b.set_defaults(func=_cmd_build)
+
+    aq = sub.add_parser(
+        "ai-queue", help="pending AI extraction jobs (by kind and tier, ids, or one job's page)",
+        description="AI extraction jobs of knowledge/public/work/ai-queue.jsonl without merged "
+                    "output at their tier (AD-8). No option: counts by kind and tier. --list "
+                    "(or --kind/--tier): job ids. --job ID: the job with its instructions file, "
+                    "the sections holding its page, and the page's plain and layout text.")
+    aq.add_argument("--job", action="append", default=None, help="print this job (repeatable)")
+    aq.add_argument("--kind", default=None, choices=AI_KINDS)
+    aq.add_argument("--tier", default=None, choices=["haiku", "larger"])
+    aq.add_argument("--list", action="store_true", help="list pending job ids")
+    aq.add_argument("--limit", type=int, default=None, help="at most N job ids")
+    aq.set_defaults(func=_cmd_ai_queue)
+
+    ac = sub.add_parser(
+        "ai-collect", help="check chunk outputs and merge them into knowledge/public/extracted/",
+        description="Reads knowledge/public/work/ai-out/*.jsonl (or the files given), checks "
+                    "each line (pending job at --tier, fields of its kind), stamps tier, model "
+                    "id (kb/config/models.toml), page, position and date, merges into "
+                    "knowledge/public/extracted/<doc_id>/<kind>.jsonl and renames each chunk "
+                    "file to *.collected. Merged jobs are never overwritten. Prints a preview "
+                    "of the row checks the next build applies. Exit 1 if a line was rejected.")
+    ac.add_argument("files", nargs="*", default=[])
+    ac.add_argument("--tier", default="haiku", choices=["haiku", "larger"])
+    ac.add_argument("--date", default=None, help="extracted_on (default: today)")
+    ac.add_argument("--no-preview", action="store_true", help="skip the check preview")
+    ac.set_defaults(func=_cmd_ai_collect)
 
     se = sub.add_parser(
         "search", help="prose search over every section (max 10 hits, snippets ≤ 300 chars)",

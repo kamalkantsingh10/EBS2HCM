@@ -304,7 +304,7 @@ class TestQueueAndReport(BuiltDBTest):
         self.assertEqual(len(self.queue), self.report["ai_queue"])
         for j in self.queue:
             self.assertEqual(set(j), {"source", "doc_id", "file", "page", "kind", "section_id",
-                                      "why"})
+                                      "why", "job_id", "tier"})
 
     def test_database_size(self):
         self.assertLessEqual(DB.stat().st_size, 45_000_000)

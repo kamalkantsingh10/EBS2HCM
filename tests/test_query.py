@@ -372,7 +372,8 @@ class TestReadOnly(BuiltDBTest):
         code, out, err = kb_cli("--help")
         self.assertEqual(code, 0, err)
         cmds = re.search(r"\{([a-z,-]+)\}", out).group(1).split(",")
-        self.assertEqual(cmds, ["build", "search", "show", "sql", "path", "cite-check"])
+        self.assertEqual(cmds, ["build", "ai-queue", "ai-collect", "search", "show", "sql",
+                                "path", "cite-check"])
         for c in ("search", "path", "cite-check", "sql"):
             code, out, err = kb_cli(c, "--help")
             self.assertEqual(code, 0, err)

@@ -12,3 +12,6 @@ __pycache__/
 
 # Guides build: AI queue temp file (renamed into place after checks)
 knowledge/public/work/*.tmp
+
+# AI extraction chunk outputs: merged into knowledge/public/extracted/ by `kb ai-collect`
+knowledge/public/work/ai-out/

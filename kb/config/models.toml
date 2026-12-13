@@ -1,0 +1,16 @@
+# AI extraction tiers (AD-8). The build never calls a model: extraction runs in Claude Code
+# subagents from `kb ai-queue`, and `kb ai-collect --tier <tier>` stamps every collected row
+# with the tier and the exact model id below (a model id the subagent reports in a line is
+# kept as reported). Rows that fail the code checks at `haiku` are queued again at `larger`;
+# no row is retried more than once per tier.
+#
+# agent_model: the Claude Code Agent tool model name used to run the tier.
+# model_id:    the exact model id the subagents of that tier reported.
+
+[tiers.haiku]
+agent_model = "haiku"
+model_id = "claude-haiku-5-5"
+
+[tiers.larger]
+agent_model = "sonnet"
+model_id = "claude-sonnet-5-5"

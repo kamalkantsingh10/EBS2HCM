@@ -416,7 +416,7 @@ None.
 ## public-guides.db
 
 - Status: **ok**
-- Database: `knowledge/public/index/public-guides.db` (22,372,352 bytes, limit 45,000,000)
+- Database: `knowledge/public/index/public-guides.db` (27,856,896 bytes, limit 45,000,000)
 - AI queue: 273 jobs (section-split 264, section-start 9) in `knowledge/public/work/ai-queue.jsonl`
 
 ### Pages per PDF
@@ -445,6 +445,9 @@ Each physical page is counted once: queued (whole page sent to the AI queue), el
 | documents | 13 |
 | sections | 3,514 |
 | hdl_examples | 4,672 |
+| hdl_attributes | 15,013 |
+| stated_mappings | 19 |
+| glossary | 2,291 |
 
 ### Documents
 
@@ -468,6 +471,183 @@ Each physical page is counted once: queued (whole page sent to the AI queue), el
 
 None.
 
+### AI extraction
+
+| Kind | Jobs | Loaded | Empty | Failed | Pending | of which at larger tier | Rows loaded |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| p3-attributes | 425 | 378 | 3 | 44 | 0 | 0 | 2,737 |
+| p6-mappings | 21 | 2 | 17 | 2 | 0 | 0 | 9 |
+| table-column | 47 | 8 | 39 | 0 | 0 | 0 | 10 |
+| glossary | 12 | 12 | 0 | 0 | 0 | 0 | 60 |
+| **all** | **505** | **400** | **59** | **46** | **0** | **0** | **2,816** |
+
+A job is *loaded* when every row of its output passes the page and section checks, *empty* when the extractor found nothing to extract, *failed* when a row still fails at the larger tier (not retried), *pending* when it has no output yet or its haiku rows failed (queued again at the larger tier).
+
+#### Rows that failed the checks (139)
+
+| Job | Tier | Job status | Row | Key | Reason |
+|---|---|---|---:|---|---|
+| p3-fahbo:396:p3-attributes | larger | failed | 1 | SourceSystemId / SourceSystemOwner | attribute 'SourceSystemId / SourceSystemOwner' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-component |
+| p3-fahbo:397:p3-attributes | larger | failed | 3 | SourceSystemId / SourceSystemOwner | attribute 'SourceSystemId / SourceSystemOwner' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:397:p3-attributes | larger | failed | 4 | FLEX:ORA_HRY_PI_INBD_RECORDS_ INFO_EFF | attribute 'FLEX:ORA_HRY_PI_INBD_RECORDS_ INFO_EFF' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:398:p3-attributes | larger | failed | 5 | PaymentType(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO) | attribute 'PaymentType(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:398:p3-attributes | larger | failed | 6 | CheckNumber(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO) | attribute 'CheckNumber(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:398:p3-attributes | larger | failed | 7 | BankName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO) | attribute 'BankName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:398:p3-attributes | larger | failed | 8 | BranchName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO) | attribute 'BranchName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:398:p3-attributes | larger | failed | 9 | AccountName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO) | attribute 'AccountName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:398:p3-attributes | larger | failed | 10 | AccountNumber(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO) | attribute 'AccountNumber(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:398:p3-attributes | larger | failed | 11 | IBAN(ORA_HRY_PI_INBD_RECORDS_ INFO_EFF=ORA_HRY_PAYMENT_INFO) | attribute 'IBAN(ORA_HRY_PI_INBD_RECORDS_ INFO_EFF=ORA_HRY_PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:398:p3-attributes | larger | failed | 12 | Amount(ORA_HRY_PI_INBD_RECORDS_ INFO_EFF=ORA_HRY_PAYMENT_INFO) | attribute 'Amount(ORA_HRY_PI_INBD_RECORDS_ INFO_EFF=ORA_HRY_PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:398:p3-attributes | larger | failed | 13 | Currency(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO) | attribute 'Currency(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:399:p3-attributes | larger | failed | 1 | PaymentDate(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO) | attribute 'PaymentDate(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:399:p3-attributes | larger | failed | 2 | PayrollRunType(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO) | attribute 'PayrollRunType(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:399:p3-attributes | larger | failed | 3 | PayrollRunSequence(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO) | attribute 'PayrollRunSequence(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:399:p3-attributes | larger | failed | 4 | ElementClassification(ORA_HRY_ PI_INBD_RECORDS_INFO_EFF=ORA_ HRY_PAYROLL_INFO) | attribute 'ElementClassification(ORA_HRY_ PI_INBD_RECORDS_INFO_EFF=ORA_ HRY_PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:399:p3-attributes | larger | failed | 5 | ElementName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO) | attribute 'ElementName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:399:p3-attributes | larger | failed | 6 | CostCenter(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO) | attribute 'CostCenter(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:399:p3-attributes | larger | failed | 7 | CurrentAmount(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO) | attribute 'CurrentAmount(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:399:p3-attributes | larger | failed | 8 | QuarterToDateAmount(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO) | attribute 'QuarterToDateAmount(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:399:p3-attributes | larger | failed | 9 | YearToDateAmount(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO) | attribute 'YearToDateAmount(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:399:p3-attributes | larger | failed | 10 | Currency(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO) | attribute 'Currency(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:399:p3-attributes | larger | failed | 11 | GeneralLedgerCreditAccount(ORA_ HRY_PI_INBD_RECORDS_INFO_ EFF=ORA_HRY_PAYROLL_INFO) | attribute 'GeneralLedgerCreditAccount(ORA_ HRY_PI_INBD_RECORDS_INFO_ EFF=ORA_HRY_PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:399:p3-attributes | larger | failed | 12 | GeneralLedgerDebitAccount(ORA_ HRY_PI_INBD_RECORDS_INFO_ EFF=ORA_HRY_PAYROLL_INFO) | attribute 'GeneralLedgerDebitAccount(ORA_ HRY_PI_INBD_RECORDS_INFO_ EFF=ORA_HRY_PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:400:p3-attributes | larger | failed | 1 | NetPayment(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_THIRD_ PARTY_PAYSLIP) | attribute 'NetPayment(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_THIRD_ PARTY_PAYSLIP)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:400:p3-attributes | larger | failed | 3 | AbsenceName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO) | attribute 'AbsenceName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:400:p3-attributes | larger | failed | 4 | AbsenceBalance(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO) | attribute 'AbsenceBalance(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:400:p3-attributes | larger | failed | 5 | AbsenceUnit(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO) | attribute 'AbsenceUnit(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:400:p3-attributes | larger | failed | 6 | AbsenceUnitOfMeasure(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ LEAVE_INFO) | attribute 'AbsenceUnitOfMeasure(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ LEAVE_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:400:p3-attributes | larger | failed | 7 | AbsenceMessage(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO) | attribute 'AbsenceMessage(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:400:p3-attributes | larger | failed | 8 | MessageType(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO) | attribute 'MessageType(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:400:p3-attributes | larger | failed | 9 | MessageId(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO) | attribute 'MessageId(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:401:p3-attributes | larger | failed | 1 | MessageText(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO) | attribute 'MessageText(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:401:p3-attributes | larger | failed | 2 | OutboundFileName(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO) | attribute 'OutboundFileName(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:401:p3-attributes | larger | failed | 3 | OutboundFileReceivedDate(ORA_ HRY_PI_INBD_RECORDS_INFO_ EFF=ORA_HRY_MESSAGE_INFO) | attribute 'OutboundFileReceivedDate(ORA_ HRY_PI_INBD_RECORDS_INFO_ EFF=ORA_HRY_MESSAGE_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component |
+| p3-fahbo:420:p3-attributes | larger | failed | 5 | SourceSystemId | alt_user_keys not on page 420: 'CardSequence, ComponentSequence, DirInformationCategory, LegislativeDataGroupNam' |
+| p3-fahbo:424:p3-attributes | larger | failed | 4 | SourceId(SourceSystemId) | alt_user_keys not on page 424: 'CardSequence, ComponentSequence, LegislativeDataGroupName, DirCardDefinitionName' |
+| p3-fahbo:435:p3-attributes | larger | failed | 1 | oraHrxCaXxPmUnique(PER_ | attribute stops inside a table cell on page 435: 'oraHrxCaXxPmUnique(PER_' |
+| p3-fahbo:435:p3-attributes | larger | failed | 2 | oraHrxCaXxPmAcctNumber(PER_ | attribute stops inside a table cell on page 435: 'oraHrxCaXxPmAcctNumber(PER_' |
+| p3-fahbo:435:p3-attributes | larger | failed | 3 | oraHrxCaXxPmAcctName(PER_ | attribute stops inside a table cell on page 435: 'oraHrxCaXxPmAcctName(PER_' |
+| p3-fahbo:435:p3-attributes | larger | failed | 4 | oraHrxCaXxPmDefaultAcct(PER_ | attribute stops inside a table cell on page 435: 'oraHrxCaXxPmDefaultAcct(PER_' |
+| p3-fahbo:435:p3-attributes | larger | failed | 5 | oraHrxCaXxPmStartAnnPay(PER_ | attribute stops inside a table cell on page 435: 'oraHrxCaXxPmStartAnnPay(PER_' |
+| p3-fahbo:435:p3-attributes | larger | failed | 6 | oraHrxCaXxPmEndAnnPay(PER_ | attribute stops inside a table cell on page 435: 'oraHrxCaXxPmEndAnnPay(PER_' |
+| p3-fahbo:435:p3-attributes | larger | failed | 7 | oraHrxCaXxPmRate(PER_ORGANIZATION_ | attribute stops inside a table cell on page 435: 'oraHrxCaXxPmRate(PER_ORGANIZATION_' |
+| p3-fahbo:436:p3-attributes | larger | failed | 1 | oraCalcLaibPayroll(ORA_HRX_CA_PSU_ | attribute stops inside a table cell on page 436: 'oraCalcLaibPayroll(ORA_HRX_CA_PSU_' |
+| p3-fahbo:436:p3-attributes | larger | failed | 2 | oraHrxCaXxUnique(PER_ORGANIZATION_ | attribute stops inside a table cell on page 436: 'oraHrxCaXxUnique(PER_ORGANIZATION_' |
+| p3-fahbo:436:p3-attributes | larger | failed | 3 | oraHrxCaXxAcctNumber(PER_ | attribute stops inside a table cell on page 436: 'oraHrxCaXxAcctNumber(PER_' |
+| p3-fahbo:436:p3-attributes | larger | failed | 4 | OraHrxCaXxAcctName(PER_ | attribute stops inside a table cell on page 436: 'OraHrxCaXxAcctName(PER_' |
+| p3-fahbo:436:p3-attributes | larger | failed | 5 | OraHrxCaXxDefault(PER_ORGANIZATION_ | attribute stops inside a table cell on page 436: 'OraHrxCaXxDefault(PER_ORGANIZATION_' |
+| p3-fahbo:436:p3-attributes | larger | failed | 6 | oraHrxCaXxClUnit(PER_ | attribute stops inside a table cell on page 436: 'oraHrxCaXxClUnit(PER_' |
+| p3-fahbo:436:p3-attributes | larger | failed | 7 | oraHrxCaXxClUnitDesc(PER_ | attribute stops inside a table cell on page 436: 'oraHrxCaXxClUnitDesc(PER_' |
+| p3-fahbo:436:p3-attributes | larger | failed | 8 | oraHrxCaXxRate(PER_ORGANIZATION_ | attribute stops inside a table cell on page 436: 'oraHrxCaXxRate(PER_ORGANIZATION_' |
+| p3-fahbo:437:p3-attributes | larger | failed | 1 | oraHrxCaXxDefaultRate(PER_ | attribute stops inside a table cell on page 437: 'oraHrxCaXxDefaultRate(PER_' |
+| p3-fahbo:445:p3-attributes | larger | failed | 8 | oraHrxCaWcLocUniqueSeg(PER_ | attribute stops inside a table cell on page 445: 'oraHrxCaWcLocUniqueSeg(PER_' |
+| p3-fahbo:445:p3-attributes | larger | failed | 9 | oraHrxCaWcLocPsu(PER_LOCATION_LEG_ | attribute stops inside a table cell on page 445: 'oraHrxCaWcLocPsu(PER_LOCATION_LEG_' |
+| p3-fahbo:445:p3-attributes | larger | failed | 10 | oraHrxCaWcLocClUnit(PER_LOCATION_ | attribute stops inside a table cell on page 445: 'oraHrxCaWcLocClUnit(PER_LOCATION_' |
+| p3-fahbo:447:p3-attributes | larger | failed | 7 | FLEX:PER_ORGANIZATION_ INFORMATION_EFF | attribute 'FLEX:PER_ORGANIZATION_ INFORMATION_EFF' not in the text of section p3-fahbo#guidelines-for-loading-canadian-workers-compensation-overrides-at-the-department-level |
+| p3-fahbo:447:p3-attributes | larger | failed | 9 | oraHrxCaWcDeptUniqueSeg(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT) | attribute 'oraHrxCaWcDeptUniqueSeg(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-workers-compensation-overrides-at-the-department-level |
+| p3-fahbo:447:p3-attributes | larger | failed | 10 | oraHrxCaWcDeptPsu(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT) | attribute 'oraHrxCaWcDeptPsu(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-workers-compensation-overrides-at-the-department-level |
+| p3-fahbo:447:p3-attributes | larger | failed | 11 | oraHrxCaWcDeptProv(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT) | attribute 'oraHrxCaWcDeptProv(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-workers-compensation-overrides-at-the-department-level |
+| p3-fahbo:447:p3-attributes | larger | failed | 12 | oraHrxCaWcDeptClUnit(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT) | attribute 'oraHrxCaWcDeptClUnit(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-workers-compensation-overrides-at-the-department-level |
+| p3-fahbo:450:p3-attributes | larger | failed | 3 | FLEX:PER_ORGANIZATION_ INFORMATION_EFF | attribute 'FLEX:PER_ORGANIZATION_ INFORMATION_EFF' not in the text of section p3-fahbo#guidelines-for-loading-canadian-provincial-medical-account-overrides-at-the-department-level |
+| p3-fahbo:450:p3-attributes | larger | failed | 5 | oraHrxCaPmDeptUniqueSeg(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT) | attribute 'oraHrxCaPmDeptUniqueSeg(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-provincial-medical-account-overrides-at-the-department-level |
+| p3-fahbo:450:p3-attributes | larger | failed | 6 | oraHrxCaPmDeptPsu(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT) | attribute 'oraHrxCaPmDeptPsu(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-provincial-medical-account-overrides-at-the-department-level |
+| p3-fahbo:450:p3-attributes | larger | failed | 7 | oraHrxCaPmDeptProv(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT) | attribute 'oraHrxCaPmDeptProv(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-provincial-medical-account-overrides-at-the-department-level |
+| p3-fahbo:450:p3-attributes | larger | failed | 8 | oraHrxCaPmDeptAccount(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT) | attribute 'oraHrxCaPmDeptAccount(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-provincial-medical-account-overrides-at-the-department-level |
+| p3-fahbo:453:p3-attributes | larger | failed | 1 | SourceSystemId | description starts inside a table cell on page 453: 'calculation card supply the source key attributes. You can also identify calcula' |
+| p3-fahbo:458:p3-attributes | larger | failed | 1 | oraHrxCaRoeReasonCode(Deduction Developer DF=ORA_HRX_CA_ROE_REASON) | attribute 'oraHrxCaRoeReasonCode(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:458:p3-attributes | larger | failed | 2 | expectedRecallCode(Deduction Developer DF=ORA_HRX_CA_ROE_REASON) | attribute 'expectedRecallCode(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:458:p3-attributes | larger | failed | 3 | expectedRecallDate(Deduction Developer DF=ORA_HRX_CA_ROE_REASON) | attribute 'expectedRecallDate(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:458:p3-attributes | larger | failed | 4 | overrideFirstDayWorked(Deduction Developer DF=ORA_HRX_CA_ROE_REASON) | attribute 'overrideFirstDayWorked(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:458:p3-attributes | larger | failed | 5 | overrideTerminationDate(Deduction Developer DF=ORA_HRX_CA_ROE_REASON) | attribute 'overrideTerminationDate(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:458:p3-attributes | larger | failed | 6 | payType(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES) | attribute 'payType(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:458:p3-attributes | larger | failed | 7 | payCode(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES) | attribute 'payCode(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:458:p3-attributes | larger | failed | 8 | startDate(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES) | attribute 'startDate(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:458:p3-attributes | larger | failed | 9 | endDate(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES) | attribute 'endDate(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:458:p3-attributes | larger | failed | 10 | amount(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES) | attribute 'amount(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:458:p3-attributes | larger | failed | 11 | otherMoniesAmountType(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES) | attribute 'otherMoniesAmountType(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:459:p3-attributes | larger | failed | 1 | payCode(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS) | attribute 'payCode(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:459:p3-attributes | larger | failed | 2 | startDate(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS) | attribute 'startDate(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:459:p3-attributes | larger | failed | 3 | endDate(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS) | attribute 'endDate(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:459:p3-attributes | larger | failed | 4 | amount(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS) | attribute 'amount(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:459:p3-attributes | larger | failed | 5 | period(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS) | attribute 'period(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:459:p3-attributes | larger | failed | 6 | payDate(Deduction Developer DF=ORA_HRX_ CA_ROE_STATUTORY_HOLIDAY_PAY) | attribute 'payDate(Deduction Developer DF=ORA_HRX_ CA_ROE_STATUTORY_HOLIDAY_PAY)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:459:p3-attributes | larger | failed | 7 | amount(Deduction Developer DF=ORA_HRX_ CA_ROE_STATUTORY_HOLIDAY_PAY) | attribute 'amount(Deduction Developer DF=ORA_HRX_ CA_ROE_STATUTORY_HOLIDAY_PAY)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:459:p3-attributes | larger | failed | 8 | payType(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY) | attribute 'payType(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:459:p3-attributes | larger | failed | 9 | payCode(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY) | attribute 'payCode(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:459:p3-attributes | larger | failed | 10 | startDate(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY) | attribute 'startDate(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:459:p3-attributes | larger | failed | 11 | endDate(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY) | attribute 'endDate(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:460:p3-attributes | larger | failed | 1 | amount(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY) | attribute 'amount(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:460:p3-attributes | larger | failed | 2 | comments(Deduction Developer DF=ORA_HRX_CA_ROE_ COMMENTS) | attribute 'comments(Deduction Developer DF=ORA_HRX_CA_ROE_ COMMENTS)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:460:p3-attributes | larger | failed | 3 | parityCommitteeName(Deduction Developer DF=ORA_HRX_CA_LABOUR_STANDARDS) | attribute 'parityCommitteeName(Deduction Developer DF=ORA_HRX_CA_LABOUR_STANDARDS)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:460:p3-attributes | larger | failed | 4 | RL-2RPPorDPSPSinglePaymentDate(Deduction Developer DF=ORA_HRX_CA_EOY_DATA) | attribute 'RL-2RPPorDPSPSinglePaymentDate(Deduction Developer DF=ORA_HRX_CA_EOY_DATA)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:460:p3-attributes | larger | failed | 5 | rl2IncomeType(Deduction Developer DF=ORA_ HRX_CA_EOY_DATA) | attribute 'rl2IncomeType(Deduction Developer DF=ORA_ HRX_CA_EOY_DATA)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:460:p3-attributes | larger | failed | 6 | rl2PlanType(Deduction Developer DF=ORA_ HRX_CA_EOY_DATA) | attribute 'rl2PlanType(Deduction Developer DF=ORA_ HRX_CA_EOY_DATA)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards |
+| p3-fahbo:557:p3-attributes | larger | failed | 10 | multipleEmployers(Deduction Developer DF=HRX_CA_WTH_PROVINCE_PAYROLL_TAX) | attribute 'multipleEmployers(Deduction Developer DF=HRX_CA_WTH_PROVINCE_PAYROLL_TAX)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-payroll-tax-card-components |
+| p3-fahbo:663:p3-attributes | larger | failed | 1 | SourceSystemId | description starts inside a table cell on page 663: 'the source key attributes. You can also identify' |
+| p3-fahbo:663:p3-attributes | larger | failed | 3 | DirCardId(SourceSystemId) | description starts inside a table cell on page 663: 'key type used to identify the calculation card. When using source keys, supply t' |
+| p3-fahbo:664:p3-attributes | larger | failed | 4 | SourceId(SourceSystemId) | description starts inside a table cell on page 664: 'the value supplied for the card component’s SourceSystemId attribute. Otherwise,' |
+| p3-fahbo:668:p3-attributes | larger | failed | 6 | SourceSystemId | alt_user_keys not on page 668: 'CardSequence, ComponentSequence, PayrollRelationshipNumber, DirCardDefinitionNam' |
+| p3-fahbo:668:p3-attributes | larger | failed | 8 | SourceId(SourceSystemId) | alt_user_keys not on page 668: 'CardSequence, ComponentSequence, PayrollRelationshipNumber, DirCardDefinitionNam' |
+| p3-fahbo:669:p3-attributes | larger | failed | 7 | ValueDefnIdSourceSystemId) | description not on page 669: 'Identify the parent Calculation Value Definition record using the same key type ' |
+| p3-fahbo:673:p3-attributes | larger | failed | 1 | SourceSystemId | alt_user_keys not on page 673: 'CardSequence, DirCardDefinitionName, LegislativeDataGroupName And PayrollStatuto' |
+| p3-fahbo:674:p3-attributes | larger | failed | 3 | DirCardId(SourceSystemId) | alt_user_keys not on page 674: 'CardSequence, DirCardDefinitionName, LegislativeDataGroupName And PayrollStatuto' |
+| p3-fahbo:675:p3-attributes | larger | failed | 1 | SourceSystemId | alt_user_keys not on page 675: 'CardSequence, ComponentSequence, DirInformationCategory, LegislativeDataGroupNam' |
+| p3-fahbo:675:p3-attributes | larger | failed | 4 | DirCardCompId(SourceSystemId) | alt_user_keys not on page 675: 'CardSequence, ComponentSequence, DirCardDefinitionName, LegislativeDataGroupName' |
+| p3-fahbo:676:p3-attributes | larger | failed | 1 | SourceSystemId | alt_user_keys not on page 676: 'CardSequence, ComponentSequence, DirCardDefinitionName, LegislativeDataGroupName' |
+| p3-fahbo:676:p3-attributes | larger | failed | 4 | SourceId(SourceSystemId) | alt_user_keys not on page 676: 'CardSequence, ComponentSequence, LegislativeDataGroupName, DirCardDefinitionName' |
+| p3-fahbo:677:p3-attributes | larger | failed | 1 | SourceSystemId | alt_user_keys not on page 677: 'CardSequence, ComponentSequence, DirCardDefinitionName, LegislativeDataGroupName' |
+| p3-fahbo:677:p3-attributes | larger | failed | 4 | ValueDefnIdSourceSystemId) | alt_user_keys not on page 677: 'CardSequence, ComponentSequence, DirCardDefinitionName, LegislativeDataGroupName' |
+| p3-fahbo:708:p3-attributes | larger | failed | 1 | ParentDirCardCompId(Source SystemId) | description not on page 708: 'The parent Employee State Earnings Distribution card component. When using sourc' |
+| p3-fahbo:711:p3-attributes | larger | failed | 1 | ParentDirCardCompId(Source SystemId) | description not on page 711: 'The parent Employee County Earnings Distribution card component. When using sour' |
+| p3-fahbo:779:p3-attributes | larger | failed | 1 | AssignmentNumber, or PayrollRelationshipNumber | attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states |
+| p3-fahbo:779:p3-attributes | larger | failed | 5 | AssignmentNumber, or PayrollRelationshipNumber | attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states |
+| p3-fahbo:780:p3-attributes | larger | failed | 1 | AssignmentNumber, or PayrollRelationshipNumber | attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states |
+| p3-fahbo:781:p3-attributes | larger | failed | 1 | AssignmentNumber, or PayrollRelationshipNumber | attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states |
+| p3-fahbo:781:p3-attributes | larger | failed | 6 | AssignmentNumber, or PayrollRelationshipNumber | attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states |
+| p3-fahbo:782:p3-attributes | larger | failed | 1 | AssignmentNumber, or PayrollRelationshipNumber | attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states |
+| p3-fahbo:783:p3-attributes | larger | failed | 1 | AssignmentNumber, or PayrollRelationshipNumber | attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states |
+| p3-fahbo:783:p3-attributes | larger | failed | 7 | AssignmentNumber, or PayrollRelationshipNumber | attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states |
+| p3-fahbo:784:p3-attributes | larger | failed | 2 | AssignmentNumber, or PayrollRelationshipNumber | attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states |
+| p3-fahbo:784:p3-attributes | larger | failed | 10 | AssignmentNumber, or PayrollRelationshipNumber | attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states |
+| p3-fahbo:784:p3-attributes | larger | failed | 16 | AssignmentNumber, or PayrollRelationshipNumber | attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states |
+| p3-fahbo:888:p3-attributes | larger | failed | 1 | Name | description not on page 888: 'The name of the occurrence of this document for the employee. You could use a co' |
+| p3-fahbo:949:p3-attributes | larger | failed | 5 | ParentDirCardCompId (SourceSystemId) | attribute 'ParentDirCardCompId (SourceSystemId)' not in the text of section p3-fahbo#guidelines-for-loading-court-orders-for-kuwait |
+| p3-fahbo:976:p3-attributes | larger | failed | 5 | ParentDirCardCompId (SourceSystemId) | attribute not on page 976: 'ParentDirCardCompId (SourceSystemId)' |
+| p3-fahbo:1060:p3-attributes | larger | failed | 4 | ParentDirCardCompId (SourceSystemId) | attribute not on page 1060: 'ParentDirCardCompId (SourceSystemId)' |
+| p3-fahbo:1061:p3-attributes | larger | failed | 1 | SourceSystemId | alt_user_keys not on page 1061: 'CardSequence, ComponentSequence, DirInformationCategory, LegislativeDataGroupNam' |
+| p3-fahbo:1061:p3-attributes | larger | failed | 4 | DirCardCompId(SourceSystemId) | alt_user_keys not on page 1061: 'CardSequence, ComponentSequence, AssignmentNumber, DirCardDefinitionName, Legisl' |
+| p3-fahbo:1143:p3-attributes | larger | failed | 2 | NumberOfActivitiesToComplete | value not on page 1143: '-1: All section activities are required 0 through n: The number of required acti' |
+| p3-fahbo:1143:p3-attributes | larger | failed | 3 | SequenceRuleType | value not on page 1143: 'ORA_SECTION_ANYTIME: Learner can access the section at any time. ORA_SECTION_PRE' |
+| p3-fahbo:1143:p3-attributes | larger | failed | 4 | SequenceRuleSectionNumber | value not on page 1143: 'The number of a section that exists in the parent offering.' |
+| p3-fahbo:1144:p3-attributes | larger | failed | 2 | SequenceRuleType | value not on page 1144: 'ORA_ACTIVITY_ANYTIME: Learners can access the activity at any time. ORA_ACTIVITY' |
+| p3-fahbo:1159:p3-attributes | larger | failed | 1 | NumberOfActivitiesToComplete | value not on page 1159: '-1: All section activities are required 0 through n: The number of required acti' |
+| p3-fahbo:1159:p3-attributes | larger | failed | 2 | SequenceRuleType | value not on page 1159: 'ORA_SECTION_ANYTIME: Learner can access the section at any time. ORA_SECTION_PRE' |
+| p3-fahbo:1159:p3-attributes | larger | failed | 5 | SequenceRuleType | value not on page 1159: 'ORA_ACTIVITY_ANYTIME: Learners can access the activity at any time. ORA_ACTIVITY' |
+| p6-e20378:72:p6-mappings | larger | failed | 3 | Map key flexfield segments for job, position, grade, and competency flexfields | name 'Map key flexfield segments for job, position, grade, and competency flexfields' not in the text of section p6-e20378#mapping-oracle-e-business-suite-hrms-data-for-hcm-coexistence-explained |
+| p6-e20378:73:p6-mappings | larger | failed | 1 | Map qualification type category to content type (for Oracle Fusion Talent Management) | name 'Map qualification type category to content type (for Oracle Fusion Talent Management)' not in the text of section p6-e20378#mapping-oracle-e-business-suite-hrms-data-for-hcm-coexistence-explained |
+| p6-e20378:73:p6-mappings | larger | failed | 2 | Map elements (for Oracle Fusion Workforce Compensation) | name 'Map elements (for Oracle Fusion Workforce Compensation)' not in the text of section p6-e20378#mapping-oracle-e-business-suite-hrms-data-for-hcm-coexistence-explained |
+
+#### P3 objects (405; with attributes loaded: 405)
+
+Objects named in a P3 METADATA, MERGE or DELETE line or an attribute table. Attribute-table rows whose page names no object: 2,069.
+
+Every P3 object has attributes loaded.
+
+Not printed in any downloaded guide (nothing inferred): Worker PersonAddress, Worker PersonEmail.
+
+#### Read by code
+
+| Doc id | METADATA attribute names | Names not in section text | Glossary terms | Glossary pages queued |
+|---|---:|---:|---:|---|
+| p3-fahbo | 12,276 | 0 | 0 | — |
+| p5-e59055 | 0 | 0 | 352 | 914, 915 |
+| p5-e59057 | 0 | 0 | 352 | 450, 451 |
+| p5-e59058 | 0 | 0 | 352 | 374, 375 |
+| p5-e59059 | 0 | 0 | 352 | 696, 697 |
+| p5-e59060 | 0 | 0 | 352 | 216, 217 |
+| p5-e59062 | 0 | 0 | 352 | 436, 437 |
+| p6-e20378 | 0 | 0 | 119 | — |
+
 ### Notes
 
 - p5-e59061: every page queued (section-split): 4 bookmarks for 264 pages: split by window heading
@@ -475,12 +655,14 @@ None.
 ### Checks
 
 - PASS — integrity_check: ok
-- PASS — method/zone on fact rows: 0 row(s) not parsed/public
+- PASS — method/zone on fact rows: 0 row(s) not parsed/ai-parsed/public
 - PASS — every fact row cites a section: 0 row(s) with an unknown section_id
 - PASS — node ids unique: 0 duplicate node id(s)
 - PASS — stored edges join nodes: 0 edge(s) with a missing end
 - PASS — every section has text: 0 section(s) without text
 - PASS — area on every section and fact row: no NULL area
-- PASS — size: 22,372,352 bytes (limit 45,000,000)
+- PASS — page on every row, model on every ai-parsed row (INV-3b): 0 row(s) without
+- PASS — size: 27,856,896 bytes (limit 45,000,000)
 - PASS — every page accounted for: 6,582 of 6,582 pages in 13 PDF(s)
 - PASS — no failed PDFs: 0 failure(s)
+- PASS — extracted AI files readable: 3,480 line(s) in knowledge/public/extracted

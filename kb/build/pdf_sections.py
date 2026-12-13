@@ -107,7 +107,24 @@ def read_outline(path: Path) -> list[Bookmark]:
 
 def read_layout_pages(path: Path, expected: int) -> list[str]:
     """Physical pages of `pdftotext -layout`, 1-based index i -> pages[i - 1]."""
-    out = _run(["pdftotext", "-layout", "-enc", "UTF-8", str(path), "-"])
+    return _read_pages(path, expected, ["-layout"])
+
+
+def read_plain_pages(path: Path, expected: int) -> list[str]:
+    """Physical pages of plain-mode `pdftotext` (reading order: a table cell's wrapped text
+    stays contiguous, where layout mode interleaves the columns)."""
+    return _read_pages(path, expected, [])
+
+
+def read_page(path: Path, page: int, layout: bool = False) -> str:
+    """One physical page of `pdftotext` (plain or layout mode)."""
+    args = ["pdftotext"] + (["-layout"] if layout else []) + \
+        ["-enc", "UTF-8", "-f", str(page), "-l", str(page), str(path), "-"]
+    return _run(args).split("\f")[0]
+
+
+def _read_pages(path: Path, expected: int, mode: list[str]) -> list[str]:
+    out = _run(["pdftotext", *mode, "-enc", "UTF-8", str(path), "-"])
     pages = out.split("\f")
     if pages and pages[-1].strip() == "":
         pages = pages[:-1]
@@ -217,6 +234,7 @@ class Section:
     chapter: str
     level: int
     found: bool  # heading line found on its page
+    line_pages: list[int] = field(default_factory=list)  # physical page of each text line
 
 
 @dataclass
@@ -230,6 +248,9 @@ class DocResult:
     pages_queued: set[int] = field(default_factory=set)
     total_pages: int = 0
     notes: list[str] = field(default_factory=list)
+    hdl_pages: dict[tuple[str, int], int] = field(default_factory=dict)  # (anchor, pos) -> page
+    pages: list[PageText] = field(default_factory=list)  # stripped layout pages
+    layout: list[str] = field(default_factory=list)  # raw layout pages (AI row checks)
 
 
 _CHAPNO = re.compile(r"^(?:\d{1,2}|[A-Z])\s+")
@@ -312,6 +333,7 @@ def cut_sections(marks: list[Bookmark], pages: list[PageText], *, root_title: st
         a = cuts[k]
         b = cuts[k + 1] if k + 1 < len(marks) else (n + 1, 0)
         text_lines: list[str] = []
+        line_pages: list[int] = []
         contributed: list[int] = []
         p, i = a
         while (p, i) < b and p <= n:
@@ -322,24 +344,30 @@ def cut_sections(marks: list[Bookmark], pages: list[PageText], *, root_title: st
                 contributed.append(p)
                 if text_lines and text_lines[-1]:
                     text_lines.append("")
+                    line_pages.append(p)
                 text_lines.extend(chunk)
+                line_pages.extend([p] * len(chunk))
             p, i = p + 1, 0
         while text_lines and not text_lines[-1]:
             text_lines.pop()
+            line_pages.pop()
         while text_lines and not text_lines[0]:
             text_lines.pop(0)
+            line_pages.pop(0)
         text = "\n".join(text_lines)
         if not text.strip():
             if not bm.title:  # untitled and empty: no section (never store text not on the page)
                 continue
             text = bm.title
+            line_pages = [a[0] if a[0] <= n else n]
         kept.append(bm)
         res.pages_in_sections.update(contributed)
         res.sections.append(Section(
             anchor="", title=bm.title, heading_path=" > ".join(bm.path),
             page_from=a[0] if a[0] <= n else n,
             page_to=max(contributed) if contributed else min(a[0], n),
-            text=text, chapter=bm.chapter, level=bm.level, found=found[k]))
+            text=text, chapter=bm.chapter, level=bm.level, found=found[k],
+            line_pages=line_pages))
     # anchors: slug of the title, -2, -3 … in document order (AD-4)
     seen: dict[str, int] = {}
     for s in res.sections:
@@ -517,8 +545,13 @@ def hdl_lines(text: str) -> list[tuple[str | None, str, str]]:
     METADATA line, or while a METADATA line ends with '|'. Pieces are joined with nothing
     after a '|', else with one space (the PDF wraps at '|' or at a space).
     """
+    return [(obj, kind, line) for _i, obj, kind, line in hdl_lines_at(text)]
+
+
+def hdl_lines_at(text: str) -> list[tuple[int, str | None, str, str]]:
+    """hdl_lines with the index of each logical line's first physical line in the text."""
     lines = [l.strip() for l in text.split("\n")]
-    out: list[tuple[str | None, str, str]] = []
+    out: list[tuple[int, str | None, str, str]] = []
     meta_pipes: dict[str, int] = {}
     i = 0
     while i < len(lines):
@@ -559,7 +592,7 @@ def hdl_lines(text: str) -> list[tuple[str | None, str, str]]:
                 j = k + 1
             if kind == "METADATA":
                 meta_pipes[obj] = cur.count("|")
-        out.append((obj, kind, cur))
+        out.append((i, obj, kind, cur))
         i = j
     return out
 
@@ -599,6 +632,8 @@ def process_pdf(path: Path, *, family: str, book_head: str, root_title: str,
         if marks[0].level != 0 or sum(1 for m in marks if m.level == 0) != 1:
             raise PdfError("outline does not have exactly one root bookmark")
     res = cut_sections(marks, pages, root_title=root_title)
+    res.pages = pages
+    res.layout = raw_pages
     res.notes.extend(notes)
     for no, info in sorted(mismatched.items()):
         if "pages" not in info:
@@ -610,6 +645,7 @@ def process_pdf(path: Path, *, family: str, book_head: str, root_title: str,
     # HDL is Fusion's loader: only the Fusion guides print HDL examples (the EBS books'
     # SQL*Plus `SET` lines are not HDL)
     for s in (res.sections if family == "fusion" else []):
-        for pos, (obj, kind, line) in enumerate(hdl_lines(s.text), 1):
+        for pos, (i, obj, kind, line) in enumerate(hdl_lines_at(s.text), 1):
             res.hdl.append((s.anchor, pos, obj, kind, line))
+            res.hdl_pages[(s.anchor, pos)] = s.line_pages[i]
     return res

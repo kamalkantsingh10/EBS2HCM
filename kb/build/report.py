@@ -156,6 +156,8 @@ def _render_guides(r: dict) -> list[str]:
                    f"| {s['release']} |")
     out.append("")
     out.extend(_render_failures([f for s in r["sources"] for f in s["failures"]]))
+    if r.get("ai_extraction"):
+        out.extend(_render_ai(r["ai_extraction"]))
     notes = [(s["doc_id"], n) for s in r["sources"] for n in s.get("notes", [])]
     if notes:
         out.append("### Notes")
@@ -164,6 +166,79 @@ def _render_guides(r: dict) -> list[str]:
             out.append(f"- {d}: {n}")
         out.append("")
     out.extend(_render_checks(r))
+    return out
+
+
+def _render_ai(a: dict) -> list[str]:
+    """AI extraction (AD-8, CAP-7): every job's outcome, failed rows, P3 objects."""
+    out = ["### AI extraction", ""]
+    out.append("| Kind | Jobs | Loaded | Empty | Failed | Pending | of which at larger tier "
+               "| Rows loaded |")
+    out.append("|---|---:|---:|---:|---:|---:|---:|---:|")
+    tot = {k: 0 for k in ("jobs", "loaded", "empty", "failed", "pending", "pending_larger",
+                          "rows")}
+    for kind, c in a["by_kind"].items():
+        for k in tot:
+            tot[k] += c[k]
+        out.append(f"| {kind} | {c['jobs']:,} | {c['loaded']:,} | {c['empty']:,} "
+                   f"| {c['failed']:,} | {c['pending']:,} | {c['pending_larger']:,} "
+                   f"| {c['rows']:,} |")
+    out.append(f"| **all** | **{tot['jobs']:,}** | **{tot['loaded']:,}** | **{tot['empty']:,}** "
+               f"| **{tot['failed']:,}** | **{tot['pending']:,}** | **{tot['pending_larger']:,}** "
+               f"| **{tot['rows']:,}** |")
+    out.append("")
+    out.append("A job is *loaded* when every row of its output passes the page and section "
+               "checks, *empty* when the extractor found nothing to extract, *failed* when a "
+               "row still fails at the larger tier (not retried), *pending* when it has no "
+               "output yet or its haiku rows failed (queued again at the larger tier).")
+    out.append("")
+    if a.get("stale_lines"):
+        out.append(f"Extracted lines whose job no longer exists (not loaded): "
+                   f"{a['stale_lines']:,} in {len(a['stale_jobs'])} job(s): "
+                   + ", ".join(a["stale_jobs"][:20]))
+        out.append("")
+    fr = a.get("failed_rows", [])
+    out.append(f"#### Rows that failed the checks ({len(fr)})")
+    out.append("")
+    if fr:
+        out.append("| Job | Tier | Job status | Row | Key | Reason |")
+        out.append("|---|---|---|---:|---|---|")
+        for f in fr:
+            out.append(f"| {f['job_id']} | {f['tier']} | {f['job_status']} | {f['position']} "
+                       f"| {_md_cell(f['key'])} | {_md_cell(f['reason'])} |")
+    else:
+        out.append("None.")
+    out.append("")
+    out.append(f"#### P3 objects ({a['p3_objects']:,}; with attributes loaded: "
+               f"{a['p3_objects_with_attributes']:,})")
+    out.append("")
+    out.append("Objects named in a P3 METADATA, MERGE or DELETE line or an attribute table. "
+               f"Attribute-table rows whose page names no object: {a['ai_rows_without_object']:,}.")
+    out.append("")
+    if a["p3_objects_without_attributes"]:
+        out.append("| Object | Why no attribute is loaded |")
+        out.append("|---|---|")
+        for o in a["p3_objects_without_attributes"]:
+            out.append(f"| {o['object']} | {_md_cell(o['reason'])} |")
+    else:
+        out.append("Every P3 object has attributes loaded.")
+    out.append("")
+    if a.get("not_printed"):
+        out.append("Not printed in any downloaded guide (nothing inferred): "
+                   + ", ".join(f"{n['parent']} {n['object']}" for n in a["not_printed"]) + ".")
+        out.append("")
+    out.append("#### Read by code")
+    out.append("")
+    out.append("| Doc id | METADATA attribute names | Names not in section text | Glossary terms "
+               "| Glossary pages queued |")
+    out.append("|---|---:|---:|---:|---|")
+    for doc, c in a["code_facts"].items():
+        if not (c["metadata_attributes"] or c["glossary_terms"] or c["glossary_misfit_pages"]):
+            continue
+        out.append(f"| {doc} | {c['metadata_attributes']:,} "
+                   f"| {c['metadata_names_not_in_section']:,} | {c['glossary_terms']:,} "
+                   f"| {', '.join(map(str, c['glossary_misfit_pages'])) or '—'} |")
+    out.append("")
     return out
 
 

@@ -14,7 +14,10 @@ import sqlite3
 import tomllib
 from pathlib import Path
 
-from kb.paths import AREAS, REPO, SCHEMA, PUBLIC_INDEX, PUBLIC_RAW, PUBLIC_WORK
+from kb.paths import AREAS, REPO, SCHEMA, PUBLIC_EXTRACTED, PUBLIC_INDEX, PUBLIC_RAW, PUBLIC_WORK
+from kb.build import ai_jobs
+from kb.build import ai_load
+from kb.build import code_facts
 from kb.build import p1_tables_views as p1
 from kb.build import pdf_sections as pdfs
 from kb.build.guides import GUIDES, SECTION_SPLIT
@@ -26,9 +29,14 @@ COUNTED = ("documents", "sections", "nodes", "edges", "fusion_tables", "fusion_c
            "fusion_keys", "fusion_indexes", "fusion_view_sql")
 FACT_TABLES = ("fusion_tables", "fusion_columns", "fusion_keys", "fusion_indexes", "fusion_view_sql")
 GUIDES_DB_NAME = "public-guides.db"
-GUIDES_COUNTED = ("documents", "sections", "hdl_examples")
-GUIDES_FACT_TABLES = ("hdl_examples",)
+GUIDES_COUNTED = ("documents", "sections", "hdl_examples", "hdl_attributes", "stated_mappings",
+                  "glossary")
+GUIDES_FACT_TABLES = ("hdl_examples", "hdl_attributes", "stated_mappings", "glossary")
+GUIDES_MODEL_TABLES = ("hdl_attributes", "stated_mappings", "glossary")  # carry page, model
 QUEUE_NAME = "ai-queue.jsonl"
+# Worker child objects no downloaded guide prints attributes for (Kamal, 2026-12-13: the rule
+# stands, nothing inferred); the report lists each while no row names it.
+NOT_PRINTED = (("Worker", "PersonAddress"), ("Worker", "PersonEmail"))
 
 
 def _rel(path: Path) -> str:
@@ -60,17 +68,19 @@ def load_areas(path: Path | None = None) -> dict:
     return cfg
 
 
-def run_checks(con: sqlite3.Connection, fact_tables: tuple[str, ...]) -> list[dict]:
+def run_checks(con: sqlite3.Connection, fact_tables: tuple[str, ...],
+               methods: tuple[str, ...] = ("parsed",)) -> list[dict]:
     """Database checks run before the rename (AD-2), over the given fact tables."""
     checks = []
     integrity = con.execute("PRAGMA integrity_check").fetchone()[0]
     checks.append({"name": "integrity_check", "ok": integrity == "ok", "detail": integrity})
     union = " UNION ALL ".join(f"SELECT section_id, method, zone FROM {t}" for t in fact_tables)
+    marks = ",".join("?" * len(methods))
     bad_meta = con.execute(
-        f"SELECT count(*) FROM ({union}) WHERE method <> 'parsed' OR zone <> 'public'"
-    ).fetchone()[0]
+        f"SELECT count(*) FROM ({union}) WHERE method NOT IN ({marks}) OR zone <> 'public'",
+        methods).fetchone()[0]
     checks.append({"name": "method/zone on fact rows", "ok": bad_meta == 0,
-                   "detail": f"{bad_meta} row(s) not parsed/public"})
+                   "detail": f"{bad_meta} row(s) not {'/'.join(methods)}/public"})
     orphans = con.execute(
         f"SELECT count(*) FROM ({union} UNION ALL SELECT section_id, method, zone FROM edge_rows"
         f" UNION ALL SELECT section_id, method, zone FROM node_rows) f"
@@ -244,17 +254,28 @@ def _queue_section(sections: list[pdfs.Section], page: int) -> str | None:
     return hit
 
 
+def _section_infos(doc_id: str, sections: list[pdfs.Section], area_of: dict[str, str]
+                   ) -> dict[str, ai_load.SectionInfo]:
+    return {f"{doc_id}#{s.anchor}": ai_load.SectionInfo(
+        section_id=f"{doc_id}#{s.anchor}", page_from=s.page_from, page_to=s.page_to,
+        text=ai_load._cite_norm(s.text), area=area_of[s.anchor], order=k)
+        for k, s in enumerate(sections)}
+
+
 def build_guides(raw_dir: Path | None = None, index_dir: Path | None = None,
                  work_dir: Path | None = None, max_bytes: int = MAX_DB_BYTES,
-                 docs: list[str] | None = None, areas_path: Path | None = None) -> dict:
+                 docs: list[str] | None = None, areas_path: Path | None = None,
+                 extracted_dir: Path | None = None) -> dict:
     """Build public-guides.db from the PDF guides P2–P7. Returns the report entry.
 
     `raw_dir` is the public raw root (one folder per source). `docs` limits the build to
     some doc_ids (tests); by default every guide in kb/build/guides.py is required.
+    `extracted_dir` holds the frozen AI rows (AD-8); the build never calls a model.
     """
     raw_dir = Path(raw_dir or PUBLIC_RAW)
     index_dir = Path(index_dir or PUBLIC_INDEX)
     work_dir = Path(work_dir or PUBLIC_WORK)
+    extracted_dir = Path(extracted_dir or PUBLIC_EXTRACTED)
     index_dir.mkdir(parents=True, exist_ok=True)
     final = index_dir / GUIDES_DB_NAME
     tmp = index_dir / (GUIDES_DB_NAME + ".tmp")
@@ -267,7 +288,13 @@ def build_guides(raw_dir: Path | None = None, index_dir: Path | None = None,
 
     sources: list[dict] = []
     loaded: list[tuple] = []  # (guide, result, rel file)
-    jobs: list[dict] = []
+    jobs: list[dict] = []  # section-split / section-start jobs (stories 1.2, 1.4 later)
+    ai_job_list: list[dict] = []  # AI extraction jobs (this story)
+    page_text: dict[str, tuple[list[str], list[str]]] = {}  # doc -> (plain, layout)
+    section_info: dict[str, dict[str, ai_load.SectionInfo]] = {}
+    attr_rows: list[tuple] = []  # parsed hdl_attributes
+    gloss_rows: list[tuple] = []  # parsed glossary
+    code_notes: dict[str, dict] = {}
     for g in guides:  # sorted by doc_id (AD-9)
         pdf = raw_dir / g.folder / g.file
         rel = _rel(pdf)
@@ -301,6 +328,7 @@ def build_guides(raw_dir: Path | None = None, index_dir: Path | None = None,
                                                                   errors="replace"))}
             res = pdfs.process_pdf(pdf, family=g.family, book_head=g.head, root_title=g.title,
                                    p6=p6, part_number=g.part_number)
+            plain = pdfs.read_plain_pages(pdf, res.total_pages)
         except pdfs.PdfError as exc:
             fail(exc.reason, exc.page)
             continue
@@ -321,6 +349,46 @@ def build_guides(raw_dir: Path | None = None, index_dir: Path | None = None,
                          "page": j["page"], "kind": j["kind"],
                          "section_id": f"{g.doc_id}#{j['anchor']}" if j["anchor"] else None,
                          "why": j["why"]})
+
+        # code facts (decisions 2, 3) and AI jobs (CAP-4)
+        area_of = {s.anchor: pdfs.area_for(s.chapter, cfg) for s in res.sections}
+        notes = {"glossary_terms": 0, "glossary_misfit_pages": [], "metadata_attributes": 0,
+                 "metadata_names_not_in_section": 0}
+        misfit: set[int] = set()
+        if g.family in ("ebs", "p6"):
+            for gs in code_facts.glossary_sections(res.sections):
+                entries, bad = code_facts.glossary_entries(gs, g.family)
+                misfit |= bad
+                per_page: dict[int, int] = {}
+                for e in entries:
+                    per_page[e["page"]] = per_page.get(e["page"], 0) + 1
+                    gloss_rows.append((f"{g.doc_id}#{gs.anchor}", e["page"], per_page[e["page"]],
+                                       e["term"], e["definition"], pdfs.METHOD, pdfs.ZONE,
+                                       area_of[gs.anchor], None))
+                notes["glossary_terms"] += len(entries)
+        notes["glossary_misfit_pages"] = sorted(misfit)
+        if g.doc_id == ai_jobs.P3_DOC:
+            attrs, dropped = code_facts.metadata_attributes(res.sections, res.hdl, res.hdl_pages)
+            per_key: dict[tuple[str, int], int] = {}
+            for a in attrs:
+                sid = f"{g.doc_id}#{a['anchor']}"
+                per_key[(sid, a["page"])] = per_key.get((sid, a["page"]), 0) + 1
+                attr_rows.append((sid, a["page"], per_key[(sid, a["page"])], a["object"],
+                                  a["attribute"], None, None, None, None, pdfs.METHOD,
+                                  pdfs.ZONE, area_of[a["anchor"]], None))
+            notes["metadata_attributes"] = len(attrs)
+            notes["metadata_names_not_in_section"] = dropped
+        code_notes[g.doc_id] = notes
+        for j in ai_jobs.detect(g.doc_id, g.source_id, res.layout, plain, misfit):
+            anchor = _queue_section(res.sections, j["page"])
+            ai_job_list.append({"source": g.source_id, "doc_id": g.doc_id, "file": rel,
+                                "page": j["page"], "kind": j["kind"],
+                                "section_id": f"{g.doc_id}#{anchor}" if anchor else None,
+                                "why": j["why"],
+                                "job_id": ai_jobs.job_id(g.doc_id, j["page"], j["kind"])})
+        page_text[g.doc_id] = (plain, res.layout)
+        section_info[g.doc_id] = _section_infos(g.doc_id, res.sections, area_of)
+
         queued = res.pages_queued
         blank = res.pages_blank - queued
         in_sections = res.pages_in_sections - queued - blank
@@ -339,8 +407,41 @@ def build_guides(raw_dir: Path | None = None, index_dir: Path | None = None,
             entry["notes"].append(f"every page queued (section-split): {SECTION_SPLIT[g.doc_id]}")
         loaded.append((g, res, rel))
 
-    jobs.sort(key=lambda j: (j["doc_id"], j["page"], j["kind"], j["section_id"] or ""))
+    # AI rows (AD-8): every extracted line checked against its page and section
     failures = [f for e in sources for f in e["failures"]]
+    extracted_lines: list[dict] = []
+    extracted_error = None
+    try:
+        extracted_lines = ai_load.read_extracted(extracted_dir)
+    except ValueError as exc:
+        extracted_error = str(exc)
+    built_docs = set(page_text)
+    variants_cache: dict[tuple[str, int], tuple[str, ...]] = {}
+
+    def page_variants(doc: str, page: int) -> tuple[str, ...]:
+        if (doc, page) not in variants_cache:
+            plain, layout = page_text[doc]
+            variants_cache[(doc, page)] = ai_load.page_variants(plain[page - 1], layout[page - 1])
+        return variants_cache[(doc, page)]
+
+    results, stale = ai_load.evaluate(
+        ai_job_list, [ln for ln in extracted_lines
+                      if ln.get("job_id", "").split(":")[0] in built_docs],
+        page_variants, lambda doc: section_info[doc])
+    ai_rows: dict[str, list[tuple]] = {"hdl_attributes": [], "stated_mappings": [],
+                                       "glossary": []}
+    for r in results:
+        if r.rows:
+            spec = ai_load.KIND_SPECS[r.job["kind"]]
+            area = {sid: si.area for sid, si in section_info[r.job["doc_id"]].items()}
+            ai_rows[spec.table].extend(ai_load.db_rows(r.job["kind"], r.rows, area))
+        if r.status == "pending":
+            jobs.append(dict(r.job, tier=r.tier))
+
+    for j in jobs:  # every queued job: id and tier (section jobs: tier haiku)
+        j.setdefault("job_id", ai_jobs.job_id(j["doc_id"], j["page"], j["kind"]))
+        j.setdefault("tier", ai_jobs.TIERS[0])
+    jobs.sort(key=lambda j: (j["doc_id"], j["page"], j["kind"], j["section_id"] or ""))
     checks: list[dict] = []
     rows: dict[str, int] = {}
     con = create_db(tmp)
@@ -371,6 +472,14 @@ def build_guides(raw_dir: Path | None = None, index_dir: Path | None = None,
                 [(n,) + r for n, r in enumerate(section_rows, 1)])
             hdl_rows.sort(key=lambda r: (r[0], r[1]))
             con.executemany("INSERT INTO hdl_examples VALUES (?,?,?,?,?,?,?,?)", hdl_rows)
+            attrs = sorted(attr_rows + ai_rows["hdl_attributes"],
+                           key=lambda r: (r[0], r[1], r[9], r[2]))
+            con.executemany("INSERT INTO hdl_attributes VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                            attrs)
+            maps = sorted(ai_rows["stated_mappings"], key=lambda r: (r[0], r[1], r[8], r[3], r[2]))
+            con.executemany("INSERT INTO stated_mappings VALUES (?,?,?,?,?,?,?,?,?,?,?,?)", maps)
+            gl = sorted(gloss_rows + ai_rows["glossary"], key=lambda r: (r[0], r[1], r[5], r[2]))
+            con.executemany("INSERT INTO glossary VALUES (?,?,?,?,?,?,?,?,?)", gl)
             con.execute("INSERT INTO sections_fts(sections_fts) VALUES ('rebuild')")
             info = {
                 "built_at": _dt.datetime.now(_dt.timezone.utc).replace(microsecond=0).isoformat(),
@@ -383,7 +492,14 @@ def build_guides(raw_dir: Path | None = None, index_dir: Path | None = None,
             con.executemany("INSERT INTO build_info VALUES (?,?)", sorted(info.items()))
         for t in GUIDES_COUNTED:
             rows[t] = con.execute(f"SELECT count(*) FROM {t}").fetchone()[0]
-        checks.extend(run_checks(con, GUIDES_FACT_TABLES))
+        checks.extend(run_checks(con, GUIDES_FACT_TABLES, methods=("parsed", "ai-parsed")))
+        bad_model = sum(con.execute(
+            f"SELECT count(*) FROM {t} WHERE page IS NULL OR (method = 'ai-parsed') <> "
+            f"(model IS NOT NULL)").fetchone()[0] for t in GUIDES_MODEL_TABLES)
+        checks.append({"name": "page on every row, model on every ai-parsed row (INV-3b)",
+                       "ok": bad_model == 0, "detail": f"{bad_model} row(s) without"})
+        ai_report = _ai_report(con, results, stale, code_notes,
+                               {g.doc_id: res for g, res, _ in loaded})
         con.execute("VACUUM")
     except BaseException:
         con.close()
@@ -404,6 +520,9 @@ def build_guides(raw_dir: Path | None = None, index_dir: Path | None = None,
                    + (f"; not accounted: {', '.join(bad_pages)}" if bad_pages else "")})
     checks.append({"name": "no failed PDFs", "ok": not failures,
                    "detail": f"{len(failures)} failure(s)"})
+    checks.append({"name": "extracted AI files readable", "ok": extracted_error is None,
+                   "detail": extracted_error or f"{len(extracted_lines):,} line(s) in "
+                   f"{_rel(extracted_dir)}"})
     ok = all(c["ok"] for c in checks)
 
     queue_path = work_dir / QUEUE_NAME
@@ -431,8 +550,71 @@ def build_guides(raw_dir: Path | None = None, index_dir: Path | None = None,
         "ai_queue_file": _rel(queue_path),
         "ai_queue_by_kind": dict(sorted(by_kind.items())),
         "rows": rows,
+        "ai_extraction": ai_report,
         "sources": sources,
         "checks": checks,
     }
     write_report(index_dir, report)
     return report
+
+
+def _ai_report(con: sqlite3.Connection, results: list[ai_load.JobResult], stale: list[dict],
+               code_notes: dict[str, dict], res_by_doc: dict[str, pdfs.DocResult]) -> dict:
+    """The AI-extraction part of the guides report (CAP-7): job outcomes per kind, failed
+    rows with reasons, P3 objects without attributes and why, code-parsed counts."""
+    by_kind: dict[str, dict[str, int]] = {}
+    for k in ai_jobs.KINDS:
+        by_kind[k] = {"jobs": 0, "loaded": 0, "empty": 0, "failed": 0, "pending": 0,
+                      "pending_larger": 0, "rows": 0}
+    failed_rows: list[dict] = []
+    for r in results:
+        c = by_kind[r.job["kind"]]
+        c["jobs"] += 1
+        c[r.status] += 1
+        if r.status == "pending" and r.tier == ai_jobs.TIERS[1]:
+            c["pending_larger"] += 1
+        c["rows"] += len(r.rows)
+        for f in r.failures:
+            failed_rows.append({"job_id": r.job["job_id"],  # tier whose output failed
+                                "tier": ai_jobs.TIERS[0] if r.status == "pending" else r.tier,
+                                "job_status": r.status, **f})
+    # P3 objects (decision 2): named in a METADATA/MERGE/DELETE line or an attribute table
+    p3 = res_by_doc.get(ai_jobs.P3_DOC)
+    objects: dict[str, set[str]] = {}
+    if p3 is not None:
+        for _a, _p, obj, kind, _l in p3.hdl:
+            if obj:
+                objects.setdefault(obj, set()).add(kind)
+    with_rows = {o for (o,) in con.execute(
+        "SELECT DISTINCT object FROM hdl_attributes WHERE object IS NOT NULL "
+        "AND section_id LIKE ? ORDER BY object", (ai_jobs.P3_DOC + "#%",))}
+    for o in with_rows:
+        objects.setdefault(o, set()).add("table")
+    without = []
+    for o in sorted(set(objects) - with_rows):
+        kinds = objects[o]
+        if "METADATA" in kinds:
+            why = "METADATA line printed, but no attribute name found in its section's text"
+        else:
+            why = (f"named only in {'/'.join(sorted(kinds))} line(s): no METADATA line or "
+                   "attribute table prints its attributes")
+        without.append({"object": o, "reason": why})
+    all_rows = {o for (o,) in con.execute(
+        "SELECT DISTINCT object FROM hdl_attributes WHERE object IS NOT NULL ORDER BY object")}
+    not_printed = [{"parent": p, "object": o, "reason": "not printed in any downloaded guide"}
+                   for p, o in NOT_PRINTED if o not in all_rows]
+    null_object = con.execute("SELECT count(*) FROM hdl_attributes WHERE method = 'ai-parsed' "
+                              "AND object IS NULL").fetchone()[0]
+    return {
+        "by_kind": by_kind,
+        "pending": sum(c["pending"] for c in by_kind.values()),
+        "failed_rows": failed_rows,
+        "stale_lines": len(stale),
+        "stale_jobs": sorted({ln.get("job_id", "?") for ln in stale}),
+        "p3_objects": len(objects),
+        "p3_objects_with_attributes": len(set(objects) & with_rows),
+        "p3_objects_without_attributes": without,
+        "ai_rows_without_object": null_object,
+        "not_printed": not_printed,
+        "code_facts": code_notes,
+    }

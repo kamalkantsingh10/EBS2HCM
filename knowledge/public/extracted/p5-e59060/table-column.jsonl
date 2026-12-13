@@ -1,0 +1,1 @@
+{"extracted_on": "2026-12-13", "job_id": "p5-e59060:104:table-column", "model": "claude-haiku-5-5", "name": "PAY_PAYROLL_ACTIONS.ACTION_TYPE", "page": 104, "position": 1, "quote": "It updates the column PAY_ASSIGNMENT_ACTIONS. ASSIGNMENT_ACTION_TYPE with the PAY_PAYROLL_ACTIONS.ACTION_TYPE..", "section_id": "p5-e59060#generic-upgrade-mechanism-overview", "tier": "haiku"}

@@ -158,6 +158,69 @@ CREATE TABLE hdl_examples (
 );
 CREATE INDEX hdl_examples_object ON hdl_examples(object, line_kind);
 
+-- Facts from the guides read by code (`parsed`) or by AI extraction (`ai-parsed`, AD-8).
+-- Every row cites a section and the physical PDF page that prints it; `model` is the exact
+-- model id of an ai-parsed row (NULL for parsed rows). `position` orders the rows of one
+-- (section_id, page, method): row order within the extraction job, or first appearance in
+-- the section for METADATA attribute names. `extra` holds a table's other columns as a JSON
+-- object (column header -> cell text), keys sorted; NULL when the table has no other columns.
+
+-- HDL business-object attributes (P3): names from METADATA lines (parsed) and attribute
+-- tables (ai-parsed: alternative user keys, description, value).
+CREATE TABLE hdl_attributes (
+    section_id    TEXT NOT NULL,
+    page          INTEGER NOT NULL,
+    position      INTEGER NOT NULL,
+    object        TEXT,                    -- file discriminator; NULL when the page names none
+    attribute     TEXT NOT NULL,           -- as printed (AssignmentId(SourceSystemId) …)
+    alt_user_keys TEXT,                    -- Alternative User Key Attributes cell
+    description   TEXT,                    -- Functional Description / Description cell
+    value         TEXT,                    -- Value / Possible Values / Valid values cell
+    extra         TEXT,                    -- other columns, JSON object
+    method        TEXT NOT NULL CHECK (method IN ('parsed', 'ai-parsed')),
+    zone          TEXT NOT NULL CHECK (zone IN ('public', 'internal')),
+    area          TEXT,
+    model         TEXT,
+    PRIMARY KEY (section_id, page, method, position)
+);
+CREATE INDEX hdl_attributes_object ON hdl_attributes(object, attribute);
+
+-- Mappings stated by the guides: rows of P6 mapping tables (kind 'table': name = first
+-- column, description = second, other columns in extra) and sentences naming an explicit
+-- TABLE.COLUMN (kind 'statement': name = TABLE.COLUMN, quote = the sentence).
+CREATE TABLE stated_mappings (
+    section_id  TEXT NOT NULL,
+    page        INTEGER NOT NULL,
+    position    INTEGER NOT NULL,
+    kind        TEXT NOT NULL CHECK (kind IN ('table', 'statement')),
+    name        TEXT NOT NULL,
+    description TEXT,
+    quote       TEXT,
+    extra       TEXT,
+    method      TEXT NOT NULL CHECK (method IN ('parsed', 'ai-parsed')),
+    zone        TEXT NOT NULL CHECK (zone IN ('public', 'internal')),
+    area        TEXT,
+    model       TEXT,
+    PRIMARY KEY (section_id, page, method, kind, position)
+);
+CREATE INDEX stated_mappings_name ON stated_mappings(name);
+
+-- Glossary terms (EBS HRMS glossaries, P6 glossary): parsed by code; pages that do not fit
+-- the term/definition layout are extracted by AI (kind `glossary`). A term may repeat.
+CREATE TABLE glossary (
+    section_id TEXT NOT NULL,
+    page       INTEGER NOT NULL,           -- page of the term line
+    position   INTEGER NOT NULL,
+    term       TEXT NOT NULL,
+    definition TEXT NOT NULL,
+    method     TEXT NOT NULL CHECK (method IN ('parsed', 'ai-parsed')),
+    zone       TEXT NOT NULL CHECK (zone IN ('public', 'internal')),
+    area       TEXT,
+    model      TEXT,
+    PRIMARY KEY (section_id, page, method, position)
+);
+CREATE INDEX glossary_term ON glossary(term);
+
 -- ---------------------------------------------------------------- derived views
 
 -- Query this, not fusion_column_rows: every row carries section_id, method, zone and area.

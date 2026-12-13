@@ -2191,7 +2191,7 @@
       "zone": "public",
       "status": "ok",
       "database": "knowledge/public/index/public-guides.db",
-      "database_bytes": 22372352,
+      "database_bytes": 27856896,
       "rejected_build_bytes": null,
       "max_bytes": 45000000,
       "ai_queue": 273,
@@ -2203,7 +2203,1281 @@
       "rows": {
         "documents": 13,
         "sections": 3514,
-        "hdl_examples": 4672
+        "hdl_examples": 4672,
+        "hdl_attributes": 15013,
+        "stated_mappings": 19,
+        "glossary": 2291
+      },
+      "ai_extraction": {
+        "by_kind": {
+          "p3-attributes": {
+            "jobs": 425,
+            "loaded": 378,
+            "empty": 3,
+            "failed": 44,
+            "pending": 0,
+            "pending_larger": 0,
+            "rows": 2737
+          },
+          "p6-mappings": {
+            "jobs": 21,
+            "loaded": 2,
+            "empty": 17,
+            "failed": 2,
+            "pending": 0,
+            "pending_larger": 0,
+            "rows": 9
+          },
+          "table-column": {
+            "jobs": 47,
+            "loaded": 8,
+            "empty": 39,
+            "failed": 0,
+            "pending": 0,
+            "pending_larger": 0,
+            "rows": 10
+          },
+          "glossary": {
+            "jobs": 12,
+            "loaded": 12,
+            "empty": 0,
+            "failed": 0,
+            "pending": 0,
+            "pending_larger": 0,
+            "rows": 60
+          }
+        },
+        "pending": 0,
+        "failed_rows": [
+          {
+            "job_id": "p3-fahbo:396:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "SourceSystemId / SourceSystemOwner",
+            "reason": "attribute 'SourceSystemId / SourceSystemOwner' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-component"
+          },
+          {
+            "job_id": "p3-fahbo:397:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 3,
+            "key": "SourceSystemId / SourceSystemOwner",
+            "reason": "attribute 'SourceSystemId / SourceSystemOwner' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:397:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "FLEX:ORA_HRY_PI_INBD_RECORDS_ INFO_EFF",
+            "reason": "attribute 'FLEX:ORA_HRY_PI_INBD_RECORDS_ INFO_EFF' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:398:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 5,
+            "key": "PaymentType(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)",
+            "reason": "attribute 'PaymentType(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:398:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 6,
+            "key": "CheckNumber(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)",
+            "reason": "attribute 'CheckNumber(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:398:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 7,
+            "key": "BankName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)",
+            "reason": "attribute 'BankName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:398:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 8,
+            "key": "BranchName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)",
+            "reason": "attribute 'BranchName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:398:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 9,
+            "key": "AccountName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)",
+            "reason": "attribute 'AccountName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:398:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 10,
+            "key": "AccountNumber(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)",
+            "reason": "attribute 'AccountNumber(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:398:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 11,
+            "key": "IBAN(ORA_HRY_PI_INBD_RECORDS_ INFO_EFF=ORA_HRY_PAYMENT_INFO)",
+            "reason": "attribute 'IBAN(ORA_HRY_PI_INBD_RECORDS_ INFO_EFF=ORA_HRY_PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:398:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 12,
+            "key": "Amount(ORA_HRY_PI_INBD_RECORDS_ INFO_EFF=ORA_HRY_PAYMENT_INFO)",
+            "reason": "attribute 'Amount(ORA_HRY_PI_INBD_RECORDS_ INFO_EFF=ORA_HRY_PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:398:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 13,
+            "key": "Currency(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)",
+            "reason": "attribute 'Currency(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:399:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "PaymentDate(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)",
+            "reason": "attribute 'PaymentDate(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYMENT_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:399:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 2,
+            "key": "PayrollRunType(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)",
+            "reason": "attribute 'PayrollRunType(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:399:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 3,
+            "key": "PayrollRunSequence(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)",
+            "reason": "attribute 'PayrollRunSequence(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:399:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "ElementClassification(ORA_HRY_ PI_INBD_RECORDS_INFO_EFF=ORA_ HRY_PAYROLL_INFO)",
+            "reason": "attribute 'ElementClassification(ORA_HRY_ PI_INBD_RECORDS_INFO_EFF=ORA_ HRY_PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:399:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 5,
+            "key": "ElementName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)",
+            "reason": "attribute 'ElementName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:399:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 6,
+            "key": "CostCenter(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)",
+            "reason": "attribute 'CostCenter(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:399:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 7,
+            "key": "CurrentAmount(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)",
+            "reason": "attribute 'CurrentAmount(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:399:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 8,
+            "key": "QuarterToDateAmount(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)",
+            "reason": "attribute 'QuarterToDateAmount(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:399:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 9,
+            "key": "YearToDateAmount(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)",
+            "reason": "attribute 'YearToDateAmount(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:399:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 10,
+            "key": "Currency(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)",
+            "reason": "attribute 'Currency(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:399:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 11,
+            "key": "GeneralLedgerCreditAccount(ORA_ HRY_PI_INBD_RECORDS_INFO_ EFF=ORA_HRY_PAYROLL_INFO)",
+            "reason": "attribute 'GeneralLedgerCreditAccount(ORA_ HRY_PI_INBD_RECORDS_INFO_ EFF=ORA_HRY_PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:399:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 12,
+            "key": "GeneralLedgerDebitAccount(ORA_ HRY_PI_INBD_RECORDS_INFO_ EFF=ORA_HRY_PAYROLL_INFO)",
+            "reason": "attribute 'GeneralLedgerDebitAccount(ORA_ HRY_PI_INBD_RECORDS_INFO_ EFF=ORA_HRY_PAYROLL_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:400:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "NetPayment(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_THIRD_ PARTY_PAYSLIP)",
+            "reason": "attribute 'NetPayment(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_THIRD_ PARTY_PAYSLIP)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:400:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 3,
+            "key": "AbsenceName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO)",
+            "reason": "attribute 'AbsenceName(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:400:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "AbsenceBalance(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO)",
+            "reason": "attribute 'AbsenceBalance(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:400:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 5,
+            "key": "AbsenceUnit(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO)",
+            "reason": "attribute 'AbsenceUnit(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:400:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 6,
+            "key": "AbsenceUnitOfMeasure(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ LEAVE_INFO)",
+            "reason": "attribute 'AbsenceUnitOfMeasure(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ LEAVE_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:400:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 7,
+            "key": "AbsenceMessage(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO)",
+            "reason": "attribute 'AbsenceMessage(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_LEAVE_ INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:400:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 8,
+            "key": "MessageType(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO)",
+            "reason": "attribute 'MessageType(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:400:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 9,
+            "key": "MessageId(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO)",
+            "reason": "attribute 'MessageId(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:401:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "MessageText(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO)",
+            "reason": "attribute 'MessageText(ORA_HRY_PI_INBD_ RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:401:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 2,
+            "key": "OutboundFileName(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO)",
+            "reason": "attribute 'OutboundFileName(ORA_HRY_PI_ INBD_RECORDS_INFO_EFF=ORA_HRY_ MESSAGE_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:401:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 3,
+            "key": "OutboundFileReceivedDate(ORA_ HRY_PI_INBD_RECORDS_INFO_ EFF=ORA_HRY_MESSAGE_INFO)",
+            "reason": "attribute 'OutboundFileReceivedDate(ORA_ HRY_PI_INBD_RECORDS_INFO_ EFF=ORA_HRY_MESSAGE_INFO)' not in the text of section p3-fahbo#overview-of-payroll-interface-inbound-record-information-component"
+          },
+          {
+            "job_id": "p3-fahbo:420:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 5,
+            "key": "SourceSystemId",
+            "reason": "alt_user_keys not on page 420: 'CardSequence, ComponentSequence, DirInformationCategory, LegislativeDataGroupNam'"
+          },
+          {
+            "job_id": "p3-fahbo:424:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "SourceId(SourceSystemId)",
+            "reason": "alt_user_keys not on page 424: 'CardSequence, ComponentSequence, LegislativeDataGroupName, DirCardDefinitionName'"
+          },
+          {
+            "job_id": "p3-fahbo:435:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "oraHrxCaXxPmUnique(PER_",
+            "reason": "attribute stops inside a table cell on page 435: 'oraHrxCaXxPmUnique(PER_'"
+          },
+          {
+            "job_id": "p3-fahbo:435:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 2,
+            "key": "oraHrxCaXxPmAcctNumber(PER_",
+            "reason": "attribute stops inside a table cell on page 435: 'oraHrxCaXxPmAcctNumber(PER_'"
+          },
+          {
+            "job_id": "p3-fahbo:435:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 3,
+            "key": "oraHrxCaXxPmAcctName(PER_",
+            "reason": "attribute stops inside a table cell on page 435: 'oraHrxCaXxPmAcctName(PER_'"
+          },
+          {
+            "job_id": "p3-fahbo:435:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "oraHrxCaXxPmDefaultAcct(PER_",
+            "reason": "attribute stops inside a table cell on page 435: 'oraHrxCaXxPmDefaultAcct(PER_'"
+          },
+          {
+            "job_id": "p3-fahbo:435:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 5,
+            "key": "oraHrxCaXxPmStartAnnPay(PER_",
+            "reason": "attribute stops inside a table cell on page 435: 'oraHrxCaXxPmStartAnnPay(PER_'"
+          },
+          {
+            "job_id": "p3-fahbo:435:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 6,
+            "key": "oraHrxCaXxPmEndAnnPay(PER_",
+            "reason": "attribute stops inside a table cell on page 435: 'oraHrxCaXxPmEndAnnPay(PER_'"
+          },
+          {
+            "job_id": "p3-fahbo:435:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 7,
+            "key": "oraHrxCaXxPmRate(PER_ORGANIZATION_",
+            "reason": "attribute stops inside a table cell on page 435: 'oraHrxCaXxPmRate(PER_ORGANIZATION_'"
+          },
+          {
+            "job_id": "p3-fahbo:436:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "oraCalcLaibPayroll(ORA_HRX_CA_PSU_",
+            "reason": "attribute stops inside a table cell on page 436: 'oraCalcLaibPayroll(ORA_HRX_CA_PSU_'"
+          },
+          {
+            "job_id": "p3-fahbo:436:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 2,
+            "key": "oraHrxCaXxUnique(PER_ORGANIZATION_",
+            "reason": "attribute stops inside a table cell on page 436: 'oraHrxCaXxUnique(PER_ORGANIZATION_'"
+          },
+          {
+            "job_id": "p3-fahbo:436:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 3,
+            "key": "oraHrxCaXxAcctNumber(PER_",
+            "reason": "attribute stops inside a table cell on page 436: 'oraHrxCaXxAcctNumber(PER_'"
+          },
+          {
+            "job_id": "p3-fahbo:436:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "OraHrxCaXxAcctName(PER_",
+            "reason": "attribute stops inside a table cell on page 436: 'OraHrxCaXxAcctName(PER_'"
+          },
+          {
+            "job_id": "p3-fahbo:436:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 5,
+            "key": "OraHrxCaXxDefault(PER_ORGANIZATION_",
+            "reason": "attribute stops inside a table cell on page 436: 'OraHrxCaXxDefault(PER_ORGANIZATION_'"
+          },
+          {
+            "job_id": "p3-fahbo:436:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 6,
+            "key": "oraHrxCaXxClUnit(PER_",
+            "reason": "attribute stops inside a table cell on page 436: 'oraHrxCaXxClUnit(PER_'"
+          },
+          {
+            "job_id": "p3-fahbo:436:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 7,
+            "key": "oraHrxCaXxClUnitDesc(PER_",
+            "reason": "attribute stops inside a table cell on page 436: 'oraHrxCaXxClUnitDesc(PER_'"
+          },
+          {
+            "job_id": "p3-fahbo:436:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 8,
+            "key": "oraHrxCaXxRate(PER_ORGANIZATION_",
+            "reason": "attribute stops inside a table cell on page 436: 'oraHrxCaXxRate(PER_ORGANIZATION_'"
+          },
+          {
+            "job_id": "p3-fahbo:437:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "oraHrxCaXxDefaultRate(PER_",
+            "reason": "attribute stops inside a table cell on page 437: 'oraHrxCaXxDefaultRate(PER_'"
+          },
+          {
+            "job_id": "p3-fahbo:445:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 8,
+            "key": "oraHrxCaWcLocUniqueSeg(PER_",
+            "reason": "attribute stops inside a table cell on page 445: 'oraHrxCaWcLocUniqueSeg(PER_'"
+          },
+          {
+            "job_id": "p3-fahbo:445:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 9,
+            "key": "oraHrxCaWcLocPsu(PER_LOCATION_LEG_",
+            "reason": "attribute stops inside a table cell on page 445: 'oraHrxCaWcLocPsu(PER_LOCATION_LEG_'"
+          },
+          {
+            "job_id": "p3-fahbo:445:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 10,
+            "key": "oraHrxCaWcLocClUnit(PER_LOCATION_",
+            "reason": "attribute stops inside a table cell on page 445: 'oraHrxCaWcLocClUnit(PER_LOCATION_'"
+          },
+          {
+            "job_id": "p3-fahbo:447:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 7,
+            "key": "FLEX:PER_ORGANIZATION_ INFORMATION_EFF",
+            "reason": "attribute 'FLEX:PER_ORGANIZATION_ INFORMATION_EFF' not in the text of section p3-fahbo#guidelines-for-loading-canadian-workers-compensation-overrides-at-the-department-level"
+          },
+          {
+            "job_id": "p3-fahbo:447:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 9,
+            "key": "oraHrxCaWcDeptUniqueSeg(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT)",
+            "reason": "attribute 'oraHrxCaWcDeptUniqueSeg(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-workers-compensation-overrides-at-the-department-level"
+          },
+          {
+            "job_id": "p3-fahbo:447:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 10,
+            "key": "oraHrxCaWcDeptPsu(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT)",
+            "reason": "attribute 'oraHrxCaWcDeptPsu(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-workers-compensation-overrides-at-the-department-level"
+          },
+          {
+            "job_id": "p3-fahbo:447:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 11,
+            "key": "oraHrxCaWcDeptProv(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT)",
+            "reason": "attribute 'oraHrxCaWcDeptProv(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-workers-compensation-overrides-at-the-department-level"
+          },
+          {
+            "job_id": "p3-fahbo:447:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 12,
+            "key": "oraHrxCaWcDeptClUnit(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT)",
+            "reason": "attribute 'oraHrxCaWcDeptClUnit(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_WC_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-workers-compensation-overrides-at-the-department-level"
+          },
+          {
+            "job_id": "p3-fahbo:450:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 3,
+            "key": "FLEX:PER_ORGANIZATION_ INFORMATION_EFF",
+            "reason": "attribute 'FLEX:PER_ORGANIZATION_ INFORMATION_EFF' not in the text of section p3-fahbo#guidelines-for-loading-canadian-provincial-medical-account-overrides-at-the-department-level"
+          },
+          {
+            "job_id": "p3-fahbo:450:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 5,
+            "key": "oraHrxCaPmDeptUniqueSeg(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT)",
+            "reason": "attribute 'oraHrxCaPmDeptUniqueSeg(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-provincial-medical-account-overrides-at-the-department-level"
+          },
+          {
+            "job_id": "p3-fahbo:450:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 6,
+            "key": "oraHrxCaPmDeptPsu(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT)",
+            "reason": "attribute 'oraHrxCaPmDeptPsu(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-provincial-medical-account-overrides-at-the-department-level"
+          },
+          {
+            "job_id": "p3-fahbo:450:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 7,
+            "key": "oraHrxCaPmDeptProv(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT)",
+            "reason": "attribute 'oraHrxCaPmDeptProv(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-provincial-medical-account-overrides-at-the-department-level"
+          },
+          {
+            "job_id": "p3-fahbo:450:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 8,
+            "key": "oraHrxCaPmDeptAccount(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT)",
+            "reason": "attribute 'oraHrxCaPmDeptAccount(PER_ ORGANIZATION_INFORMATION_EFF =ORA_HRX_CA_PM_DEPT)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-provincial-medical-account-overrides-at-the-department-level"
+          },
+          {
+            "job_id": "p3-fahbo:453:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "SourceSystemId",
+            "reason": "description starts inside a table cell on page 453: 'calculation card supply the source key attributes. You can also identify calcula'"
+          },
+          {
+            "job_id": "p3-fahbo:458:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "oraHrxCaRoeReasonCode(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)",
+            "reason": "attribute 'oraHrxCaRoeReasonCode(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:458:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 2,
+            "key": "expectedRecallCode(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)",
+            "reason": "attribute 'expectedRecallCode(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:458:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 3,
+            "key": "expectedRecallDate(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)",
+            "reason": "attribute 'expectedRecallDate(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:458:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "overrideFirstDayWorked(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)",
+            "reason": "attribute 'overrideFirstDayWorked(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:458:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 5,
+            "key": "overrideTerminationDate(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)",
+            "reason": "attribute 'overrideTerminationDate(Deduction Developer DF=ORA_HRX_CA_ROE_REASON)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:458:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 6,
+            "key": "payType(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)",
+            "reason": "attribute 'payType(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:458:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 7,
+            "key": "payCode(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)",
+            "reason": "attribute 'payCode(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:458:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 8,
+            "key": "startDate(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)",
+            "reason": "attribute 'startDate(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:458:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 9,
+            "key": "endDate(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)",
+            "reason": "attribute 'endDate(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:458:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 10,
+            "key": "amount(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)",
+            "reason": "attribute 'amount(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:458:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 11,
+            "key": "otherMoniesAmountType(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)",
+            "reason": "attribute 'otherMoniesAmountType(Deduction Developer DF=ORA_HRX_ CA_ROE_OTHER_MONIES)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:459:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "payCode(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)",
+            "reason": "attribute 'payCode(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:459:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 2,
+            "key": "startDate(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)",
+            "reason": "attribute 'startDate(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:459:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 3,
+            "key": "endDate(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)",
+            "reason": "attribute 'endDate(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:459:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "amount(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)",
+            "reason": "attribute 'amount(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:459:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 5,
+            "key": "period(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)",
+            "reason": "attribute 'period(Deduction Developer DF=ORA_HRX_ CA_ROE_SPECIAL_PAYMENTS)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:459:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 6,
+            "key": "payDate(Deduction Developer DF=ORA_HRX_ CA_ROE_STATUTORY_HOLIDAY_PAY)",
+            "reason": "attribute 'payDate(Deduction Developer DF=ORA_HRX_ CA_ROE_STATUTORY_HOLIDAY_PAY)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:459:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 7,
+            "key": "amount(Deduction Developer DF=ORA_HRX_ CA_ROE_STATUTORY_HOLIDAY_PAY)",
+            "reason": "attribute 'amount(Deduction Developer DF=ORA_HRX_ CA_ROE_STATUTORY_HOLIDAY_PAY)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:459:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 8,
+            "key": "payType(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)",
+            "reason": "attribute 'payType(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:459:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 9,
+            "key": "payCode(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)",
+            "reason": "attribute 'payCode(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:459:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 10,
+            "key": "startDate(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)",
+            "reason": "attribute 'startDate(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:459:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 11,
+            "key": "endDate(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)",
+            "reason": "attribute 'endDate(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:460:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "amount(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)",
+            "reason": "attribute 'amount(Deduction Developer DF=ORA_HRX_CA_ROE_ VACATION_PAY)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:460:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 2,
+            "key": "comments(Deduction Developer DF=ORA_HRX_CA_ROE_ COMMENTS)",
+            "reason": "attribute 'comments(Deduction Developer DF=ORA_HRX_CA_ROE_ COMMENTS)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:460:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 3,
+            "key": "parityCommitteeName(Deduction Developer DF=ORA_HRX_CA_LABOUR_STANDARDS)",
+            "reason": "attribute 'parityCommitteeName(Deduction Developer DF=ORA_HRX_CA_LABOUR_STANDARDS)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:460:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "RL-2RPPorDPSPSinglePaymentDate(Deduction Developer DF=ORA_HRX_CA_EOY_DATA)",
+            "reason": "attribute 'RL-2RPPorDPSPSinglePaymentDate(Deduction Developer DF=ORA_HRX_CA_EOY_DATA)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:460:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 5,
+            "key": "rl2IncomeType(Deduction Developer DF=ORA_ HRX_CA_EOY_DATA)",
+            "reason": "attribute 'rl2IncomeType(Deduction Developer DF=ORA_ HRX_CA_EOY_DATA)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:460:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 6,
+            "key": "rl2PlanType(Deduction Developer DF=ORA_ HRX_CA_EOY_DATA)",
+            "reason": "attribute 'rl2PlanType(Deduction Developer DF=ORA_ HRX_CA_EOY_DATA)' not in the text of section p3-fahbo#guidelines-for-loading-card-components-for-canadian-reporting-information-cards"
+          },
+          {
+            "job_id": "p3-fahbo:557:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 10,
+            "key": "multipleEmployers(Deduction Developer DF=HRX_CA_WTH_PROVINCE_PAYROLL_TAX)",
+            "reason": "attribute 'multipleEmployers(Deduction Developer DF=HRX_CA_WTH_PROVINCE_PAYROLL_TAX)' not in the text of section p3-fahbo#guidelines-for-loading-canadian-payroll-tax-card-components"
+          },
+          {
+            "job_id": "p3-fahbo:663:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "SourceSystemId",
+            "reason": "description starts inside a table cell on page 663: 'the source key attributes. You can also identify'"
+          },
+          {
+            "job_id": "p3-fahbo:663:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 3,
+            "key": "DirCardId(SourceSystemId)",
+            "reason": "description starts inside a table cell on page 663: 'key type used to identify the calculation card. When using source keys, supply t'"
+          },
+          {
+            "job_id": "p3-fahbo:664:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "SourceId(SourceSystemId)",
+            "reason": "description starts inside a table cell on page 664: 'the value supplied for the card component’s SourceSystemId attribute. Otherwise,'"
+          },
+          {
+            "job_id": "p3-fahbo:668:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 6,
+            "key": "SourceSystemId",
+            "reason": "alt_user_keys not on page 668: 'CardSequence, ComponentSequence, PayrollRelationshipNumber, DirCardDefinitionNam'"
+          },
+          {
+            "job_id": "p3-fahbo:668:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 8,
+            "key": "SourceId(SourceSystemId)",
+            "reason": "alt_user_keys not on page 668: 'CardSequence, ComponentSequence, PayrollRelationshipNumber, DirCardDefinitionNam'"
+          },
+          {
+            "job_id": "p3-fahbo:669:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 7,
+            "key": "ValueDefnIdSourceSystemId)",
+            "reason": "description not on page 669: 'Identify the parent Calculation Value Definition record using the same key type '"
+          },
+          {
+            "job_id": "p3-fahbo:673:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "SourceSystemId",
+            "reason": "alt_user_keys not on page 673: 'CardSequence, DirCardDefinitionName, LegislativeDataGroupName And PayrollStatuto'"
+          },
+          {
+            "job_id": "p3-fahbo:674:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 3,
+            "key": "DirCardId(SourceSystemId)",
+            "reason": "alt_user_keys not on page 674: 'CardSequence, DirCardDefinitionName, LegislativeDataGroupName And PayrollStatuto'"
+          },
+          {
+            "job_id": "p3-fahbo:675:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "SourceSystemId",
+            "reason": "alt_user_keys not on page 675: 'CardSequence, ComponentSequence, DirInformationCategory, LegislativeDataGroupNam'"
+          },
+          {
+            "job_id": "p3-fahbo:675:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "DirCardCompId(SourceSystemId)",
+            "reason": "alt_user_keys not on page 675: 'CardSequence, ComponentSequence, DirCardDefinitionName, LegislativeDataGroupName'"
+          },
+          {
+            "job_id": "p3-fahbo:676:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "SourceSystemId",
+            "reason": "alt_user_keys not on page 676: 'CardSequence, ComponentSequence, DirCardDefinitionName, LegislativeDataGroupName'"
+          },
+          {
+            "job_id": "p3-fahbo:676:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "SourceId(SourceSystemId)",
+            "reason": "alt_user_keys not on page 676: 'CardSequence, ComponentSequence, LegislativeDataGroupName, DirCardDefinitionName'"
+          },
+          {
+            "job_id": "p3-fahbo:677:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "SourceSystemId",
+            "reason": "alt_user_keys not on page 677: 'CardSequence, ComponentSequence, DirCardDefinitionName, LegislativeDataGroupName'"
+          },
+          {
+            "job_id": "p3-fahbo:677:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "ValueDefnIdSourceSystemId)",
+            "reason": "alt_user_keys not on page 677: 'CardSequence, ComponentSequence, DirCardDefinitionName, LegislativeDataGroupName'"
+          },
+          {
+            "job_id": "p3-fahbo:708:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "ParentDirCardCompId(Source SystemId)",
+            "reason": "description not on page 708: 'The parent Employee State Earnings Distribution card component. When using sourc'"
+          },
+          {
+            "job_id": "p3-fahbo:711:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "ParentDirCardCompId(Source SystemId)",
+            "reason": "description not on page 711: 'The parent Employee County Earnings Distribution card component. When using sour'"
+          },
+          {
+            "job_id": "p3-fahbo:779:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "AssignmentNumber, or PayrollRelationshipNumber",
+            "reason": "attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states"
+          },
+          {
+            "job_id": "p3-fahbo:779:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 5,
+            "key": "AssignmentNumber, or PayrollRelationshipNumber",
+            "reason": "attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states"
+          },
+          {
+            "job_id": "p3-fahbo:780:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "AssignmentNumber, or PayrollRelationshipNumber",
+            "reason": "attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states"
+          },
+          {
+            "job_id": "p3-fahbo:781:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "AssignmentNumber, or PayrollRelationshipNumber",
+            "reason": "attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states"
+          },
+          {
+            "job_id": "p3-fahbo:781:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 6,
+            "key": "AssignmentNumber, or PayrollRelationshipNumber",
+            "reason": "attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states"
+          },
+          {
+            "job_id": "p3-fahbo:782:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "AssignmentNumber, or PayrollRelationshipNumber",
+            "reason": "attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states"
+          },
+          {
+            "job_id": "p3-fahbo:783:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "AssignmentNumber, or PayrollRelationshipNumber",
+            "reason": "attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states"
+          },
+          {
+            "job_id": "p3-fahbo:783:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 7,
+            "key": "AssignmentNumber, or PayrollRelationshipNumber",
+            "reason": "attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states"
+          },
+          {
+            "job_id": "p3-fahbo:784:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 2,
+            "key": "AssignmentNumber, or PayrollRelationshipNumber",
+            "reason": "attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states"
+          },
+          {
+            "job_id": "p3-fahbo:784:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 10,
+            "key": "AssignmentNumber, or PayrollRelationshipNumber",
+            "reason": "attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states"
+          },
+          {
+            "job_id": "p3-fahbo:784:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 16,
+            "key": "AssignmentNumber, or PayrollRelationshipNumber",
+            "reason": "attribute 'AssignmentNumber, or PayrollRelationshipNumber' not in the text of section p3-fahbo#guidelines-for-maintaining-tax-withholding-cards-for-the-united-states"
+          },
+          {
+            "job_id": "p3-fahbo:888:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "Name",
+            "reason": "description not on page 888: 'The name of the occurrence of this document for the employee. You could use a co'"
+          },
+          {
+            "job_id": "p3-fahbo:949:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 5,
+            "key": "ParentDirCardCompId (SourceSystemId)",
+            "reason": "attribute 'ParentDirCardCompId (SourceSystemId)' not in the text of section p3-fahbo#guidelines-for-loading-court-orders-for-kuwait"
+          },
+          {
+            "job_id": "p3-fahbo:976:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 5,
+            "key": "ParentDirCardCompId (SourceSystemId)",
+            "reason": "attribute not on page 976: 'ParentDirCardCompId (SourceSystemId)'"
+          },
+          {
+            "job_id": "p3-fahbo:1060:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "ParentDirCardCompId (SourceSystemId)",
+            "reason": "attribute not on page 1060: 'ParentDirCardCompId (SourceSystemId)'"
+          },
+          {
+            "job_id": "p3-fahbo:1061:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "SourceSystemId",
+            "reason": "alt_user_keys not on page 1061: 'CardSequence, ComponentSequence, DirInformationCategory, LegislativeDataGroupNam'"
+          },
+          {
+            "job_id": "p3-fahbo:1061:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "DirCardCompId(SourceSystemId)",
+            "reason": "alt_user_keys not on page 1061: 'CardSequence, ComponentSequence, AssignmentNumber, DirCardDefinitionName, Legisl'"
+          },
+          {
+            "job_id": "p3-fahbo:1143:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 2,
+            "key": "NumberOfActivitiesToComplete",
+            "reason": "value not on page 1143: '-1: All section activities are required 0 through n: The number of required acti'"
+          },
+          {
+            "job_id": "p3-fahbo:1143:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 3,
+            "key": "SequenceRuleType",
+            "reason": "value not on page 1143: 'ORA_SECTION_ANYTIME: Learner can access the section at any time. ORA_SECTION_PRE'"
+          },
+          {
+            "job_id": "p3-fahbo:1143:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 4,
+            "key": "SequenceRuleSectionNumber",
+            "reason": "value not on page 1143: 'The number of a section that exists in the parent offering.'"
+          },
+          {
+            "job_id": "p3-fahbo:1144:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 2,
+            "key": "SequenceRuleType",
+            "reason": "value not on page 1144: 'ORA_ACTIVITY_ANYTIME: Learners can access the activity at any time. ORA_ACTIVITY'"
+          },
+          {
+            "job_id": "p3-fahbo:1159:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "NumberOfActivitiesToComplete",
+            "reason": "value not on page 1159: '-1: All section activities are required 0 through n: The number of required acti'"
+          },
+          {
+            "job_id": "p3-fahbo:1159:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 2,
+            "key": "SequenceRuleType",
+            "reason": "value not on page 1159: 'ORA_SECTION_ANYTIME: Learner can access the section at any time. ORA_SECTION_PRE'"
+          },
+          {
+            "job_id": "p3-fahbo:1159:p3-attributes",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 5,
+            "key": "SequenceRuleType",
+            "reason": "value not on page 1159: 'ORA_ACTIVITY_ANYTIME: Learners can access the activity at any time. ORA_ACTIVITY'"
+          },
+          {
+            "job_id": "p6-e20378:72:p6-mappings",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 3,
+            "key": "Map key flexfield segments for job, position, grade, and competency flexfields",
+            "reason": "name 'Map key flexfield segments for job, position, grade, and competency flexfields' not in the text of section p6-e20378#mapping-oracle-e-business-suite-hrms-data-for-hcm-coexistence-explained"
+          },
+          {
+            "job_id": "p6-e20378:73:p6-mappings",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 1,
+            "key": "Map qualification type category to content type (for Oracle Fusion Talent Management)",
+            "reason": "name 'Map qualification type category to content type (for Oracle Fusion Talent Management)' not in the text of section p6-e20378#mapping-oracle-e-business-suite-hrms-data-for-hcm-coexistence-explained"
+          },
+          {
+            "job_id": "p6-e20378:73:p6-mappings",
+            "tier": "larger",
+            "job_status": "failed",
+            "position": 2,
+            "key": "Map elements (for Oracle Fusion Workforce Compensation)",
+            "reason": "name 'Map elements (for Oracle Fusion Workforce Compensation)' not in the text of section p6-e20378#mapping-oracle-e-business-suite-hrms-data-for-hcm-coexistence-explained"
+          }
+        ],
+        "stale_lines": 0,
+        "stale_jobs": [],
+        "p3_objects": 405,
+        "p3_objects_with_attributes": 405,
+        "p3_objects_without_attributes": [],
+        "ai_rows_without_object": 2069,
+        "not_printed": [
+          {
+            "parent": "Worker",
+            "object": "PersonAddress",
+            "reason": "not printed in any downloaded guide"
+          },
+          {
+            "parent": "Worker",
+            "object": "PersonEmail",
+            "reason": "not printed in any downloaded guide"
+          }
+        ],
+        "code_facts": {
+          "p2-fahdl": {
+            "glossary_terms": 0,
+            "glossary_misfit_pages": [],
+            "metadata_attributes": 0,
+            "metadata_names_not_in_section": 0
+          },
+          "p3-fahbo": {
+            "glossary_terms": 0,
+            "glossary_misfit_pages": [],
+            "metadata_attributes": 12276,
+            "metadata_names_not_in_section": 0
+          },
+          "p4-faigh": {
+            "glossary_terms": 0,
+            "glossary_misfit_pages": [],
+            "metadata_attributes": 0,
+            "metadata_names_not_in_section": 0
+          },
+          "p5-e59055": {
+            "glossary_terms": 352,
+            "glossary_misfit_pages": [
+              914,
+              915
+            ],
+            "metadata_attributes": 0,
+            "metadata_names_not_in_section": 0
+          },
+          "p5-e59056": {
+            "glossary_terms": 0,
+            "glossary_misfit_pages": [],
+            "metadata_attributes": 0,
+            "metadata_names_not_in_section": 0
+          },
+          "p5-e59057": {
+            "glossary_terms": 352,
+            "glossary_misfit_pages": [
+              450,
+              451
+            ],
+            "metadata_attributes": 0,
+            "metadata_names_not_in_section": 0
+          },
+          "p5-e59058": {
+            "glossary_terms": 352,
+            "glossary_misfit_pages": [
+              374,
+              375
+            ],
+            "metadata_attributes": 0,
+            "metadata_names_not_in_section": 0
+          },
+          "p5-e59059": {
+            "glossary_terms": 352,
+            "glossary_misfit_pages": [
+              696,
+              697
+            ],
+            "metadata_attributes": 0,
+            "metadata_names_not_in_section": 0
+          },
+          "p5-e59060": {
+            "glossary_terms": 352,
+            "glossary_misfit_pages": [
+              216,
+              217
+            ],
+            "metadata_attributes": 0,
+            "metadata_names_not_in_section": 0
+          },
+          "p5-e59061": {
+            "glossary_terms": 0,
+            "glossary_misfit_pages": [],
+            "metadata_attributes": 0,
+            "metadata_names_not_in_section": 0
+          },
+          "p5-e59062": {
+            "glossary_terms": 352,
+            "glossary_misfit_pages": [
+              436,
+              437
+            ],
+            "metadata_attributes": 0,
+            "metadata_names_not_in_section": 0
+          },
+          "p6-e20378": {
+            "glossary_terms": 119,
+            "glossary_misfit_pages": [],
+            "metadata_attributes": 0,
+            "metadata_names_not_in_section": 0
+          },
+          "p7-fahex": {
+            "glossary_terms": 0,
+            "glossary_misfit_pages": [],
+            "metadata_attributes": 0,
+            "metadata_names_not_in_section": 0
+          }
+        }
       },
       "sources": [
         {
@@ -2478,7 +3752,7 @@
         {
           "name": "method/zone on fact rows",
           "ok": true,
-          "detail": "0 row(s) not parsed/public"
+          "detail": "0 row(s) not parsed/ai-parsed/public"
         },
         {
           "name": "every fact row cites a section",
@@ -2506,9 +3780,14 @@
           "detail": "no NULL area"
         },
         {
+          "name": "page on every row, model on every ai-parsed row (INV-3b)",
+          "ok": true,
+          "detail": "0 row(s) without"
+        },
+        {
           "name": "size",
           "ok": true,
-          "detail": "22,372,352 bytes (limit 45,000,000)"
+          "detail": "27,856,896 bytes (limit 45,000,000)"
         },
         {
           "name": "every page accounted for",
@@ -2519,6 +3798,11 @@
           "name": "no failed PDFs",
           "ok": true,
           "detail": "0 failure(s)"
+        },
+        {
+          "name": "extracted AI files readable",
+          "ok": true,
+          "detail": "3,480 line(s) in knowledge/public/extracted"
         }
       ]
     }
